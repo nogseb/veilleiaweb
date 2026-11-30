@@ -6,6 +6,8 @@ Direction B validée le 30 novembre 2026 : le site adopte une grille modulaire, 
 
 Accent `#FF3E52`, papier `#F5F4F0`, encre `#17191C`. Thème sombre : papier `#101419`, surfaces `#1B222B`. Les composants principaux ont un rayon de 20 px, les cartes internes de 12 px. Les petits textes utilisent l’encre ou des gris contrastés, et non le rouge d’accent sur blanc.
 
+Le titre d’ouverture partagé est « IA & WEB » en grand, suivi de « VEILLE STRATÉGIQUE » en plus petit. Les deux lignes restent dans un seul `h1`, avec une hiérarchie responsive conservée sur l’accueil et les archives.
+
 Le rendu est centralisé dans `EditionView.tsx` et `styles/bento-design.css`. L’accueil et les URL d’édition utilisent le même composant. La couche `lib/editionPresentation.ts` peut fournir des résumés d’affichage par édition ; elle ne modifie jamais les données de fond. Sans présentation spécifique, les titres des premiers domaines constituent les entrées rapides et les descriptions existantes restent affichées.
 
 ## Ordre de lecture
@@ -25,7 +27,7 @@ Le Bonus reste hors des domaines et de leur comptage. Son fond sombre hachuré r
 
 Les domaines et le Bonus utilisent une modale commune : lecture rapide et analyse complète. Les sources sont disponibles sur les deux faces. Échap ferme la modale, Tab reste dans le dialogue et le focus revient au déclencheur. Enter/Espace activent les cartes.
 
-Le bloc « Lecture approfondie · Synthèse exécutive » utilise le fond rouge `#FF3E52` en clair comme en sombre, avec textes, compteurs et focus en encre `#17191C`. Le contenu et le mécanisme de dépliage restent inchangés sur l’accueil et toutes les éditions archivées.
+Le bloc « Lecture approfondie · Synthèse exécutive » utilise le fond rouge `#FF3E52` en clair comme en sombre, avec textes, compteurs et focus en blanc `#FFFFFF`, conformément au choix utilisateur. Le contenu et le mécanisme de dépliage restent inchangés sur l’accueil et toutes les éditions archivées. Compromis de lisibilité : le contraste calculé blanc/rouge est de 3,46:1, inférieur à la variante précédente en texte sombre ; rester vigilant pour les petits textes.
 
 ## Navigation et Timeline
 

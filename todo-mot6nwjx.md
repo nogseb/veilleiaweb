@@ -202,3 +202,9 @@ Version prête pour checkpoint WebDev et sauvegarde GitHub. La notification de p
 - [x] Valider 235 tests dans 27 fichiers, TypeScript, build et huit configurations navigateur accueil/S48, desktop/mobile, clair/sombre, avec ouverture/fermeture clavier et sans débordement global.
 
 Cette variante est prête pour checkpoint WebDev et sauvegarde GitHub. Ne pas assimiler les publications précédentes à une publication de ce nouveau fond rouge.
+
+## Synthèse exécutive : textes blancs — 30 novembre 2026
+
+Choix utilisateur : conserver le fond #FF3E52 et passer les textes en blanc #FFFFFF, sur accueil et archives, clair et sombre. Titre, libellé, synthèse complète, statistiques et focus adaptés ; séparateur blanc translucide. Contenus et dépliage inchangés. Le contraste calculé 3,46:1 est inférieur à la variante sombre précédente ; ce compromis de lisibilité sur les petits textes est à signaler sans bloquer le choix demandé.
+
+Demande complémentaire intégrée à la même version : remplacer « IA. WEB. DÉCISIONS. » par « IA & WEB » en grand puis « VEILLE STRATÉGIQUE » en plus petit, dans un h1 partagé accueil/archives. Validation finale : 236 tests dans 27 fichiers, TypeScript et build réussis ; 16 configurations navigateur accueil/S48, 1440/768/390/320, clair/sombre, avec hiérarchie du titre, deux lignes non coupées, couleurs blanches, focus et dépliage vérifiés sans débordement global ni erreur JavaScript. Version prête pour checkpoint et synchronisation GitHub ; aucune publication de cette nouvelle variante n’est présumée.
