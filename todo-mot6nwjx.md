@@ -163,4 +163,13 @@ Validation : 178 tests, TypeScript et build verts. 38 cartes 2026 vérifiées en
 - [x] Valider TypeScript, 210 tests dans 23 fichiers et build ; aucun changement de CSS, composant, page, mesure ou authentification.
 - [x] Vérifier accueil et S49 sur desktop/mobile clair/sombre : sept cartes, 56 ouvertures/retournements/fermetures de modales, filtres, absence de débordement et d’erreur JavaScript ; S48 conserve dix cartes, l’année conserve 39 éditions.
 - [x] Préparer le commit hebdomadaire et la sauvegarde du code validé vers GitHub main avant le checkpoint WebDev ; vérifier l’égalité des références distantes pendant la livraison.
-- [ ] Publier le checkpoint consolidé avec le bouton WebDev puis vérifier les six domaines, 24 sources, −24,4 % et XPeng sur veilleiaweb.digital. Accès automatisé au panneau redirigé vers Login ; aucune authentification demandée. Le checkpoint seul ne vaut pas publication.
+- [x] Consolidation S49 publiée : notification de déploiement réussie reçue et contrôle public du 30 novembre confirmant six domaines, 24 sources, −24,4 % et XPeng. Cette clôture concerne la consolidation éditoriale, pas la refonte bento.
+
+## Refonte B — Édition bento (30 novembre 2026)
+
+- [x] Développer le design partagé accueil/archives, les modales accessibles et la trame SVG arrondie ponctuelle.
+- [x] Valider 219 tests, TypeScript, build et recette 1440/768/390/320 clair/sombre.
+- [x] Sauvegarder le checkpoint WebDev f405e33d et synchroniser GitHub main f405e33.
+- [x] Tenter la publication via le panneau WebDev et contrôler le domaine public.
+
+**Publication bento non effectuée** : le panneau automatisé affiche la connexion Manus ; aucune demande d’authentification n’est lancée. Le domaine sert encore le bundle éditorial `index-CmtUtJL8.js` et ne contient pas le rendu bento. Action restante côté propriétaire : ouvrir le checkpoint bento et cliquer sur Publier ; vérifier ensuite le nouveau rendu public.
