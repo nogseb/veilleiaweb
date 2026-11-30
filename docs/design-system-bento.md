@@ -25,6 +25,12 @@ Le Bonus reste hors des domaines et de leur comptage. Son fond sombre hachuré r
 
 Les domaines et le Bonus utilisent une modale commune : lecture rapide et analyse complète. Les sources sont disponibles sur les deux faces. Échap ferme la modale, Tab reste dans le dialogue et le focus revient au déclencheur. Enter/Espace activent les cartes.
 
+## Navigation et Timeline
+
+Le menu principal contient La veille, Archives, Timeline et Méthode. « Nos veilles » ouvre une bande sous le header, sur desktop et mobile. Elle reprend exactement les cinq liens du footer via `FamilyNavigation` ; fermeture par Échap, clic extérieur ou sortie du focus, ouverture au clavier et flèche bas vers le premier lien. Les liens externes restent sécurisés avec `noopener noreferrer`.
+
+Timeline utilise `lib/timeline.ts` et `styles/timeline-bento.css`. La vue initiale affiche les huit dernières éditions dans l’ordre chronologique ; les vues 16 éditions et historique complet ainsi que les boutons de période donnent accès à toutes les semaines, années comprises. Le défilement est local au tableau, avec domaines et en-têtes fixes. La criticité est comparée à l’édition précédente réelle, pas au début de la vue. Une reprise de couverture reste distincte d’une aggravation démontrée ; les domaines non couverts ne sont pas classés en baisse.
+
 ## Mouvement
 
 Cinq traits SVG arrondis se dessinent une fois en moins de deux secondes, puis restent statiques. Aucun canvas, média lourd, suivi de souris, parallaxe, timer ou animation infinie. Les survols utilisent un retour de bordure/fond et une flèche discrète. `prefers-reduced-motion: reduce` supprime les animations non essentielles.

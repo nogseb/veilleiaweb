@@ -134,6 +134,13 @@ summary { cursor: pointer; min-height: 28px; }
 .bento-header-tools { display: flex; gap: 12px; align-items: center; }
 .bento-family-button { padding: 10px 15px; background: var(--bento-surface); border: 1px solid var(--bento-border); border-radius: 99px; font-size: 12px; font-weight: 700; }
 .bento-icon-button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--bento-border); border-radius: 50%; }
+.bento-family-trigger { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; white-space: nowrap; }
+.bento-family-trigger[aria-expanded="true"] { border-color: var(--bento-ink); }
+.bento-family-trigger[aria-expanded="true"] svg { transform: rotate(180deg); }
+.bento-header-family { border-top: 1px solid var(--bento-border); background: var(--bento-surface); max-height: calc(100dvh - 78px); overflow-y: auto; }
+.bento-header-family[hidden] { display: none; }
+.bento-header-family .bento-family-nav { border-bottom: 0; padding-block: 17px; }
+.bento-header-family .bento-family-nav a { display: inline-flex; align-items: center; min-height: 44px; }
 .bento-menu-button { display: none; }
 .bento-footer { background: var(--bento-paper); color: var(--bento-ink); border-top: 1px solid var(--bento-border); }
 .bento-family-nav { padding-block: 26px; display: flex; align-items: center; gap: 32px; border-bottom: 1px solid var(--bento-border); }
@@ -190,7 +197,6 @@ summary { cursor: pointer; min-height: 28px; }
 .bento-support-page .overflow-x-auto { border: 1px solid var(--bento-border); border-radius: 16px; padding: 20px; }
 @media (max-width: 1199px) {
   .bento-desktop-nav { gap: 18px; }
-  .bento-desktop-nav a:nth-last-child(-n+2) { display: none; }
   .bento-domain-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .bento-essential ol { gap: 12px; }
   .bento-essential li { flex-direction: column; align-items: flex-start; }
@@ -212,9 +218,15 @@ summary { cursor: pointer; min-height: 28px; }
 @media (max-width: 639px) {
   .container { padding-inline: 16px; }
   .bento-main { padding-top: 92px; }
-  .bento-header-inner { min-height: 68px; gap: 12px; }
-  .bento-header-tools { gap: 7px; }
-  .bento-family-button { display: none; }
+  .bento-header-inner { min-height: 68px; gap: 8px; }
+  .bento-header-tools { gap: 4px; }
+  .bento-family-button:not(.bento-family-trigger) { display: none; }
+  .bento-family-trigger { padding-inline: 9px; font-size: 11px; gap: 4px; }
+  .bento-logo { gap: 8px; }
+  .bento-logo strong { font-size: 15px; }
+  .bento-header-family { max-height: calc(100dvh - 68px); }
+  .bento-header-family .bento-family-nav { gap: 8px; }
+  .bento-header-family .bento-family-nav nav { gap: 4px 20px; }
   .bento-opening, .bento-briefing, .bento-panorama, .bento-followup { grid-template-columns: 1fr; gap: 12px; }
   .bento-panel { border-radius: 18px; padding: 22px; }
   .bento-display { font-size: clamp(53px,14vw,72px); margin: 12px 0 20px; }

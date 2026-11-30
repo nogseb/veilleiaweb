@@ -172,4 +172,15 @@ Validation : 178 tests, TypeScript et build verts. 38 cartes 2026 vérifiées en
 - [x] Sauvegarder le checkpoint WebDev f405e33d et synchroniser GitHub main f405e33.
 - [x] Tenter la publication via le panneau WebDev et contrôler le domaine public.
 
-**Publication bento non effectuée** : le panneau automatisé affiche la connexion Manus ; aucune demande d’authentification n’est lancée. Le domaine sert encore le bundle éditorial `index-CmtUtJL8.js` et ne contient pas le rendu bento. Action restante côté propriétaire : ouvrir le checkpoint bento et cliquer sur Publier ; vérifier ensuite le nouveau rendu public.
+**Refonte bento publiée** : notification de déploiement réussie reçue le 30 novembre, puis contrôle navigateur public à 14 h 21 confirmant le rendu `.bento-opening`. Ce constat remplace l’ancien statut bloqué ; il concerne la refonte précédente, pas les corrections header/Timeline ci-dessous.
+
+## Header et Timeline — 30 novembre 2026
+
+- [x] Retirer Domaines et Sources du menu desktop et mobile, sans masquer Timeline/Méthode aux largeurs intermédiaires.
+- [x] Transformer Nos veilles en bouton accessible ouvrant la bande des cinq liens du footer, identique via le composant partagé FamilyNavigation.
+- [x] Vérifier ouverture souris/clavier, flèche bas, fermeture Échap/clic extérieur/sortie du focus ; conserver le menu mobile et son piège de focus.
+- [x] Moderniser Timeline en bento : huit éditions récentes, pagination par périodes, vues 16/toutes, domaines et en-têtes fixes, liens de cellules vers les éditions.
+- [x] Préserver les 39 éditions, chaque titre/badge/absence et la comparaison avec l’édition précédente réelle ; expliquer la reprise de couverture.
+- [x] Valider 232 tests dans 27 fichiers, TypeScript et build ; recette 1440/1024/768/390/320 en clair/sombre, sans débordement global ni erreur JavaScript dans les parcours contrôlés.
+
+Les captures et la recette sont conservées hors dépôt dans `/home/ubuntu/veille-design-2026/header-timeline/`. Les corrections sont prêtes pour checkpoint WebDev et sauvegarde GitHub. Le contrôle public à 14 h 21 ne trouve pas encore `bento-header-family` : cette nouvelle itération n’est pas annoncée comme publiée. Aucun accès d’authentification demandé.

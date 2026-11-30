@@ -1,366 +1,57 @@
+import React, { useEffect, useRef, useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Header, Footer } from "@/components/Layout";
 import EditorialBackground from "@/components/EditorialBackground";
-import { allArchives } from "@/data/archives";
 import { useFirstPartyAnalytics } from "@/hooks/useFirstPartyAnalytics";
-import { compareEditions, editionKey, editionPath } from "../../../shared/editionIdentity";
+import { displayTitle } from "@/lib/editionPresentation";
+import { timelineWeeks as weeks, timelineDomains as domains, timelineMatrix as matrix, evolutionFor, timelineWindow, type Evolution } from "@/lib/timeline";
+import { editionKey, editionPath } from "../../../shared/editionIdentity";
+import "@/styles/timeline-bento.css";
 
-// Extraire tous les domaines uniques à travers toutes les semaines
-const allDomainCodes = Array.from(
-  new Set(allArchives.flatMap((a) => a.domaines.map((d) => d.code)))
-);
-
-// Semaines triées par ordre chronologique (croissant)
-const weeks = [...allArchives].sort(compareEditions);
-const recentWeek = weeks.at(-1);
-const previousWeek = weeks.at(-2);
-const recentKey = recentWeek ? editionKey(recentWeek) : "";
-const previousKey = previousWeek ? editionKey(previousWeek) : "";
-const recentPairLabel = previousWeek && recentWeek
-  ? `S${previousWeek.week} ${previousWeek.year} → S${recentWeek.week} ${recentWeek.year}`
-  : "";
-
-// Construire la matrice domaine × semaine
-interface CellData {
-  badge: string | null;
-  titre: string;
-}
-
-const matrix: Record<string, Record<string, CellData>> = {};
-allDomainCodes.forEach((code) => {
-  matrix[code] = {};
-  weeks.forEach((w) => {
-    const domaine = w.domaines.find((d) => d.code === code);
-    if (domaine) {
-      matrix[code][editionKey(w)] = { badge: domaine.badge, titre: domaine.titre };
-    } else {
-      matrix[code][editionKey(w)] = { badge: null, titre: "" };
-    }
-  });
-});
-
-// Niveaux de criticité ordonnés (pour détecter les changements)
-const badgeLevel: Record<string, number> = {
-  CRITIQUE: 3,
-  IMPORTANT: 2,
-  "À SURVEILLER": 1,
-};
-
-function getBadgeColor(badge: string | null): string {
-  if (!badge) return "bg-[#F5F4F0] dark:bg-[#2A2A2D]";
-  switch (badge) {
-    case "CRITIQUE":
-      return "bg-[#FF3E52]";
-    case "IMPORTANT":
-      return "bg-[#17191C] dark:bg-[#F5F4F0]";
-    case "À SURVEILLER":
-      return "bg-[#F5F4F0] dark:bg-[#333] border border-[#17191C] dark:border-[#888]";
-    default:
-      return "bg-[#F5F4F0] dark:bg-[#2A2A2D]";
-  }
-}
-
-function getBadgeTextColor(badge: string | null): string {
-  if (!badge) return "text-[#5B616A] dark:text-[#BBC2CB]";
-  switch (badge) {
-    case "CRITIQUE":
-      return "text-white";
-    case "IMPORTANT":
-      return "text-white dark:text-[#17191C]";
-    case "À SURVEILLER":
-      return "text-[#17191C] dark:text-[#F5F4F0]";
-    default:
-      return "text-[#5B616A] dark:text-[#BBC2CB]";
-  }
-}
-
-function getEvolutionIndicator(
-  code: string,
-  weekIndex: number
-): { direction: "up" | "down" | "stable" | "new"; color: string } | null {
-  if (weekIndex === 0) return null;
-  const currentWeek = editionKey(weeks[weekIndex]);
-  const prevWeek = editionKey(weeks[weekIndex - 1]);
-  const current = matrix[code][currentWeek]?.badge;
-  const prev = matrix[code][prevWeek]?.badge;
-
-  if (!prev && current) return { direction: "new", color: "text-[#FF3E52]" };
-  if (!current) return null;
-  if (!prev) return null;
-
-  const currentLevel = badgeLevel[current] || 0;
-  const prevLevel = badgeLevel[prev] || 0;
-
-  if (currentLevel > prevLevel)
-    return { direction: "up", color: "text-[#FF3E52]" };
-  if (currentLevel < prevLevel)
-    return { direction: "down", color: "text-green-600 dark:text-green-400" };
-  return { direction: "stable", color: "text-[#5B616A] dark:text-[#BBC2CB]" };
-}
+const badgeClass: Record<string, string> = { CRITIQUE: "critical", IMPORTANT: "important", "À SURVEILLER": "watch" };
+const evolutionLabels: Record<Evolution, string> = { up: "Criticité en hausse", down: "Criticité en baisse", stable: "Criticité stable", new: "Couvert dans cette édition, absent de la précédente" };
+const latest = weeks.at(-1);
+const previous = weeks.at(-2);
+const recentIndex = weeks.length - 1;
+const recentPair = previous && latest ? `S${previous.week} ${previous.year} → S${latest.week} ${latest.year}` : "";
 
 export default function Timeline() {
   useFirstPartyAnalytics({ route: "timeline" });
-
-  return (
-    <div className="viw-editorial-page bento-page bento-support-page min-h-screen bg-[#F5F4F0] dark:bg-[#101419] transition-colors duration-200">
-      <Header activePage="timeline" />
-      <EditorialBackground />
-      <main id="main-content" className="pt-14">
-        <div className="container py-16">
-          {/* Titre */}
-          <div className="mb-4">
-            <span className="text-xs tracking-[0.2em] uppercase text-[#FF3E52]">
-              — ÉVOLUTION PAR DOMAINE
-            </span>
-          </div>
-          <h1 className="text-[clamp(2.5rem,6vw,5rem)] leading-[0.9] uppercase text-[#17191C] dark:text-[#F5F4F0] mb-4">
-            TIMELINE
-          </h1>
-          <p className="text-sm text-[#5B616A] dark:text-[#BBC2CB] max-w-xl mb-12">
-            Visualisation de l'évolution du niveau de criticité de chaque domaine à travers les éditions hebdomadaires.
-          </p>
-
-          {/* Légende */}
-          <div className="flex flex-wrap gap-6 mb-10 pb-8 border-b border-[#E5E2DC] dark:border-[#333]">
-            <div className="flex items-center gap-2">
-              <div className="w-4 h-4 bg-[#FF3E52]" />
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
-                CRITIQUE
-              </span>
-            </div>
-            <div className="flex items-center gap-2">
-              <div className="w-4 h-4 bg-[#17191C] dark:bg-[#F5F4F0]" />
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
-                IMPORTANT
-              </span>
-            </div>
-            <div className="flex items-center gap-2">
-              <div className="w-4 h-4 bg-[#F5F4F0] dark:bg-[#333] border border-[#17191C] dark:border-[#888]" />
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
-                À SURVEILLER
-              </span>
-            </div>
-            <div className="flex items-center gap-2">
-              <div className="w-4 h-4 bg-[#F5F4F0] dark:bg-[#2A2A2D] border border-dashed border-[#5B616A]" />
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
-                NON COUVERT
-              </span>
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="text-[#FF3E52] text-sm">▲</span>
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
-                CRITICITÉ EN HAUSSE
-              </span>
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="text-green-600 dark:text-green-400 text-sm">▼</span>
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
-                CRITICITÉ EN BAISSE
-              </span>
-            </div>
-          </div>
-
-          {/* Tableau timeline */}
-          <div className="overflow-x-auto">
-            <table className="w-full border-collapse">
-              <thead>
-                <tr>
-                  <th className="text-left text-[10px] tracking-[0.15em] uppercase text-[#5B616A] dark:text-[#BBC2CB] pb-4 pr-6 w-40 min-w-[140px]">
-                    DOMAINE
-                  </th>
-                  {weeks.map((w) => (
-                    <th
-                      key={editionKey(w)}
-                      className="text-center text-[10px] tracking-[0.15em] uppercase text-[#5B616A] dark:text-[#BBC2CB] pb-4 px-2 min-w-[120px]"
-                    >
-                      <a
-                        href={editionPath(w)}
-                        className="hover:text-[#FF3E52] transition-colors duration-150"
-                      >
-                        S{w.week} · {w.year}
-                      </a>
-                      <br />
-                      <span className="text-[9px] text-[#5B616A] dark:text-[#BBC2CB] normal-case">
-                        {w.date}
-                      </span>
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {allDomainCodes.map((code) => (
-                  <tr
-                    key={code}
-                    className="border-t border-[#E5E2DC] dark:border-[#333]"
-                  >
-                    <td className="py-4 pr-6">
-                      <span className="text-xs tracking-[0.1em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
-                        {code}
-                      </span>
-                    </td>
-                    {weeks.map((w, weekIdx) => {
-                      const cell = matrix[code][editionKey(w)];
-                      const evolution = getEvolutionIndicator(code, weekIdx);
-                      return (
-                        <td key={editionKey(w)} className="py-4 px-2">
-                          <div className="flex flex-col items-center gap-1">
-                            <div className="flex items-center gap-1">
-                              {evolution && evolution.direction === "up" && (
-                                <span className={`text-xs ${evolution.color}`}>
-                                  ▲
-                                </span>
-                              )}
-                              {evolution && evolution.direction === "down" && (
-                                <span className={`text-xs ${evolution.color}`}>
-                                  ▼
-                                </span>
-                              )}
-                              {evolution && evolution.direction === "new" && (
-                                <span className={`text-[9px] ${evolution.color}`}>
-                                  NEW
-                                </span>
-                              )}
-                              <div
-                                className={`px-2 py-1 text-[9px] tracking-[0.1em] uppercase text-center ${getBadgeColor(
-                                  cell?.badge || null
-                                )} ${getBadgeTextColor(cell?.badge || null)} ${
-                                  !cell?.badge
-                                    ? "border border-dashed border-[#5B616A]"
-                                    : ""
-                                }`}
-                              >
-                                {cell?.badge || "—"}
-                              </div>
-                            </div>
-                            {cell?.titre && (
-                              <span className="text-[8px] text-[#5B616A] dark:text-[#BBC2CB] text-center leading-tight max-w-[110px] line-clamp-2">
-                                {cell.titre}
-                              </span>
-                            )}
-                          </div>
-                        </td>
-                      );
-                    })}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-
-          {/* Résumé des mouvements */}
-          <div className="mt-16 pt-8 border-t border-[#E5E2DC] dark:border-[#333]">
-            <h2 className="text-[clamp(1.2rem,2.5vw,1.8rem)] leading-[0.95] uppercase text-[#17191C] dark:text-[#F5F4F0] mb-6">
-              MOUVEMENTS RÉCENTS
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {/* Hausse */}
-              <div className="border border-[#E5E2DC] dark:border-[#333] p-6">
-                <div className="flex items-center gap-2 mb-4">
-                  <span className="text-[#FF3E52] text-lg">▲</span>
-                  <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
-                    EN HAUSSE ({recentPairLabel})
-                  </span>
-                </div>
-                <div className="space-y-2">
-                  {allDomainCodes
-                    .filter((code) => {
-                      const currentBadge = matrix[code][recentKey]?.badge;
-                      const previousBadge = matrix[code][previousKey]?.badge;
-                      if (!currentBadge) return false;
-                      if (!previousBadge) return true; // nouveau
-                      return (badgeLevel[currentBadge] || 0) > (badgeLevel[previousBadge] || 0);
-                    })
-                    .map((code) => (
-                      <div key={code} className="flex items-center justify-between">
-                        <span className="text-xs text-[#17191C] dark:text-[#F5F4F0]">
-                          {code}
-                        </span>
-                        <span className="text-[9px] text-[#5B616A] dark:text-[#BBC2CB]">
-                          {matrix[code][previousKey]?.badge || "—"} → {matrix[code][recentKey]?.badge}
-                        </span>
-                      </div>
-                    ))}
-                  {allDomainCodes.filter((code) => {
-                    const currentBadge = matrix[code][recentKey]?.badge;
-                    const previousBadge = matrix[code][previousKey]?.badge;
-                    if (!currentBadge) return false;
-                    if (!previousBadge) return true;
-                    return (badgeLevel[currentBadge] || 0) > (badgeLevel[previousBadge] || 0);
-                  }).length === 0 && (
-                    <span className="text-xs text-[#5B616A] dark:text-[#BBC2CB]">Aucun mouvement</span>
-                  )}
-                </div>
-              </div>
-
-              {/* Stable */}
-              <div className="border border-[#E5E2DC] dark:border-[#333] p-6">
-                <div className="flex items-center gap-2 mb-4">
-                  <span className="text-[#5B616A] dark:text-[#BBC2CB] text-lg">●</span>
-                  <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
-                    STABLE ({recentPairLabel})
-                  </span>
-                </div>
-                <div className="space-y-2">
-                  {allDomainCodes
-                    .filter((code) => {
-                      const currentBadge = matrix[code][recentKey]?.badge;
-                      const previousBadge = matrix[code][previousKey]?.badge;
-                      if (!currentBadge || !previousBadge) return false;
-                      return (badgeLevel[currentBadge] || 0) === (badgeLevel[previousBadge] || 0);
-                    })
-                    .map((code) => (
-                      <div key={code} className="flex items-center justify-between">
-                        <span className="text-xs text-[#17191C] dark:text-[#F5F4F0]">
-                          {code}
-                        </span>
-                        <span className="text-[9px] text-[#5B616A] dark:text-[#BBC2CB]">
-                          {matrix[code][recentKey]?.badge}
-                        </span>
-                      </div>
-                    ))}
-                </div>
-              </div>
-
-              {/* Baisse */}
-              <div className="border border-[#E5E2DC] dark:border-[#333] p-6">
-                <div className="flex items-center gap-2 mb-4">
-                  <span className="text-green-600 dark:text-green-400 text-lg">▼</span>
-                  <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
-                    EN BAISSE ({recentPairLabel})
-                  </span>
-                </div>
-                <div className="space-y-2">
-                  {allDomainCodes
-                    .filter((code) => {
-                      const currentBadge = matrix[code][recentKey]?.badge;
-                      const previousBadge = matrix[code][previousKey]?.badge;
-                      if (!currentBadge || !previousBadge) return false;
-                      return (badgeLevel[currentBadge] || 0) < (badgeLevel[previousBadge] || 0);
-                    })
-                    .map((code) => (
-                      <div key={code} className="flex items-center justify-between">
-                        <span className="text-xs text-[#17191C] dark:text-[#F5F4F0]">
-                          {code}
-                        </span>
-                        <span className="text-[9px] text-[#5B616A] dark:text-[#BBC2CB]">
-                          {matrix[code][previousKey]?.badge} → {matrix[code][recentKey]?.badge}
-                        </span>
-                      </div>
-                    ))}
-                  {allDomainCodes.filter((code) => {
-                    const currentBadge = matrix[code][recentKey]?.badge;
-                    const previousBadge = matrix[code][previousKey]?.badge;
-                    if (!currentBadge || !previousBadge) return false;
-                    return (badgeLevel[currentBadge] || 0) < (badgeLevel[previousBadge] || 0);
-                  }).length === 0 && (
-                    <span className="text-xs text-[#5B616A] dark:text-[#BBC2CB]">Aucun mouvement</span>
-                  )}
-                </div>
-              </div>
-            </div>
-          </div>
+  const [viewSize, setViewSize] = useState("8");
+  const [page, setPage] = useState(0);
+  const scroll = useRef<HTMLDivElement>(null);
+  const range = timelineWindow(weeks.length, viewSize === "all" ? weeks.length : Number(viewSize), page);
+  const visibleWeeks = weeks.slice(range.start, range.end);
+  const first = visibleWeeks[0], last = visibleWeeks.at(-1);
+  const period = first && last ? `S${first.week} ${first.year} → S${last.week} ${last.year}` : "Aucune édition";
+  useEffect(() => {
+    // Défilement local immédiat, sans animation : garder la fin de période visible sur mobile.
+    if (scroll.current) { scroll.current.scrollLeft = scroll.current.scrollWidth; scroll.current.scrollTop = 0; }
+  }, [range.start, range.end]);
+  const movements = [
+    { key: "up", title: "En hausse ou de nouveau couvert", symbol: "▲", codes: domains.filter(code => ["up", "new"].includes(evolutionFor(code, recentIndex) || "")) },
+    { key: "stable", title: "Criticité stable", symbol: "—", codes: domains.filter(code => evolutionFor(code, recentIndex) === "stable") },
+    { key: "down", title: "Criticité en baisse", symbol: "▼", codes: domains.filter(code => evolutionFor(code, recentIndex) === "down") },
+  ];
+  return <div className="viw-editorial-page bento-page min-h-screen">
+    <Header activePage="timeline" />
+    <EditorialBackground />
+    <main id="main-content" className="container bento-main bento-timeline">
+      <div className="bento-index-hero bento-timeline-hero"><div><p className="bento-eyebrow">Évolution par domaine</p><h1>Timeline</h1><p className="bento-small">Suivre la criticité au fil des éditions, repérer les évolutions et retrouver les analyses.</p></div><div className="bento-timeline-total"><strong>{weeks.length}</strong><span>éditions disponibles</span><a href="/archives">Voir les archives ↗</a></div></div>
+      <section className="bento-panel bento-timeline-panel" aria-labelledby="timeline-matrix-title">
+        <div className="bento-timeline-toolbar"><div><p className="bento-eyebrow">Lecture chronologique</p><h2 id="timeline-matrix-title">Criticité au fil des éditions</h2><p className="bento-small" aria-live="polite">{period} · {visibleWeeks.length} éditions affichées</p></div><div className="bento-timeline-controls"><label>Éditions par vue<select value={viewSize} onChange={event => { setViewSize(event.target.value); setPage(0); }}><option value="8">8 éditions</option><option value="16">16 éditions</option><option value="all">Toutes les éditions</option></select></label><div className="bento-timeline-paging"><button className="bento-icon-button" aria-label="Éditions précédentes" disabled={range.page >= range.count - 1} onClick={() => setPage(range.page + 1)}><ChevronLeft size={18} /></button><button className="bento-icon-button" aria-label="Éditions suivantes" disabled={range.page === 0} onClick={() => setPage(range.page - 1)}><ChevronRight size={18} /></button><button className="bento-timeline-latest" disabled={range.page === 0} onClick={() => setPage(0)}>Les plus récentes</button></div></div></div>
+        <div className="bento-timeline-legend" aria-label="Légende de la timeline"><span className="bento-badge bento-badge--critical">Critique</span><span className="bento-badge bento-badge--important">Important</span><span className="bento-badge bento-badge--watch">À surveiller</span><span className="bento-timeline-uncovered">— Non couvert</span><span><i className="bento-evolution-up" aria-hidden="true">▲</i> Criticité en hausse</span><span><i className="bento-evolution-down" aria-hidden="true">▼</i> Criticité en baisse</span></div>
+        <p className="bento-timeline-hint" id="timeline-scroll-help">Défilez dans le tableau pour parcourir la période. Les domaines restent visibles ; cliquez sur une cellule pour lire l’édition.</p>
+        <div ref={scroll} className="bento-timeline-scroll" tabIndex={0} role="region" aria-label="Tableau de criticité par domaine et édition" aria-describedby="timeline-scroll-help">
+          <table className="bento-timeline-table"><caption className="sr-only">Évolution de la criticité par domaine, {period}</caption><thead><tr><th scope="col">Domaine</th>{visibleWeeks.map(week => <th scope="col" key={editionKey(week)} data-latest={editionKey(week) === (latest ? editionKey(latest) : "")}><a href={editionPath(week)}>S{week.week} · {week.year}<small>{week.date}</small></a></th>)}</tr></thead><tbody>{domains.map(code => <tr key={code}><th scope="row">{code}</th>{visibleWeeks.map((week, index) => {
+            const cell = matrix[code][editionKey(week)];
+            const evolution = evolutionFor(code, range.start + index);
+            return <td key={editionKey(week)}>{cell.badge ? <a className="bento-timeline-cell" href={editionPath(week)} title={cell.titre} aria-label={`${code}, S${week.week} ${week.year} : ${cell.badge}. ${cell.titre}${evolution ? `. ${evolutionLabels[evolution]}` : ""}`}><span className="bento-timeline-cell-status">{evolution && evolution !== "stable" && <span className={`bento-evolution-${evolution}`} title={evolutionLabels[evolution]} aria-hidden="true">{evolution === "up" ? "▲" : evolution === "down" ? "▼" : "+"}</span>}<span className={`bento-badge bento-badge--${badgeClass[cell.badge] || "watch"}`}>{cell.badge}</span></span><span className="bento-timeline-cell-title">{displayTitle(cell.titre)}</span></a> : <span className="bento-timeline-empty" aria-label="Non couvert">—</span>}</td>;
+          })}</tr>)}</tbody></table>
         </div>
-      </main>
-      <Footer />
-    </div>
-  );
+        <p className="bento-timeline-note">Les évolutions comparent chaque édition à la précédente, même hors de la vue affichée. « + » indique un domaine couvert après une absence. « Non couvert » n’est pas un niveau de criticité.</p>
+      </section>
+      <section className="bento-timeline-movements" aria-labelledby="timeline-movements-title"><div className="bento-section-heading"><div><p className="bento-eyebrow">Les deux dernières éditions</p><h2 id="timeline-movements-title">Mouvements récents</h2></div><span className="bento-small">{recentPair}</span></div><div className="bento-timeline-movement-grid">{movements.map(group => <article className="bento-panel" key={group.key}><p className="bento-eyebrow"><span className={`bento-evolution-${group.key}`} aria-hidden="true">{group.symbol}</span> {group.title}</p><strong className="bento-timeline-movement-count">{group.codes.length}</strong><ul>{group.codes.map(code => <li key={code}><span>{code}</span><small>{group.key === "stable" ? matrix[code][editionKey(latest!)]?.badge : `${matrix[code][editionKey(previous!)]?.badge || "Non couvert"} → ${matrix[code][editionKey(latest!)]?.badge}`}</small></li>)}</ul>{group.codes.length === 0 && <p className="bento-small">Aucun mouvement</p>}</article>)}</div><p className="bento-timeline-note">La première carte inclut les reprises de couverture : elles ne démontrent pas, à elles seules, une aggravation de la criticité.</p></section>
+    </main><Footer />
+  </div>;
 }
