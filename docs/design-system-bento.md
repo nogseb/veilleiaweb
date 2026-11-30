@@ -25,6 +25,8 @@ Le Bonus reste hors des domaines et de leur comptage. Son fond sombre hachuré r
 
 Les domaines et le Bonus utilisent une modale commune : lecture rapide et analyse complète. Les sources sont disponibles sur les deux faces. Échap ferme la modale, Tab reste dans le dialogue et le focus revient au déclencheur. Enter/Espace activent les cartes.
 
+Le bloc « Lecture approfondie · Synthèse exécutive » utilise le fond rouge `#FF3E52` en clair comme en sombre, avec textes, compteurs et focus en encre `#17191C`. Le contenu et le mécanisme de dépliage restent inchangés sur l’accueil et toutes les éditions archivées.
+
 ## Navigation et Timeline
 
 Le menu principal contient La veille, Archives, Timeline et Méthode. « Nos veilles » ouvre une bande sous le header, sur desktop et mobile. Elle reprend exactement les cinq liens du footer via `FamilyNavigation` ; fermeture par Échap, clic extérieur ou sortie du focus, ouverture au clavier et flèche bas vers le premier lien. Les liens externes restent sécurisés avec `noopener noreferrer`.
