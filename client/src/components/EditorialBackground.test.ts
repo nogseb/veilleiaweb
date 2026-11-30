@@ -48,7 +48,7 @@ describe("Option A — trame éditoriale", () => {
 
   it("n’ajoute pas de trame au message d’édition absente", () => {
     const source = pageSource("WeekDetail");
-    const missingEdition = source.split("if (!edition) {")[1].split("const stats =")[0];
+    const missingEdition = source.split("if (!edition) {")[1].split("const index =")[0];
     expect(missingEdition).not.toContain("<EditorialBackground");
     expect(missingEdition).not.toContain("viw-editorial-page");
   });

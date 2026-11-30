@@ -31,6 +31,7 @@ import { compareEditions, isValidEditionIdentity } from "../../../shared/edition
 type ArchiveDomain = {
   id: number;
   code: string;
+  domainName?: string;
   titre: string;
   badge: string;
   previousBadge: string | null;
@@ -68,7 +69,8 @@ export interface ArchiveEdition {
   actionsCount: number;
   emergingCount: number;
   syntheseExecutive: string;
-  statDominante: { chiffre: string; titre: string; description: string };
+  statDominante: { chiffre: string; titre: string; description: string; source?: { nom: string; url: string; date?: string } };
+  sources?: Array<{ nom: string; url: string; date?: string }>;
   domaines: ArchiveDomain[];
   measurement?: ArchiveDomain;
   caseStudiesCount?: number;
@@ -110,6 +112,7 @@ function recentEdition(veilleData: typeof veilleS49 | typeof veilleS48 | typeof 
     tendancesPassees: veilleData.tendancesPassees,
     dashboardDetails: veilleData.dashboardDetails,
     bonus: veilleData.bonus,
+    sources: "sources" in veilleData ? veilleData.sources : undefined,
   };
 }
 

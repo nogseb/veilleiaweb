@@ -1,13 +1,14 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "./styles/bento-design.css";
 
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --radius-sm: 0px;
-  --radius-md: 0px;
-  --radius-lg: 0px;
-  --radius-xl: 0px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -27,11 +28,11 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
-  --font-sans: 'Barlow Condensed', sans-serif;
+  --font-sans: 'Manrope', sans-serif;
 }
 
 :root {
-  --radius: 0px;
+  --radius: 20px;
   --background: oklch(0.965 0.005 80);
   --foreground: oklch(0.13 0.01 0);
   --card: oklch(1 0 0);
@@ -43,7 +44,7 @@
   --secondary: oklch(0.965 0.005 80);
   --secondary-foreground: oklch(0.13 0.01 0);
   --muted: oklch(0.6 0.01 0);
-  --muted-foreground: oklch(0.6 0.01 0);
+  --muted-foreground: #5B616A;
   --accent: oklch(0.965 0.005 80);
   --accent-foreground: oklch(0.13 0.01 0);
   --destructive: oklch(0.62 0.22 18);
@@ -65,7 +66,7 @@
   --secondary: oklch(0.22 0.008 0);
   --secondary-foreground: oklch(0.96 0.005 80);
   --muted: oklch(0.5 0.01 0);
-  --muted-foreground: oklch(0.5 0.01 0);
+  --muted-foreground: #BBC2CB;
   --accent: oklch(0.22 0.008 0);
   --accent-foreground: oklch(0.96 0.005 80);
   --destructive: oklch(0.62 0.22 18);
@@ -81,7 +82,7 @@
   }
   body {
     @apply bg-background text-foreground;
-    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Manrope', sans-serif;
     font-weight: 400;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;

@@ -1,0 +1,40 @@
+import type { ArchiveEdition } from "@/data/archives";
+
+export function displayTitle(value: string) {
+  if (value !== value.toLocaleUpperCase("fr")) return value;
+  const lower = value.toLocaleLowerCase("fr");
+  return (lower.charAt(0).toLocaleUpperCase("fr") + lower.slice(1))
+    .replace(/\b(ia|seo|geo|cms|ctr|ux|php|crm|cnil|cve|api|cdp|rgpd|nist|ai)\b/gi, word => word.toUpperCase())
+    .replace(/\bxpeng\b/gi, "XPeng").replace(/\bgoogle\b/gi, "Google").replace(/\badobe\b/gi, "Adobe").replace(/\bshellbench\b/gi, "ShellBench").replace(/\bdive deeper\b/gi, "Dive Deeper").replace(/\bai act\b/gi, "AI Act");
+}
+
+export function presentationFor(edition: ArchiveEdition) {
+  if (edition.year === 2026 && edition.week === 49) return {
+    essential: ["Mesurer les clics locaux", "Préparer le socle", "Recetter les agents"],
+    implication: "Mesure, inventaire et preuves avant toute décision.",
+    reserve: "Aucun achat ni déploiement présumé. Les jalons d’action restent proposés.",
+    signalNote: "Effet net estimé sur le CTR d’un panel français. Ni coefficient de trafic local, ni prévision de candidatures. Méthode et limites ci-dessous.",
+    domainSummaries: {
+      1: { title: "Dive Deeper : des liens observés", excerpt: "Observation secondaire. Pas de lancement Google ni de disponibilité confirmés." },
+      2: { title: "CTR : mesurer avant de décider", excerpt: "Étude propriétaire, pas une prévision locale. Aucune garantie de citation." },
+      4: { title: "Préparer les échéances du socle", excerpt: "Inventaire et recette avant décision. Aucune migration automatique." },
+      7: { title: "Vérifier l’intention avant l’action", excerpt: "Contrôle en Preview ; benchmark fournisseur, pas une sécurité locale démontrée." },
+      8: { title: "Répétabilité, sécurité et rôles juridiques", excerpt: "Recetter avant délégation. Rappel AI Act distinct de l’actualité ; rôles à qualifier." },
+      9: { title: "Adobe : un résultat retail", excerpt: "Comparateurs de conversion divergents. Pas de transfert aux candidatures." },
+    } as Record<number, { title: string; excerpt: string }>,
+    bonusNote: "Production annoncée pour janvier 2027. Déploiement et cadence réelle non démontrés.",
+  };
+  return {
+    essential: edition.domaines.slice(0, 3).map(domain => displayTitle(domain.titre)),
+    implication: "Vérifier les faits, leurs limites et les suites proposées.",
+    reserve: "Les implications détaillées restent dans chaque analyse. Les informations de cette édition sont historiques.",
+    domainSummaries: undefined,
+    signalNote: undefined,
+    bonusNote: undefined,
+  };
+}
+
+export function editionSources(edition: ArchiveEdition) {
+  const refs = edition.sources || [...edition.domaines.flatMap(domain => domain.sources), ...(edition.measurement?.sources || []), ...(edition.bonus ? [edition.bonus.source] : [])];
+  return Array.from(new Map(refs.map(source => [source.url, source])).values());
+}

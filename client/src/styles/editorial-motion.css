@@ -2,7 +2,7 @@
 .viw-editorial-page {
   position: relative;
   isolation: isolate;
-  --viw-accent: #FF4757;
+  --viw-accent: #FF3E52;
   --viw-trame-color: #8A8A8A;
   --viw-trame-opacity: 0.22;
   --viw-accent-opacity: 0.52;
@@ -18,8 +18,8 @@
    Pas de position fixed, pas de parallax, aucun effet sur le header ou les modales. */
 .viw-editorial-bg {
   position: absolute;
-  inset: 56px 0 auto;
-  height: 520px;
+  inset: 78px 0 auto;
+  height: 1200px;
   z-index: -1;
   overflow: hidden;
   pointer-events: none;
@@ -29,13 +29,13 @@
 
 .viw-editorial-svg {
   position: absolute;
-  top: 18px;
-  right: max(0px, calc((100% - 1440px) / 2));
-  width: min(650px, 46vw);
+  top: 8px;
+  right: -120px;
+  width: min(1100px, 96vw);
   height: auto;
   display: block;
   stroke-width: 1;
-  stroke-linecap: butt;
+  stroke-linecap: round;
   shape-rendering: geometricPrecision;
 }
 
@@ -59,8 +59,8 @@
 }
 
 .viw-week-card:focus-visible {
-  border-color: var(--viw-accent, #FF4757);
-  outline: 2px solid var(--viw-accent, #FF4757);
+  border-color: var(--viw-accent, #FF3E52);
+  outline: 2px solid var(--viw-accent, #FF3E52);
   outline-offset: 4px;
   /* La navigation au clavier reste immédiate. */
   animation: none !important;
@@ -75,12 +75,12 @@
 .viw-week-card:focus-visible .viw-card-arrow { transition: none; }
 
 @media (hover: hover) and (pointer: fine) {
-  .viw-week-card:hover { border-color: var(--viw-accent, #FF4757); }
+  .viw-week-card:hover { border-color: var(--viw-accent, #FF3E52); }
 }
 
 @media (max-width: 767px) {
-  .viw-editorial-bg { height: 260px; }
-  .viw-editorial-svg { top: 12px; right: -22px; width: 260px; }
+  .viw-editorial-bg { inset-block-start: 68px; height: 600px; }
+  .viw-editorial-svg { top: 12px; right: -70px; width: 420px; }
   .viw-trame-line--4,
   .viw-trame-line--5 { display: none; }
 }

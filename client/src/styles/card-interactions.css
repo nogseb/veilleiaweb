@@ -1,6 +1,6 @@
 /* Retour visuel commun aux cartes cliquables uniquement. */
 .viw-interactive-card {
-  --viw-card-accent: #FF4757;
+  --viw-card-accent: #FF3E52;
   --viw-card-hover-bg: #F5F4F0;
   cursor: pointer;
   touch-action: manipulation;
@@ -63,3 +63,6 @@
   .viw-interactive-card .viw-card-arrow { transition: none; }
   .viw-interactive-card .viw-card-arrow { transform: none !important; }
 }
+
+.bento-bonus.viw-interactive-card { --viw-card-hover-bg: #222B36; }
+.dark .bento-bonus.viw-interactive-card { --viw-card-hover-bg: #222B36; }
