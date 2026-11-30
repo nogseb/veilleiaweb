@@ -183,4 +183,13 @@ Validation : 178 tests, TypeScript et build verts. 38 cartes 2026 vérifiées en
 - [x] Préserver les 39 éditions, chaque titre/badge/absence et la comparaison avec l’édition précédente réelle ; expliquer la reprise de couverture.
 - [x] Valider 232 tests dans 27 fichiers, TypeScript et build ; recette 1440/1024/768/390/320 en clair/sombre, sans débordement global ni erreur JavaScript dans les parcours contrôlés.
 
-Les captures et la recette sont conservées hors dépôt dans `/home/ubuntu/veille-design-2026/header-timeline/`. Les corrections sont prêtes pour checkpoint WebDev et sauvegarde GitHub. Le contrôle public à 14 h 21 ne trouve pas encore `bento-header-family` : cette nouvelle itération n’est pas annoncée comme publiée. Aucun accès d’authentification demandé.
+Les captures et la recette sont conservées hors dépôt dans `/home/ubuntu/veille-design-2026/header-timeline/`. Checkpoint b2a6e526 sauvegardé et poussé sur GitHub avec égalité main confirmée. Une notification de publication réussie a ensuite été reçue ; le contrôle public à 14 h 36 confirme `bento-header-family`, sans le nouvel attribut d’animation. La bande précédente est donc en ligne ; l’animation ci-dessous est une itération distincte. Aucun accès d’authentification demandé.
+
+## Animation Nos veilles — 30 novembre 2026
+
+- [x] Ajouter une apparition CSS de 200 ms, fondu et translation −6 px vers la position finale, uniquement sur la bande du header.
+- [x] Conserver les cinq liens partagés, la fermeture immédiate et l’interruption lors des clics rapides ; aucune boucle ni dépendance ajoutée.
+- [x] Désactiver le mouvement pour les ouvertures clavier et `prefers-reduced-motion: reduce`.
+- [x] Valider 234 tests dans 27 fichiers, TypeScript et build ; huit configurations navigateur (1440/320, clair/sombre, mouvements normaux/réduits), souris/tactile, Enter/Espace/flèche bas/Échap, clic extérieur et répétitions rapides.
+
+Version prête pour checkpoint WebDev et sauvegarde GitHub. La notification de publication reçue avant cette modification ne vaut pas publication de la nouvelle animation. Recette et résultats conservés hors dépôt dans `/home/ubuntu/veille-design-2026/header-timeline/recette-animation.py` et `animation-results.json`.

@@ -35,6 +35,8 @@ Timeline utilise `lib/timeline.ts` et `styles/timeline-bento.css`. La vue initia
 
 Cinq traits SVG arrondis se dessinent une fois en moins de deux secondes, puis restent statiques. Aucun canvas, média lourd, suivi de souris, parallaxe, timer ou animation infinie. Les survols utilisent un retour de bordure/fond et une flèche discrète. `prefers-reduced-motion: reduce` supprime les animations non essentielles.
 
+La bande « Nos veilles » apparaît en 200 ms avec un fondu et une translation verticale de −6 px vers sa position finale. Cette animation CSS ponctuelle ne cible que la bande du header ouverte à la souris ou au toucher, jamais le footer. L’ouverture clavier et le mode réduction des mouvements restent immédiats ; la fermeture est immédiate et interrompt l’apparition en cours. Aucun changement de hauteur animé, timer, boucle ou bibliothèque supplémentaire.
+
 ## Invariants
 
 Ne pas modifier les chiffres, sources, textes d’analyse ou réserves lors d’un ajustement graphique. Conserver les URL `/ANNEE/SEMAINE`, l’index annuel, les redirections historiques, les métadonnées de partage et les règles de consentement et de mesure. Aucun nouvel accès utilisateur n’est requis pour lire la veille.
