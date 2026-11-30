@@ -64,4 +64,13 @@ describe("Édition bento — contenus et composants", () => {
     expect(css).toContain(".bento-bonus-content { width: calc(50% - 8px)");
     expect(css).toContain("@media (prefers-reduced-motion: reduce)");
   });
+  it("affiche la synthèse sur rouge de marque avec texte sombre, indépendamment du thème", () => {
+    const css = readFileSync(new URL("../styles/bento-design.css", import.meta.url), "utf8");
+    const rule = css.match(/\.bento-synthesis \{([^}]+)\}/)?.[1];
+    expect(rule).toContain("background: var(--bento-accent)");
+    expect(rule).toContain("color: #17191C");
+    expect(rule).toContain("--bento-ink: #17191C");
+    expect(rule).toContain("--bento-muted: #17191C");
+    for (const edition of allArchives) expect(htmlFor(edition)).toContain('class="bento-panel bento-synthesis" id="synthese"');
+  });
 });

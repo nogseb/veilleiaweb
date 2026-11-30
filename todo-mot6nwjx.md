@@ -193,3 +193,12 @@ Les captures et la recette sont conservées hors dépôt dans `/home/ubuntu/veil
 - [x] Valider 234 tests dans 27 fichiers, TypeScript et build ; huit configurations navigateur (1440/320, clair/sombre, mouvements normaux/réduits), souris/tactile, Enter/Espace/flèche bas/Échap, clic extérieur et répétitions rapides.
 
 Version prête pour checkpoint WebDev et sauvegarde GitHub. La notification de publication reçue avant cette modification ne vaut pas publication de la nouvelle animation. Recette et résultats conservés hors dépôt dans `/home/ubuntu/veille-design-2026/header-timeline/recette-animation.py` et `animation-results.json`.
+
+## Synthèse exécutive sur fond rouge — 30 novembre 2026
+
+- [x] Appliquer le fond de marque #FF3E52 au bloc Lecture approfondie / Synthèse exécutive, sur accueil et archives via le style partagé.
+- [x] Utiliser l’encre #17191C pour titre, texte complet, compteurs et focus dans les deux thèmes ; contraste calculé 5,09:1.
+- [x] Conserver textes, statistiques, dépliage et autres blocs sans modification.
+- [x] Valider 235 tests dans 27 fichiers, TypeScript, build et huit configurations navigateur accueil/S48, desktop/mobile, clair/sombre, avec ouverture/fermeture clavier et sans débordement global.
+
+Cette variante est prête pour checkpoint WebDev et sauvegarde GitHub. Ne pas assimiler les publications précédentes à une publication de ce nouveau fond rouge.
