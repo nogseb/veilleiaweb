@@ -36,7 +36,7 @@ export default function EditionView({ edition, route }: { edition: ArchiveEditio
       <section className="bento-opening" aria-label="Vue d’ensemble de l’édition">
         <div className="bento-panel bento-intro">
           <p className="bento-eyebrow"><span className="bento-dot" /> S{edition.week} · {edition.date}</p>
-          <h1 className="bento-display">IA. WEB.<br />DÉCISIONS.</h1>
+          <h1 className="bento-display"><span className="bento-display-main">IA & WEB</span>{" "}<span className="bento-display-subtitle">VEILLE STRATÉGIQUE</span></h1>
           <p className="bento-tagline">Comprendre ce qui change.<br className="bento-mobile-break" /> Décider de ce qu’il faut vérifier.</p>
           <div className="bento-counters">
             <a href="#analyses"><strong>{edition.domainsCount}</strong><span>domaines{edition.domainsTotal ? ` sur ${edition.domainsTotal}` : " analysés"}</span></a>

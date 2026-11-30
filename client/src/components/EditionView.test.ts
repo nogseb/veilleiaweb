@@ -13,7 +13,7 @@ const htmlFor = (edition = current) => renderToStaticMarkup(createElement(Editio
 describe("Édition bento — contenus et composants", () => {
   it("affiche le duo, les trois repères et les réserves de la S49", () => {
     const html = htmlFor();
-    for (const text of ["IA. WEB.", "DÉCISIONS.", "6", "24", "8", "domaines sur 9", "−24,4 %", "prévision de candidatures", "L’essentiel en 30 secondes"]) expect(html).toContain(text);
+    for (const text of ["IA &amp; WEB", "VEILLE STRATÉGIQUE", "6", "24", "8", "domaines sur 9", "−24,4 %", "prévision de candidatures", "L’essentiel en 30 secondes"]) expect(html).toContain(text);
   });
   it("conserve toutes les cartes et le Bonus hors du comptage des domaines", () => {
     const html = htmlFor();
@@ -64,13 +64,25 @@ describe("Édition bento — contenus et composants", () => {
     expect(css).toContain(".bento-bonus-content { width: calc(50% - 8px)");
     expect(css).toContain("@media (prefers-reduced-motion: reduce)");
   });
-  it("affiche la synthèse sur rouge de marque avec texte sombre, indépendamment du thème", () => {
+  it("affiche la synthèse sur rouge de marque avec texte blanc, indépendamment du thème", () => {
     const css = readFileSync(new URL("../styles/bento-design.css", import.meta.url), "utf8");
     const rule = css.match(/\.bento-synthesis \{([^}]+)\}/)?.[1];
     expect(rule).toContain("background: var(--bento-accent)");
-    expect(rule).toContain("color: #17191C");
-    expect(rule).toContain("--bento-ink: #17191C");
-    expect(rule).toContain("--bento-muted: #17191C");
+    expect(rule).toContain("color: #FFFFFF");
+    expect(rule).toContain("--bento-ink: #FFFFFF");
+    expect(rule).toContain("--bento-muted: #FFFFFF");
     for (const edition of allArchives) expect(htmlFor(edition)).toContain('class="bento-panel bento-synthesis" id="synthese"');
+  });
+  it("hiérarchise IA & WEB et VEILLE STRATÉGIQUE dans un seul titre d’ouverture", () => {
+    for (const edition of allArchives) {
+      const html = htmlFor(edition);
+      expect(html).toContain('<span class="bento-display-main">IA &amp; WEB</span>');
+      expect(html).toContain('<span class="bento-display-subtitle">VEILLE STRATÉGIQUE</span>');
+      expect(html).not.toContain("DÉCISIONS.");
+      expect(html.match(/<h1 /g)).toHaveLength(1);
+    }
+    const css = readFileSync(new URL("../styles/bento-design.css", import.meta.url), "utf8");
+    expect(css).toContain('.bento-display-main { display: block; }');
+    expect(css).toContain('.bento-display-subtitle { display: block; font-size: clamp(20px, 2.2vw, 34px)');
   });
 });
