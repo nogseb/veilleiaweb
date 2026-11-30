@@ -16,13 +16,13 @@ function visibleStrings(value: unknown, key = ""): string[] {
 }
 
 describe("Archives et confidentialité publique", () => {
-  it("présente S49 avec ses trois domaines qualifiés sans carte de remplissage", () => {
+  it("présente S49 avec ses six domaines qualifiés sans carte de remplissage", () => {
     expect(currentEdition.week).toBe(49);
-    expect(currentEdition.domainsCount).toBe(3);
-    expect(currentEdition.domaines).toHaveLength(3);
+    expect(currentEdition.domainsCount).toBe(6);
+    expect(currentEdition.domaines).toHaveLength(6);
     expect(currentEdition.sourcesCount).toBe(veilleS49.sourcesCount);
     expect(currentEdition.measurement).toBeUndefined();
-    expect(currentEdition.domaines.map(d => d.id)).toEqual([2, 7, 8]);
+    expect(currentEdition.domaines.map(d => d.id)).toEqual([1, 2, 4, 7, 8, 9]);
     expect(currentEdition.bonus?.source).toEqual(veilleS49.bonus.source);
   });
 

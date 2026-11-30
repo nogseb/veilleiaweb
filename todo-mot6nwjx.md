@@ -154,4 +154,13 @@ Validation : 178 tests, TypeScript et build verts. 38 cartes 2026 vérifiées en
 - [x] TypeScript, 203 tests et build validés ; CSS et composants inchangés.
 - [x] Recette desktop/mobile clair/sombre : filtres, huit modales accueil/édition ouvertes, retournées et fermées dans chaque combinaison, S48 intacte et 39 cartes annuelles.
 - [x] Huit liens HTTP 200 ; TechCrunch relu via extraction malgré le refus HTTP automatisé 403, date et signal confirmés.
-- [ ] Publication WebDev : interface redirigée vers Login, aucune demande d’authentification. Déclencher le bouton Publier depuis le checkpoint validé, puis vérifier S49 en accueil public et S48 dans les archives.
+- [x] Première S49 publiée : contrôle public du 30 novembre à 10 h 12, trois domaines, neuf sources, Bonus NASA et bundle index-D5DXji68.js ; cette version est distincte de la consolidation ci-dessous.
+
+## S49 consolidée Claude / Manus — 30 novembre 2026
+- [x] Intégrer la consolidation validée à 09 h 55, sans nouvelle collecte : six domaines (1, 2, 4, 7, 8, 9), 24 URL dont 13 de fenêtre, huit actions, six émergents, sept mémoires et Bonus XPeng distinct.
+- [x] Passer le signal majeur à l’effet net estimé de −24,4 % de CTR Ahrefs, sans transfert local ; préserver les limites des benchmarks, calendriers, annonces et rappels juridiques.
+- [x] Publier uniquement les fichiers anonymisés ; conserver la comparaison privée hors du dépôt et l’historique initial dans le journal.
+- [x] Valider TypeScript, 210 tests dans 23 fichiers et build ; aucun changement de CSS, composant, page, mesure ou authentification.
+- [x] Vérifier accueil et S49 sur desktop/mobile clair/sombre : sept cartes, 56 ouvertures/retournements/fermetures de modales, filtres, absence de débordement et d’erreur JavaScript ; S48 conserve dix cartes, l’année conserve 39 éditions.
+- [x] Préparer le commit hebdomadaire et la sauvegarde du code validé vers GitHub main avant le checkpoint WebDev ; vérifier l’égalité des références distantes pendant la livraison.
+- [ ] Publier le checkpoint consolidé avec le bouton WebDev puis vérifier les six domaines, 24 sources, −24,4 % et XPeng sur veilleiaweb.digital. Accès automatisé au panneau redirigé vers Login ; aucune authentification demandée. Le checkpoint seul ne vaut pas publication.

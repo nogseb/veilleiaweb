@@ -1,3 +1,33 @@
+# Journal détaillé — S49 consolidée Claude / Manus
+
+**Édition courante :** 30 novembre 2026. **Fenêtre :** 23–30 novembre inclus. **Clôture factuelle consolidée :** 09 h 55 Europe/Paris.
+
+## Décision consolidée faisant foi
+
+Cette consolidation remplace les décisions de la première collecte conservée plus bas à titre historique. Elle réutilise les preuves déjà vérifiées ; aucune recherche thématique supplémentaire n’est effectuée lors de l’intégration au site.
+
+Les domaines 1, 4 et 9 sont rétablis. Les domaines 2, 7 et 8 sont conservés ; les domaines 3, 5 et 6 restent masqués après les recherches documentées. L’édition compte six domaines sur neuf, 24 URL citées dont 13 étayant un fait ou jalon dans la fenêtre et 11 appuis, contextes ou rappels. Ces 24 URL ne représentent pas 24 mesures indépendantes. Badges : zéro CRITIQUE, trois IMPORTANT (2, 4, 8) et trois À SURVEILLER (1, 7, 9). Huit actions dont trois immédiates, six émergents, sept mémoires, zéro nouveau cas à KPI indépendant, un Bonus distinct.
+
+Le signal majeur devient l’effet net de −24,4 % de CTR estimé par Ahrefs, sans application au trafic ou aux candidatures d’une école. Dive Deeper reste une observation secondaire, non un lancement Google officiellement confirmé. La définition du 89 % BDM est précisée : au moins un affichage dans les relevés du mois, pas une fréquence permanente.
+
+Les calendriers du socle sont distingués des correctifs déjà S48. Le calendrier WordPress est corrigé : étape candidate du 24 novembre, suivante du 1er décembre, gel du 7 et sortie prévue le 8. Les versions exactes restent hors des contenus publics. Le contrôle complémentaire de PHP Supported Versions confirme une fin de support de sécurité au 31 décembre ; toute action reste conditionnelle à l’inventaire privé. Aucun minimum universel, migration automatique ou arrêt général des mises à jour n’est prescrit.
+
+Google du 23 novembre et ShellBench du 24 sont des actualités dans la fenêtre, non des rattrapages. Les preuves primaires héritées sont conservées malgré les difficultés de réouverture d’une autre collecte. Les attaques fixes d’AgentDojo ne sont pas les attaques adaptées évaluées par NIST ; les protocoles ne sont pas agrégés. Les taux ShellBench ne représentent pas un risque local.
+
+Le rappel AI Act est vérifié et exclu du comptage des nouveautés : le délai spécifique de certains fournisseurs au 2 décembre ne reporte pas les obligations pertinentes des déployeurs. Le marquage lisible par machine et détectable ne se réduit pas à EXIF. La prétendue nécessité de rectifier S47/S48 n’est pas étayée par les rapports fournis. Qualification juridique indicative à valider selon les rôles réels.
+
+Adobe : Black Friday réalisé, Cyber Monday encore prévisionnel au point de clôture. Les comparateurs du chiffre de conversion de 68 % divergent entre relais ; aucun taux absolu ni transfert au recrutement n’est déduit. Le Bonus unique devient XPeng Iron : capacités et production annoncées, sans primaire établi ni cadence réelle démontrée. Les annonces NASA demeurent des preuves valides dans l’historique, mais ne sont plus utilisées dans le rapport public consolidé.
+
+Le registre courant sources.json utilise les identifiants 1 à 24 du rapport consolidé. Les identifiants entre crochets de la première collecte ci-dessous sont **historiques** et se rapportent uniquement à son tableau de neuf sources, pas au registre courant. Les anciennes décisions « finales » sont celles de cette première collecte, désormais remplacées.
+
+## Intégration et livraison
+
+Données seules et tests éditoriaux adaptés ; aucun composant, style, mécanisme de flip, service, authentification ou mesure modifié. La comparaison privée n’est pas incluse dans le dépôt public. Validation, sauvegarde GitHub et publication sont suivies séparément ; un checkpoint ne vaut pas déploiement.
+
+---
+
+# Historique conservé — première collecte du 30 novembre, clôture 06 h 03
+
 # Journal détaillé — consolidation S49 2026
 
 **Publication :** 30 novembre 2026. **Fenêtre factuelle :** 23–30 novembre inclus. **Clôture :** 06 h 03 Europe/Paris. **Nature :** audit de collecte et réduction locale, non nouvelle recherche.
@@ -503,3 +533,12 @@ Contrôle des liens du 30 novembre : huit URL répondent HTTP 200 ; TechCrunch r
 TypeScript, les 203 tests dans 23 fichiers et le build sont validés. Les styles source et le CSS compilé restent identiques à la version publique contrôlée ; aucun composant n’est ajouté ou modifié. La recette locale couvre desktop 1440 px et mobile 390 px, en clair et sombre : les quatre cartes de l’accueil et de l’édition S49 sont ouvertes, retournées puis fermées ; les filtres sont vérifiés, sans erreur JavaScript ni débordement horizontal global. La S48 conserve ses neuf analyses et son Bonus ; l’index annuel compte 39 éditions.
 
 La sauvegarde GitHub et le checkpoint WebDev ne constituent pas une publication. L’interface de publication accessible redirige vers Login ; aucune authentification n’est demandée. La S49 ne sera annoncée en ligne qu’après vérification de son affichage sur le domaine public existant.
+
+
+## Validation de l’intégration consolidée — 30 novembre, 10 h 16 Europe/Paris
+
+TypeScript, les 210 tests des 23 fichiers et le build de production sont validés. Le fichier CSS compilé reste index-B26PmBi4.css ; les empreintes des trois feuilles de style sont inchangées. Les composants, pages, mécanismes de modales et de flip, archives S48, authentification et mesure n’ont pas été modifiés. Le nouveau bundle JavaScript est index-CmtUtJL8.js.
+
+Recette sur 1440 × 1000 et 390 × 844, modes clair et sombre : sept cartes à l’accueil et en S49, soit six domaines et le Bonus, tous ouverts, retournés et fermés (56 cycles) ; filtres vérifiés, aucun débordement horizontal et aucune erreur JavaScript. S48 conserve ses dix cartes et l’année 2026 ses 39 éditions.
+
+Le contrôle public avant sauvegarde retrouve la première S49 à trois domaines, neuf sources, Bonus NASA et bundle index-D5DXji68.js. Il ne valide donc pas encore la consolidation. Le panneau WebDev accessible au navigateur redirige vers Login ; aucune demande d’authentification n’est effectuée. Le code consolidé validé est prêt pour sauvegarde sur GitHub main puis checkpoint ; la publication effective et son contrôle restent une étape distincte.
