@@ -32,4 +32,16 @@ describe("Header — menu et famille des veilles", () => {
     expect(css).toContain(".bento-family-button:not(.bento-family-trigger)");
     expect(css).toContain('.bento-header-family[hidden] { display: none; }');
   });
+  it("limite le fondu/glissement de 200 ms à la bande du header ouverte par pointeur", () => {
+    const css = readFileSync(new URL("../styles/bento-design.css", import.meta.url), "utf8");
+    expect(css).toMatch(/@media \(prefers-reduced-motion: no-preference\)[\s\S]*\.bento-header-family\[data-motion="pointer"\]:not\(\[hidden\]\) \{ animation: bento-family-in 200ms/);
+    expect(css).toContain('@keyframes bento-family-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }');
+    expect(css).not.toMatch(/bento-family-in[^;]*infinite/);
+  });
+  it("prévoit une ouverture immédiate au clavier et avec réduction des mouvements", () => {
+    const html = render(Header);
+    expect(html).toMatch(/id="bento-header-family"[^>]*data-motion="keyboard"[^>]*hidden=""/);
+    const css = readFileSync(new URL("../styles/bento-design.css", import.meta.url), "utf8");
+    expect(css).toContain('@media (prefers-reduced-motion: reduce) { .bento-modal-content, .bento-header-family { animation: none; } }');
+  });
 });

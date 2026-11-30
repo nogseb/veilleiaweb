@@ -278,6 +278,8 @@ summary { cursor: pointer; min-height: 28px; }
   .bento-primary { transition: transform 160ms cubic-bezier(.23,1,.32,1); }
   .bento-primary:active { transform: scale(.97); }
   .bento-modal-content { animation: bento-read-in 180ms cubic-bezier(.23,1,.32,1); }
+  .bento-header-family[data-motion="pointer"]:not([hidden]) { animation: bento-family-in 200ms cubic-bezier(.23,1,.32,1); }
 }
 @keyframes bento-read-in { from { opacity: .3; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
-@media (prefers-reduced-motion: reduce) { .bento-modal-content { animation: none; } }
+@keyframes bento-family-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .bento-modal-content, .bento-header-family { animation: none; } }
