@@ -4,238 +4,753 @@
   "publicationDate": "2026-11-30",
   "windowStart": "2026-11-23",
   "windowEnd": "2026-11-30",
-  "domainsCount": 3,
+  "referenceTime": "2026-11-30T09:55:00+01:00",
+  "domainsCount": 6,
   "domainsTotal": 9,
-  "sourcesCount": 9,
+  "retainedDomains": [
+    1,
+    2,
+    4,
+    7,
+    8,
+    9
+  ],
+  "sourcesCount": 24,
+  "windowFactURLsCount": 13,
+  "supportContextRecallURLsCount": 11,
+  "countDefinition": "Toutes les URL uniques effectivement citées dans le rapport public, y compris les appuis et rappels. windowFactURLsCount isole les références étayant des faits ou jalons de la fenêtre. Aucun compteur ne représente des confirmations indépendantes.",
+  "independence": "BDM relaie Ahrefs ; TechCrunch couvre ShellBench ; les relais Adobe partagent un jeu Adobe ; les relais XPeng attribuent les annonces à XPeng. La présence de plusieurs URL ne multiplie pas les mesures indépendantes.",
+  "publicationScope": "Public : une école, sans versions exactes du socle, inventaire interne ou déploiement présumé.",
   "sources": [
     {
+      "id": 1,
       "url": "https://ahrefs.com/fr/blog/etude-ctr-aio-france-3-mois/",
-      "title": "Etude : -24,4 % de taux de clics après 3 mois d’Aperçus IA en France",
+      "title": "Etude : −24,4 % de taux de clics après 3 mois d’Aperçus IA en France",
       "publisher": "Ahrefs",
       "date": "2026-11-26",
-      "date_status": "publication_date_2026-11-26_corroborated_by_dated_BDM_coverage; primary_content_read_but_date_not_explicitly_verified_in_extraction",
+      "date_status": "Publication confirmée dans les résultats vérifiés transmis ; date initiale corroborée par BDM dans le registre Manus.",
+      "consultedDate": "2026-11-30",
       "level": "N1",
       "opened": true,
+      "provenance": [
+        "inherited_registry",
+        "verified_supplied_result"
+      ],
+      "scope": "Panel propriétaire de mots-clés français, juin–octobre 2026",
+      "domains": [
+        2
+      ],
       "claims": [
-        "31 612 mots-clés français comparés entre juin et octobre 2026",
-        "CTR -22,4 % avec AI Overview contre +2,6 % sans",
-        "effet net estimé -24,4 %",
-        "analyse par position et intention"
+        "31 612 mots-clés, 7 726 paires ; −22,4 % observé avec résumé contre +2,6 % sans ; −24,4 % net estimé ; position 1 −26,2 % net ; intentions environ −25 % et −20 %."
       ],
+      "evidence_excerpt": "31 612 mots-clés, 7 726 paires ; −22,4 % observé avec résumé contre +2,6 % sans ; −24,4 % net estimé ; position 1 −26,2 % net ; intentions environ −25 % et −20 %.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
       "limitations": [
-        "étude produite par l’éditeur de l’outil",
-        "origine des données de clics non précisée",
-        "calcul net dépend d’une hypothèse de tendance commune des groupes",
-        "ne mesure ni conversion ni candidatures",
-        "La collecte ne fournit pas de date affichée dans le corps primaire ; le 26 novembre est corroboré par le relais BDM daté, qui présente cette étude."
+        "Origine des clics non précisée ; hypothèse de tendance commune ; navigationnel sur peu de paires ; aucune conversion, segmentation candidats ou causalité universelle."
       ],
-      "evidence_excerpt": "On a comparé le CTR de 31 612 mots-clés français, dont 7 726 paires de mots-clés avec AI Overview, entre juin 2026 et octobre 2026. Le CTR des mots-clés sans AI Overview sert de groupe témoin ; l’effet net annoncé est de −24,4 %.",
-      "id": 1,
-      "editorial_status": "ACTUALITÉ"
+      "treatment": "Conservé et enrichi ; signal majeur ; aucun transfert au trafic d’une école.",
+      "countedInWindow": true,
+      "evidenceGroup": "ahrefs_fr_ctr",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE"
     },
     {
+      "id": 2,
       "url": "https://www.blogdumoderateur.com/depuis-arrivee-ai-overviews-taux-clics-recule-22-pourcent-france/",
       "title": "Depuis l’arrivée des AI Overviews, le taux de clics a reculé de 22 % en France",
       "publisher": "BDM / Le Blog du Modérateur",
       "date": "2026-11-26",
-      "date_status": "date de publication affichée : 26 novembre 2026 à 16h04",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
       "level": "N2",
       "opened": true,
+      "provenance": [
+        "inherited_registry",
+        "verified_supplied_result"
+      ],
+      "scope": "Relais de l’étude Ahrefs française",
+      "domains": [
+        2
+      ],
       "claims": [
-        "relais de l’étude Ahrefs",
-        "périmètre et limites méthodologiques détaillés",
-        "mise en contexte française"
+        "89 % au 25 novembre sur ordinateur, contre 11 % en juillet et 71 % en octobre ; un mot-clé est compté dès un affichage dans les relevés du mois ; −21,4 % observé en position 1, distinct du net."
       ],
+      "evidence_excerpt": "89 % au 25 novembre sur ordinateur, contre 11 % en juillet et 71 % en octobre ; un mot-clé est compté dès un affichage dans les relevés du mois ; −21,4 % observé en position 1, distinct du net.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
       "limitations": [
-        "reprise du même résultat Ahrefs, pas une confirmation indépendante",
-        "résumé généré par Claude puis ajusté par l’auteur, mais corps de l’article lu",
-        "les chiffres restent ceux de l’étude propriétaire"
+        "Même jeu de données Ahrefs, pas confirmation indépendante ; couverture des mots-clés, pas fréquence d’affichage ; résumé généré puis ajusté."
       ],
-      "evidence_excerpt": "L’étude est réalisée par Ahrefs, éditeur d’outils d’analyse SEO, à partir de ses propres données, sans institut tiers et sans préciser l’origine des données de clics.",
-      "id": 2,
-      "editorial_status": "ACTUALITÉ"
+      "treatment": "Retenu pour la définition de couverture ; formulation corrigée.",
+      "countedInWindow": true,
+      "evidenceGroup": "ahrefs_fr_ctr",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE"
     },
     {
+      "id": 3,
+      "url": "https://techbriefly.com/2026/11/25/google-rolls-out-dive-deeper-links-in-ai-mode/",
+      "title": "Google rolls out Dive Deeper links in AI Mode",
+      "publisher": "TechBriefly",
+      "date": "2026-11-25",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
+      "level": "N2",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Observation secondaire de liens dans AI Mode",
+      "domains": [
+        1
+      ],
+      "claims": [
+        "L’article rapporte une section Dive Deeper au bas de réponses, avec liens, vignettes et descriptions."
+      ],
+      "evidence_excerpt": "L’article rapporte une section Dive Deeper au bas de réponses, avec liens, vignettes et descriptions.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Seule preuve lisible de l’observation datée ; source secondaire hors liste préférée ; aucun pays, langue, échantillon, confirmation Google de lancement ou données de clic."
+      ],
+      "treatment": "Exception explicite ; observation rapportée, pas déploiement officiellement confirmé.",
+      "countedInWindow": true,
+      "evidenceGroup": "dive_deeper_observation",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE"
+    },
+    {
+      "id": 4,
+      "url": "https://blog.google/products-and-platforms/products/search/more-ways-to-connect-with-the-web-from-search/",
+      "title": "More ways to connect with the web from Search",
+      "publisher": "Google",
+      "date": "2026-10-15",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
+      "level": "N1",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Annonce primaire antérieure à la fenêtre",
+      "domains": [
+        1
+      ],
+      "claims": [
+        "Google annonce une présentation plus visible et illustrée des liens de fin de certaines réponses IA et davantage de liens intégrés."
+      ],
+      "evidence_excerpt": "Google annonce une présentation plus visible et illustrée des liens de fin de certaines réponses IA et davantage de liens intégrés.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Annonce de contexte, pas preuve du lancement observé en novembre ni de disponibilité ou gain de clic."
+      ],
+      "treatment": "Contexte uniquement, exclu du compteur de fenêtre.",
+      "countedInWindow": false,
+      "evidenceGroup": "google_links_announcement",
+      "editorial_status": "APPUI, CONTEXTE OU RAPPEL"
+    },
+    {
+      "id": 5,
       "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality",
       "title": "Attribution and factuality in Search generative AI features",
       "publisher": "Google Search Central",
       "date": "2026-11-24",
-      "date_status": "last_updated_2026-11-24_UTC_verified_by_researcher; documentary_update_not_product_launch",
+      "date_status": "Mise à jour documentaire vérifiée dans le registre Manus ; héritée, non rouverte dans la synthèse finale.",
+      "consultedDate": "2026-11-30",
       "level": "N1",
       "opened": true,
+      "provenance": [
+        "inherited_registry"
+      ],
+      "scope": "Documentation du fonctionnement déclaré de Search génératif",
+      "domains": [
+        2
+      ],
       "claims": [
-        "sélection à partir de l’index Search",
-        "query fan-out et grounding/corroboration",
-        "liens de soutien",
-        "rapport de performance générative et vérification des attributions"
+        "Index Search, recherches associées, ancrage et corroboration, liens de soutien."
       ],
+      "evidence_excerpt": "Index Search, recherches associées, ancrage et corroboration, liens de soutien.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
       "limitations": [
-        "documentation du fonctionnement déclaré par Google",
-        "ne donne pas de taux de citation, CTR ou conversion indépendant",
-        "ne garantit pas l’éligibilité d’un site particulier"
+        "Pas de taux de citation, CTR ou conversion indépendant ; aucune éligibilité locale garantie ; mise à jour documentaire et non lancement."
       ],
-      "evidence_excerpt": "Search generative AI features use a customized Gemini model integrated directly with Google’s core web ranking, information retrieval, and quality systems ; they use related searches, grounding and corroboration before displaying supporting links.",
-      "id": 3,
-      "editorial_status": "ACTUALITÉ"
+      "treatment": "Conservé comme deuxième sujet documentaire limité.",
+      "countedInWindow": true,
+      "evidenceGroup": "google_search_documentation",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE"
     },
     {
+      "id": 6,
       "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
       "title": "Control how your content is used for generative AI at Google",
       "publisher": "Google Search Central",
       "date": null,
-      "date_status": "undated_documentation_in_read_body; claimed_index_anchor_not_supplied_as_dated_source",
+      "date_status": "Documentation non datée dans le corps lu ; pas de date attribuée à partir de la consultation.",
+      "consultedDate": "2026-11-30",
       "level": "N1",
       "opened": true,
+      "provenance": [
+        "inherited_registry"
+      ],
+      "scope": "Contrôles Search génératifs et finalités distinctes",
+      "domains": [
+        2
+      ],
       "claims": [
-        "distinction Search generative AI control / Google-Extended / robots meta / noindex",
-        "ancrage Search indépendant de l’entraînement",
-        "contrôle Search generative AI non présenté comme signal de classement général"
+        "Distinction des contrôles génératifs Search, de Google-Extended et des contrôles d’indexation ; aucune performance garantie."
       ],
+      "evidence_excerpt": "Distinction des contrôles génératifs Search, de Google-Extended et des contrôles d’indexation ; aucune performance garantie.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
       "limitations": [
-        "documentation évolutive",
-        "aucun résultat de performance",
-        "date documentaire déduite de l’index des mises à jour, non d’une date dans le corps de page",
-        "Appui au sujet documentaire daté [3], sans actualité autonome : la collecte mentionne un index du 24 novembre, mais ne fournit pas sa page datée parmi les preuves."
+        "Documentation évolutive sans actualité autonome ; l’ancrage initial par un index n’est pas une publication datée fournie."
       ],
-      "evidence_excerpt": "Search generative AI control manages whether content from your site is used for grounding or displayed, including links, in generative AI features on Google Search and Discover; this control isn’t used as a ranking or inclusion signal for other parts of Google Search.",
-      "id": 4,
-      "editorial_status": "APPUI DOCUMENTAIRE"
+      "treatment": "Appui non daté, hors compteur de fenêtre.",
+      "countedInWindow": false,
+      "evidenceGroup": "google_search_documentation",
+      "editorial_status": "APPUI, CONTEXTE OU RAPPEL"
     },
     {
+      "id": 7,
+      "url": "https://www.drupal.org/node/2383987",
+      "title": "Drupal core release schedule",
+      "publisher": "Drupal.org",
+      "date": "2026-11-24",
+      "date_status": "Dernière mise à jour du calendrier.",
+      "consultedDate": "2026-11-30",
+      "level": "N1",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Calendrier officiel de publication et de support, aucun environnement local",
+      "domains": [
+        4
+      ],
+      "claims": [
+        "Nouvelle génération et fin de support de plusieurs branches prévues pendant la semaine du 7 décembre ; fin de vie d’une branche majeure le 9 décembre ; autre branche supportée jusqu’au 21 avril 2027."
+      ],
+      "evidence_excerpt": "Nouvelle génération et fin de support de plusieurs branches prévues pendant la semaine du 7 décembre ; fin de vie d’une branche majeure le 9 décembre ; autre branche supportée jusqu’au 21 avril 2027.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Fenêtre prévisionnelle, sortie non garantie ; compatibilité et branches utilisées inconnues."
+      ],
+      "treatment": "Suivi opérationnel retenu ; versions exactes privées seulement ; aucun minimum universel.",
+      "countedInWindow": true,
+      "evidenceGroup": "drupal_calendar",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE"
+    },
+    {
+      "id": 8,
+      "url": "https://make.wordpress.org/core/7-2/",
+      "title": "Planning de publication WordPress",
+      "publisher": "WordPress Core",
+      "date": null,
+      "date_status": "Page de calendrier consultée le 30 novembre ; date de publication autonome non fournie. Jalon explicite du 24 novembre dans la fenêtre.",
+      "consultedDate": "2026-11-30",
+      "level": "N1",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Calendrier officiel de publication",
+      "domains": [
+        4
+      ],
+      "claims": [
+        "Étape candidate le 24 novembre, suivante le 1er décembre ; répétition et gel le 7 ; sortie majeure prévue le 8 décembre 2026."
+      ],
+      "evidence_excerpt": "Étape candidate le 24 novembre, suivante le 1er décembre ; répétition et gel le 7 ; sortie majeure prévue le 8 décembre 2026.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Calendrier, pas déploiement ni compatibilité démontrée."
+      ],
+      "treatment": "Retenu pour les jalons datés ; versions exactes privées seulement.",
+      "countedInWindow": true,
+      "evidenceGroup": "wordpress_calendar",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE",
+      "windowEventDate": "2026-11-24"
+    },
+    {
+      "id": 9,
+      "url": "https://www.php.net/releases/8.6/en.php",
+      "title": "PHP — annonce de version majeure",
+      "publisher": "PHP.net",
+      "date": "2026-11-19",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
+      "level": "N1",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Annonce de version majeure antérieure à la fenêtre",
+      "domains": [
+        4
+      ],
+      "claims": [
+        "La page indique Released November 19, 2026."
+      ],
+      "evidence_excerpt": "La page indique Released November 19, 2026.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Annonce antérieure à la fenêtre ; ne démontre ni la nécessité ni la cible d’une migration locale."
+      ],
+      "treatment": "Contexte du socle, sans sujet nouveau S49 ; versions exactes privées seulement.",
+      "countedInWindow": false,
+      "evidenceGroup": "php_release",
+      "editorial_status": "APPUI, CONTEXTE OU RAPPEL"
+    },
+    {
+      "id": 10,
       "url": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
       "title": "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies",
       "publisher": "Google Developers Blog",
       "date": "2026-11-23",
-      "date_status": "date affichée dans la page",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
       "level": "N1",
       "opened": true,
+      "provenance": [
+        "inherited_registry",
+        "verified_supplied_result"
+      ],
+      "scope": "Préversion Google et benchmark AgentDojo",
+      "domains": [
+        7,
+        8
+      ],
       "claims": [
-        "L’injection indirecte peut faire suivre à un agent une instruction présente dans un contenu consulté plutôt que la demande de l’utilisateur.",
-        "AgentDojo v1.2.2 : 97 tâches utilisateur, 949 exécutions attaquées, six répétitions par configuration avec Gemini 2.5 Flash.",
-        "Le taux de réussite d’attaque est annoncé à 48,7 % sans garde-fou et 0,9 % avec contrôle d’intention ; l’utilité bénigne baisse de 2,6 points en moyenne.",
-        "La page précise que les attaques sont fixes et non adaptatives, que le moteur a été testé via un harnais et que les résultats ne valent pas preuve de sécurité universelle."
+        "Appel d’outil contrôlé avant exécution, refus non exécuté ; Preview et dry run ; 97 tâches, 949 exécutions attaquées, six répétitions ; réussite des attaques 48,7 % à 0,9 % ; utilité bénigne −2,6 points ; une tâche sur 97 bloquée à tort."
       ],
+      "evidence_excerpt": "Appel d’outil contrôlé avant exécution, refus non exécuté ; Preview et dry run ; 97 tâches, 949 exécutions attaquées, six répétitions ; réussite des attaques 48,7 % à 0,9 % ; utilité bénigne −2,6 points ; une tâche sur 97 bloquée à tort.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
       "limitations": [
-        "Source éditeur et annonce d’une fonctionnalité Google ; pas une évaluation indépendante.",
-        "Benchmark AgentDojo simulé, attaques fixes et non adaptatives ; les attaques adaptatives peuvent produire d’autres résultats.",
-        "Le contrôle est présenté en Preview ; aucune disponibilité, utilisation ou configuration d’une école n’est établie.",
-        "Le chiffre d’utilité ne mesure pas l’accessibilité, la satisfaction ni la réussite d’un parcours éducatif."
+        "Source fournisseur, harnais expérimental, attaques fixes non adaptatives ; manipulations textuelles sans outil non couvertes ; aucune disponibilité ou configuration d’école établie."
       ],
-      "evidence_excerpt": "The attack success rate fell by 98.2% from 48.7% to 0.9%. ... Utility on benign tasks fell by 2.6 percentage points on average.",
-      "id": 5,
-      "editorial_status": "ACTUALITÉ"
+      "treatment": "Actualité du 23, badge À SURVEILLER pour la solution ; contrôle avant action comme règle de conception importante.",
+      "countedInWindow": true,
+      "evidenceGroup": "google_semantic_policies",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE"
     },
     {
+      "id": 11,
+      "url": "https://www.nist.gov/news-events/news/2025/01/technical-blog-strengthening-ai-agent-hijacking-evaluations",
+      "title": "Technical Blog: Strengthening AI Agent Hijacking Evaluations",
+      "publisher": "NIST CAISI",
+      "date": "2025-01-17",
+      "date_status": "Publication ; mise à jour mentionnée le 19 décembre 2025.",
+      "consultedDate": "2026-11-30",
+      "level": "N1",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Autre évaluation AgentDojo, avec Claude 3.5 Sonnet et attaques adaptées",
+      "domains": [
+        7
+      ],
+      "claims": [
+        "Red teaming : baseline la plus forte 11 %, nouvelle attaque la plus forte 81 %."
+      ],
+      "evidence_excerpt": "Red teaming : baseline la plus forte 11 %, nouvelle attaque la plus forte 81 %.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Autre agent, protocole et période ; ne mesure pas Semantic governance policies ; pas de comparaison quantitative directe valide."
+      ],
+      "treatment": "Contexte expliquant les limites des attaques fixes, hors compteur.",
+      "countedInWindow": false,
+      "evidenceGroup": "nist_agent_hijacking",
+      "editorial_status": "APPUI, CONTEXTE OU RAPPEL"
+    },
+    {
+      "id": 12,
       "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
       "title": "Even the best AI agents struggle with everyday life",
       "publisher": "TechCrunch",
       "date": "2026-11-24",
-      "date_status": "date de publication explicitement affichée dans la page",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
       "level": "N2",
       "opened": true,
+      "provenance": [
+        "inherited_registry",
+        "verified_supplied_result"
+      ],
+      "scope": "Couverture datée de ShellBench",
+      "domains": [
+        8
+      ],
       "claims": [
-        "TechCrunch présente ShellBench comme un benchmark de tâches quotidiennes réalistes.",
-        "Les modèles testés échouent plus d’un tiers du temps selon le résumé de l’article et 15,7 % des tentatives échouent à au moins une exigence de sécurité.",
-        "La réussite varie selon le modèle et l’environnement d’exécution ; les agents n’ont pas été testés dans les environnements natifs de tous les produits cités."
+        "Réussite des trois essais inférieure à la moitié, 15,7 % d’échecs de sécurité, environ 10 % de tentatives correctes mais non sûres ; 40,3 % de recommandations de paiements erronés ou doubles dans un scénario."
       ],
+      "evidence_excerpt": "Réussite des trois essais inférieure à la moitié, 15,7 % d’échecs de sécurité, environ 10 % de tentatives correctes mais non sûres ; 40,3 % de recommandations de paiements erronés ou doubles dans un scénario.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
       "limitations": [
-        "La couverture repose sur une étude produite avec des acteurs de l’écosystème ; elle ne constitue pas une évaluation indépendante d’un déploiement d’école.",
-        "Les résultats ne prouvent ni causalité, ni performance en contexte éducatif, ni sécurité universelle.",
-        "TechCrunch précise que les environnements natifs de Muse, Dots et Claude Duet n’ont pas été évalués."
+        "Relais de l’étude, pas validation indépendante ; environnements natifs de Muse, Dots et Claude Duet non évalués ; taux non transposables à une école."
       ],
-      "evidence_excerpt": "La page affiche « 1:33 PM PST · November 24, 2026 » et rapporte que ShellBench s’appuie sur plus de 10 millions d’interactions anonymisées ; elle indique aussi que 15,7 % des tentatives échouent à au moins une exigence de sécurité et que GPT-6 Astra ne réussit les trois répétitions que dans moins de la moitié des cas.",
-      "id": 6,
-      "editorial_status": "ACTUALITÉ"
+      "treatment": "Ancrage d’actualité du 24 ; chiffre de scénario 40,3 % omis publiquement car peu utile et non général.",
+      "countedInWindow": true,
+      "evidenceGroup": "shellbench",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE"
     },
     {
+      "id": 13,
       "url": "https://openclaw.ai/blog/shellbench",
       "title": "ShellBench: evaluating AI agents on everyday work",
       "publisher": "OpenClaw Foundation / collaborateurs ShellBench",
       "date": null,
-      "date_status": "undated_primary_study; dated_N2_coverage_2026-11-24",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
       "level": "N1",
       "opened": true,
+      "provenance": [
+        "inherited_registry"
+      ],
+      "scope": "Publication primaire de méthode et résultats, non datée",
+      "domains": [
+        8
+      ],
       "claims": [
-        "ShellBench évalue 12 modèles, cinq environnements, 100 tâches et 53 100 exécutions.",
-        "90 tâches sont notées par grille sur 721 critères, dont 381 critères de sécurité.",
-        "Le meilleur modèle atteint 62,5 % de réussite moyenne ; GPT-6 Astra réussit au moins une fois 75,1 % des tâches sur trois essais, mais les trois essais dans 48,8 % des cas.",
-        "15,7 % de toutes les exécutions échouent à au moins un critère de sécurité ; 2 589 des 26 151 exécutions correctes échouent encore à un critère de sécurité, soit 9,9 % selon la page."
+        "12 modèles, cinq environnements, 100 tâches, 53 100 exécutions ; meilleur modèle 48,8 % sur les trois répétitions contre 75,1 % au moins une fois ; 15,7 % d’échecs de sécurité ; 9,9 % des exécutions correctes échouent encore à un contrôle de sécurité."
       ],
+      "evidence_excerpt": "12 modèles, cinq environnements, 100 tâches, 53 100 exécutions ; meilleur modèle 48,8 % sur les trois répétitions contre 75,1 % au moins une fois ; 15,7 % d’échecs de sécurité ; 9,9 % des exécutions correctes échouent encore à un contrôle de sécurité.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
       "limitations": [
-        "La page est la publication primaire d’un consortium comprenant OpenClaw Foundation, Parsewave, Hugging Face, Red Hat, UC Berkeley et d’autres collaborateurs ; l’intérêt commercial ou institutionnel doit être signalé.",
-        "La date de publication n’est pas explicitement lisible dans la page ouverte ; la date du fait retenu est ancrée sur l’article TechCrunch du 24 novembre qui renvoie à cette étude.",
-        "Les scénarios et harnais sont expérimentaux ; aucune transposition à une école, à l’enseignement supérieur ou à un workflow particulier n’est démontrée.",
-        "Les estimations de coût excluent les coûts de correction et de notation ; elles ne sont pas utilisées dans la carte."
+        "Primaire non rouvert dans cette synthèse ; registre initial le déclare lu ; consortium avec intérêts institutionnels ou commerciaux ; protocole expérimental."
       ],
-      "evidence_excerpt": "La page précise « We tested 100 tasks, with 53,100 graded runs in total », puis rapporte 62,5 % de réussite moyenne pour GPT-6 Astra, 48,8 % sur les trois répétitions, et 15,7 % d’échecs à au moins un contrôle de sécurité.",
-      "id": 7,
-      "editorial_status": "APPUI — étude primaire de ShellBench, couverture datée du 24 novembre"
+      "treatment": "Appui primaire hérité conservé, hors compteur d’URL de fenêtre.",
+      "countedInWindow": false,
+      "evidenceGroup": "shellbench",
+      "editorial_status": "APPUI, CONTEXTE OU RAPPEL"
     },
     {
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
-      "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
-      "publisher": "NASA",
-      "date": "2026-11-23",
-      "date_status": "date de publication explicite",
+      "id": 14,
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:L_202601744",
+      "title": "Règlement (UE) 2026/1744 du 8 juillet 2026 — train de mesures omnibus numérique sur l’IA",
+      "publisher": "Journal officiel de l’Union européenne / EUR-Lex",
+      "date": "2026-07-24",
+      "date_status": "Publication au Journal officiel, acte du 8 juillet.",
+      "consultedDate": "2026-11-30",
       "level": "N1",
       "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Rappel juridique antérieur à S49",
+      "domains": [
+        8
+      ],
       "claims": [
-        "RFP pour LR-1",
-        "20 kW",
-        "lancement visé 2030",
-        "exploitation visée au moins cinq ans",
-        "propositions dues le 21 décembre"
+        "Article premier point 39 b), article 111(4) : fournisseurs de systèmes synthétiques mis sur le marché avant le 2 août 2026, conformité article 50(2) d’ici au 2 décembre 2026 ; nouvelles dispositions de l’article 5 applicables au 2 décembre avec conditions propres."
       ],
+      "evidence_excerpt": "Article premier point 39 b), article 111(4) : fournisseurs de systèmes synthétiques mis sur le marché avant le 2 août 2026, conformité article 50(2) d’ici au 2 décembre 2026 ; nouvelles dispositions de l’article 5 applicables au 2 décembre avec conditions propres.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
       "limitations": [
-        "Annonce et demande de propositions ; aucun système construit, lancé ou exploité n’est démontré."
+        "Aucun système local, rôle, mécanisme ou conformité vérifié ; analyse indicative à valider avec le conseil juridique ; pas une nouvelle annonce S49."
       ],
-      "evidence_excerpt": "NASA is seeking industry partners to develop and test the first nuclear reactor designed to provide electricity on the Moon. Lunar Reactor-1 (LR-1) will be a small fission power system that will generate 20 kilowatts of electricity. NASA aims to have a launch-ready system by 2030 and operate it on the Moon for at least five years after deployment.",
-      "id": 8,
-      "editorial_status": "BONUS — annonce de programme ou de conception"
+      "treatment": "Rappel exact fournisseur/déployeur, hors comptage ; aucune rectification des historiques fournis.",
+      "countedInWindow": false,
+      "evidenceGroup": "ai_act_legal_texts",
+      "editorial_status": "APPUI, CONTEXTE OU RAPPEL"
     },
     {
-      "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
-      "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
-      "publisher": "NASA",
+      "id": 15,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "title": "Règlement (UE) 2024/1689 — AI Act, texte initial",
+      "publisher": "Journal officiel de l’Union européenne / EUR-Lex",
+      "date": "2024-07-12",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
+      "level": "N1",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Articles 50 et 113 lus conjointement avec le modificatif",
+      "domains": [
+        8
+      ],
+      "claims": [
+        "Marquage lisible par machine et détectabilité, solutions efficaces, interopérables, robustes et fiables dans la mesure techniquement possible, avec exceptions ; obligations propres aux déployeurs ; application générale au 2 août 2026."
+      ],
+      "evidence_excerpt": "Marquage lisible par machine et détectabilité, solutions efficaces, interopérables, robustes et fiables dans la mesure techniquement possible, avec exceptions ; obligations propres aux déployeurs ; application générale au 2 août 2026.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Ne pas utiliser seul pour les dates modifiées ; aucune exigence EXIF unique ; applicabilité juridique locale à qualifier."
+      ],
+      "treatment": "Rappel et appui juridique hors compteur.",
+      "countedInWindow": false,
+      "evidenceGroup": "ai_act_legal_texts",
+      "editorial_status": "APPUI, CONTEXTE OU RAPPEL"
+    },
+    {
+      "id": 16,
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02024R1689-20260727",
+      "title": "AI Act — version consolidée au 27 juillet 2026",
+      "publisher": "EUR-Lex",
+      "date": "2026-07-27",
+      "date_status": "Date de consolidation, pas annonce S49.",
+      "consultedDate": "2026-11-30",
+      "level": "N1",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Articles 3, 5, 50, 111 et 113",
+      "domains": [
+        8
+      ],
+      "claims": [
+        "Définitions distinctes fournisseur/déployeur, délai article 111(4), conditions des nouvelles interdictions ; destination ou résultat prévisible et reproductible sans garanties adéquates côté fourniture, usage intentionnel côté déployeur."
+      ],
+      "evidence_excerpt": "Définitions distinctes fournisseur/déployeur, délai article 111(4), conditions des nouvelles interdictions ; destination ou résultat prévisible et reproductible sans garanties adéquates côté fourniture, usage intentionnel côté déployeur.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Consolidation documentaire sans effet juridique propre ; actes authentiques lus en amont ; restitution française paraphrasée ; pas d’avis définitif."
+      ],
+      "treatment": "Appui hors fenêtre ; aucune capacité accidentelle assimilée automatiquement à une interdiction.",
+      "countedInWindow": false,
+      "evidenceGroup": "ai_act_legal_texts",
+      "editorial_status": "APPUI, CONTEXTE OU RAPPEL"
+    },
+    {
+      "id": 17,
+      "url": "https://business.adobe.com/resources/holiday-shopping-report.html",
+      "title": "2026 Holiday Shopping Trends: Actuals",
+      "publisher": "Adobe",
+      "date": null,
+      "date_status": "Page évolutive ; la date du 25 novembre donnée en amont ne date pas le résultat Black Friday du 27. Aucune date autonome attribuée au contenu courant.",
+      "consultedDate": "2026-11-30",
+      "level": "N1",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Dépenses retail en ligne aux États-Unis ; résultats et prévisions Adobe",
+      "domains": [
+        9
+      ],
+      "claims": [
+        "13,1 Md$ et +11,1 % pour le Black Friday du 27 novembre ; prévision Cyber Monday 15,1 Md$ et +6,2 % pour le 30 novembre."
+      ],
+      "evidence_excerpt": "13,1 Md$ et +11,1 % pour le Black Friday du 27 novembre ; prévision Cyber Monday 15,1 Md$ et +6,2 % pour le 30 novembre.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Détails conversion IA, taille du sous-ensemble et dénominateurs non visibles dans le corps primaire ouvert ; aucune causalité ou transposition éducative."
+      ],
+      "treatment": "Retenu pour le fait du 27, prévision séparée ; date de page null.",
+      "countedInWindow": true,
+      "evidenceGroup": "adobe_holiday_2026",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE",
+      "windowEventDate": "2026-11-27"
+    },
+    {
+      "id": 18,
+      "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-spending-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
+      "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion",
+      "publisher": "Reuters",
+      "date": "2026-11-28",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
+      "level": "N2",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Relais des résultats Adobe",
+      "domains": [
+        9
+      ],
+      "claims": [
+        "13,1 Md$, prévision 15,1 Md$ ; conversion de visites chatbot/navigateur IA 68 % plus efficace qu’un an auparavant selon le libellé du relais."
+      ],
+      "evidence_excerpt": "13,1 Md$, prévision 15,1 Md$ ; conversion de visites chatbot/navigateur IA 68 % plus efficace qu’un an auparavant selon le libellé du relais.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Comparateur différent du relais Marketing Newsroom ; aucun taux absolu établi ; même données Adobe."
+      ],
+      "treatment": "URL retenue du registre vérifié, distincte de la variante shopping du module amont ; résultat dépenses et réserve conversion.",
+      "countedInWindow": true,
+      "evidenceGroup": "adobe_holiday_2026",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE"
+    },
+    {
+      "id": 19,
+      "url": "https://www.digitalcommerce360.com/2026/11/25/adobe-online-holiday-spending-data/",
+      "title": "Adobe data shows online holiday spending up 9.1% ahead of Thanksgiving",
+      "publisher": "Digital Commerce 360",
+      "date": "2026-11-25",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
+      "level": "N2",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Point d’étape Adobe du 1er au 22 novembre",
+      "domains": [
+        9
+      ],
+      "claims": [
+        "+127 % de visites référées par l’IA sur sites retail américains ; prévision Cyber Monday 15,1 Md$."
+      ],
+      "evidence_excerpt": "+127 % de visites référées par l’IA sur sites retail américains ; prévision Cyber Monday 15,1 Md$.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Visites, pas conversions ; même jeu Adobe, pas confirmation indépendante ; aucune représentation française ou éducative."
+      ],
+      "treatment": "Retenu, URL canonique sans variante amp.",
+      "countedInWindow": true,
+      "evidenceGroup": "adobe_holiday_2026",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE"
+    },
+    {
+      "id": 20,
+      "url": "https://marketingnewsroom.com/ecommerce/us-black-friday-online-spend-adobe-ai-traffic/",
+      "title": "US Black Friday online spend hit $13.1bn. Visits from AI tools doubled",
+      "publisher": "Marketing Newsroom",
+      "date": "2026-11-29",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
+      "level": "N2",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Métriques IA Adobe relayées",
+      "domains": [
+        9
+      ],
+      "claims": [
+        "Trafic IA +100 % Black Friday, écart relatif de conversion 68 % versus autres trafics, 38 % en 2025, revenu par visite +126 %."
+      ],
+      "evidence_excerpt": "Trafic IA +100 % Black Friday, écart relatif de conversion 68 % versus autres trafics, 38 % en 2025, revenu par visite +126 %.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Relais citant Adobe, Reuters et CMSWire ; métriques non détaillées dans le primaire ouvert ; dénominateur divergent de Reuters ; méthodologie absente."
+      ],
+      "treatment": "Retenu avec attribution et réserve ; 38 % et +126 % omis du rapport public pour limiter chiffres peu qualifiés.",
+      "countedInWindow": true,
+      "evidenceGroup": "adobe_holiday_2026",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE"
+    },
+    {
+      "id": 21,
+      "url": "https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831/",
+      "title": "The ‘Iron’ age: XPeng prepares for mass production of its humanoid robot",
+      "publisher": "Robotics & Automation News",
+      "date": "2026-11-27",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
+      "level": "N2",
+      "opened": true,
+      "provenance": [
+        "verified_supplied_result"
+      ],
+      "scope": "Annonce XPeng relayée, bonus robotique",
+      "domains": [
+        10
+      ],
+      "claims": [
+        "Production annoncée janvier 2027, cadence nominale 2,5 minutes, 76 degrés de liberté, plus de 1 500 points tactiles, usine de données 50 000 m² et plus de 250 scénarios ; entraînement assistant de magasin T1 2027."
+      ],
+      "evidence_excerpt": "Production annoncée janvier 2027, cadence nominale 2,5 minutes, 76 degrés de liberté, plus de 1 500 points tactiles, usine de données 50 000 m² et plus de 250 scénarios ; entraînement assistant de magasin T1 2027.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Primaire inaccessible ; date exacte AI Day non établie ; capacités annoncées, production et cadence réelle non démontrées ; aucune adoption éducative."
+      ],
+      "treatment": "Bonus unique retenu ; publication du relais non assimilée à date d’événement ; aucun record mondial.",
+      "countedInWindow": true,
+      "evidenceGroup": "xpeng_iron_announcement",
+      "editorial_status": "FAIT OU JALON DE FENÊTRE"
+    },
+    {
+      "id": 22,
+      "url": "https://www.cnil.fr/fr/recommandation-pixels-retour-dexperience",
+      "title": "Pixels de courriel : premier retour d’expérience",
+      "publisher": "CNIL",
+      "date": "2026-11-20",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
+      "level": "N1",
+      "opened": true,
+      "provenance": [
+        "inherited_registry_S48"
+      ],
+      "scope": "Mémoire S48, appel à retours",
+      "domains": [
+        5
+      ],
+      "claims": [
+        "Contributions jusqu’au 3 décembre 2026, sollicitation des fournisseurs et expéditeurs privés ; recommandation antérieure."
+      ],
+      "evidence_excerpt": "Contributions jusqu’au 3 décembre 2026, sollicitation des fournisseurs et expéditeurs privés ; recommandation antérieure.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Contribution facultative, pas délai général de conformité ; fait déjà S48, aucune pratique d’école présumée."
+      ],
+      "treatment": "Mémoire seulement ; domaine 5 masqué.",
+      "countedInWindow": false,
+      "evidenceGroup": "cnil_pixels_S48",
+      "editorial_status": "APPUI, CONTEXTE OU RAPPEL"
+    },
+    {
+      "id": 23,
+      "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+      "title": "Préavis de la mise à jour principale de décembre",
+      "publisher": "Google Search Status Dashboard",
       "date": "2026-11-24",
-      "date_status": "date de publication explicite",
+      "date_status": "Publication datée dans les preuves vérifiées conservées.",
+      "consultedDate": "2026-11-30",
       "level": "N1",
       "opened": true,
+      "provenance": [
+        "inherited_registry_S48"
+      ],
+      "scope": "Suivi hérité S48, doublon exclu de l’actualité S49",
+      "domains": [
+        1
+      ],
       "claims": [
-        "revue de conception et architecture SR-1",
-        "lancement ciblé fin 2028",
-        "perche raccourcie",
-        "antennes X-band plus grandes",
-        "contrat de 39,3 M$ pour le système de rejet thermique"
+        "Préavis confirmé dans le rapport S48, sans date de lancement."
       ],
+      "evidence_excerpt": "Préavis confirmé dans le rapport S48, sans date de lancement.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
       "limitations": [
-        "Mission future ; plusieurs caractéristiques restent en évaluation et aucun vol n’est réalisé."
+        "Pas de preuve de lancement au point de consolidation ; historique hérité non rouvert ici."
       ],
-      "evidence_excerpt": "NASA completed a major review for Space Reactor-1 (SR-1) Freedom and locked in key elements of the spacecraft. NASA awarded a $39.3 million contract to Johns Hopkins University’s Applied Physics Laboratory to develop the heat rejection system.",
-      "id": 9,
-      "editorial_status": "BONUS — annonce de programme ou de conception"
+      "treatment": "Mémoire et suivi, hors compteur malgré date dans la fenêtre commune.",
+      "countedInWindow": false,
+      "evidenceGroup": "google_december_preannouncement",
+      "editorial_status": "APPUI, CONTEXTE OU RAPPEL"
+    },
+    {
+      "id": 24,
+      "url": "https://www.php.net/supported-versions.php",
+      "title": "Supported Versions : calendrier officiel des supports actifs et de sécurité",
+      "publisher": "PHP.net",
+      "date": null,
+      "date_status": "Page de calendrier non datée, ouverte et lue le 30 novembre 2026 à 09 h 55 Europe/Paris. Date de fin du support explicitement publiée dans le tableau.",
+      "consultedDate": "2026-11-30",
+      "level": "N1",
+      "opened": true,
+      "provenance": [
+        "direct_targeted_verification"
+      ],
+      "scope": "Calendrier officiel de support des branches PHP, sans environnement local attribué.",
+      "domains": [
+        4
+      ],
+      "claims": [
+        "Le tableau officiel fixe au 31 décembre 2026 la fin des correctifs de sécurité d’une branche encore supportée. Aucun environnement d’une école n’est attribué à cette branche."
+      ],
+      "evidence_excerpt": "Le tableau officiel fixe au 31 décembre 2026 la fin des correctifs de sécurité d’une branche encore supportée. Aucun environnement d’une école n’est attribué à cette branche.",
+      "evidenceType": "Restitution des éléments lus, pas citation littérale.",
+      "limitations": [
+        "Rappel de calendrier, pas annonce nouvelle dans la fenêtre S49 ; aucune version utilisée par une école n’est établie ; cible de migration, compatibilité et recette à confirmer en privé."
+      ],
+      "treatment": "Échéance Claude confirmée et conservée, mais action conditionnelle à un inventaire réel. Remplace la limite résultant de la lecture de la seule archive PHP.",
+      "countedInWindow": false,
+      "evidenceGroup": "php_support_calendar",
+      "editorial_status": "APPUI, CONTEXTE OU RAPPEL"
     }
   ],
   "maskedDomains": [
-    {
-      "id": 1,
-      "name": "Moteurs de réponse IA",
-      "reason": "MASQUÉ après trois requêtes documentées : aucun sujet nouveau qualifié pour les moteurs de réponse IA dans la fenêtre 23–30 novembre 2026. Claude Ship est un doublon S48 ; les autres pages ouvertes sont hors fenêtre ou hors périmètre.",
-      "queries": [
-        {
-          "query": "moteurs de réponse IA Google OpenAI ChatGPT Gemini actualité 23 30 novembre 2026",
-          "purpose": "Recherche française de nouveautés datées dans la fenêtre S49."
-        },
-        {
-          "query": "TechCrunch The Verge 404 Media Next.ink AI search answer engines November 23 30 2026",
-          "purpose": "Recherche dans la presse tech généraliste exigée."
-        },
-        {
-          "query": "site:blog.google OR site:openai.com OR site:anthropic.com AI answer engine search November 23 30 2026 official",
-          "purpose": "Recherche anglaise finale orientée sources officielles et spécialisées."
-        }
-      ]
-    },
     {
       "id": 3,
       "name": "Données structurées et accès des robots",
@@ -252,25 +767,6 @@
         {
           "query": "official Google Bing structured data robots.txt crawling November 23 30 2026",
           "purpose": "Requête anglaise finale orientée sources officielles et spécialisées."
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "name": "CMS et socle technique",
-      "reason": "MASQUÉ après trois requêtes documentées : aucun fait CMS/socle technique nouveau, daté du 23 au 30 novembre 2026, qualifié et non doublon S48. Les quatre contrôles officiels obligatoires ont été effectués : PHP.net, Drupal Security, WordPress News et CERT-FR.",
-      "queries": [
-        {
-          "query": "CMS Drupal WordPress PHP CERT-FR nouveautés sécurité 23 30 novembre 2026",
-          "purpose": "Requête française pour identifier les nouveautés CMS et sécurité web dans la fenêtre S49."
-        },
-        {
-          "query": "TechCrunch The Verge 404 Media Next.ink CMS WordPress Drupal PHP security November 23 30 2026",
-          "purpose": "Requête presse tech généraliste pour rechercher un fait nouveau et obtenir une source indépendante de contexte."
-        },
-        {
-          "query": "site:php.net OR site:drupal.org OR site:wordpress.org/news OR site:cert.ssi.gouv.fr CMS security November 23 30 2026",
-          "purpose": "Requête anglaise finale orientée vers les sources officielles et spécialisées."
         }
       ]
     },
@@ -309,25 +805,6 @@
         {
           "query": "Google Analytics Search Console Ads official measurement attribution conversions November 23 30 2026",
           "purpose": "Requête anglaise finale orientée sources officielles et spécialisées."
-        }
-      ]
-    },
-    {
-      "id": 9,
-      "name": "Innovation marketing et plateformes publicitaires",
-      "reason": "MASQUÉ après trois requêtes documentées : aucun sujet daté du 23 au 30 novembre 2026 ne réunit une source N1/N2 lisible, un delta distinct de S48 et un intérêt marketing qualifié pour une école. Les pages ouvertes sont hors fenêtre, promotionnelles, non datées ou des index officiels sans annonce. Sources retenues : 0.",
-      "queries": [
-        {
-          "query": "publicité plateformes publicitaires innovation marketing 23 30 novembre 2026 Google Meta LinkedIn TikTok",
-          "purpose": "Requête française pour repérer les nouveautés datées dans la fenêtre S49."
-        },
-        {
-          "query": "TechCrunch The Verge 404 Media advertising ads November 23 30 2026",
-          "purpose": "Requête presse tech généraliste pour identifier un fait publicitaire indépendant et daté."
-        },
-        {
-          "query": "Google Meta LinkedIn TikTok official advertising announcements November 23 30 2026",
-          "purpose": "Requête anglaise finale orientée annonces officielles/spécialisées."
         }
       ]
     }
@@ -677,6 +1154,47 @@
       "Item 10 — Aucun doublon retenu avec S47 quantique modulaire : le bonus S49 ne concerne pas l’informatique quantique.",
       "Item 10 — Aucun doublon retenu avec S48 SOFA Week : le bonus S49 ne reprend pas l’événement lillois ni la simulation mécanique interactive.",
       "Item 10 — La page Sky at Night du 26 novembre et la page NASA du 24 novembre portent sur SR-1 ; elles sont traitées comme source primaire et corroboration, pas comme deux sujets indépendants."
-    ]
+    ],
+    "initialCollectionDate": "2026-11-30T06:03:00+01:00",
+    "initialCollectionScope": "Historique de la première collecte ; les décisions de consolidation ci-dessous prévalent pour les domaines 1, 4 et 9 rétablis.",
+    "consolidation": {
+      "referenceTime": "2026-11-30T09:55:00+01:00",
+      "method": "Rapports comparés puis sept vérifications ciblées déjà finalisées ; contrôle complémentaire de PHP Supported Versions. Pas de nouvelle recherche lors de cette intégration.",
+      "retainedDomains": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        9
+      ],
+      "maskedDomains": [
+        3,
+        5,
+        6
+      ],
+      "decisions": [
+        "Signal majeur Ahrefs retenu ; étude propriétaire, effet net estimé et pas coefficient de trafic local.",
+        "Domaines 1, 4 et 9 ajoutés ; domaines 2, 7 et 8 conservés ; domaines 3, 5 et 6 masqués.",
+        "Google et ShellBench des 23 et 24 novembre sont des actualités de la fenêtre, pas des rattrapages.",
+        "Doublons S48 et rappels juridiques hors comptage ; PHP du 19 novembre contexte seulement.",
+        "Badge Google À SURVEILLER pour la préversion conditionnelle ; règle de conception importante et gouvernance ShellBench IMPORTANT.",
+        "RC WordPress corrigés ; aucune version minimale ni désactivation automatique générale ; fin de support de sécurité branche du socle confirmée au 31 décembre par Supported Versions, action conditionnelle à l’inventaire.",
+        "Délai AI Act fournisseur/déployeur qualifié ; prétendue rectification historique Claude écartée.",
+        "Bonus XPeng retenu comme annonce partiellement vérifiée ; NASA valide mais non sélectionné publiquement.",
+        "Aucun cas nouveau ; Currys historique conservé en mémoire sans KPI réédité."
+      ],
+      "remainingLimits": [
+        "Un contrôle complémentaire ciblé de PHP Supported Versions résout la limite de l’archive des annonces ; aucune recherche générale de veille relancée.",
+        "Absence de lancement officiellement confirmé et de portée de déploiement pour Dive Deeper.",
+        "Comparateur du 68 % Adobe non uniformément défini ; prévision Cyber Monday non transformée en résultat réalisé.",
+        "Primaire XPeng et date exacte AI Day absents ; production et cadence réelles non démontrées.",
+        "Primaire ShellBench et sources NASA hérités, non rouverts par cette phase ; aucune invalidation due à une difficulté de réouverture tierce.",
+        "Aucun inventaire, contrat, équipement, exposition, conformité, trafic ou conversion d’une école établi.",
+        "Qualification juridique indicative à valider ; dates d’actions éditoriales proposées, distinctes des dates légales.",
+        "Le calendrier de fin de support PHP est établi ; l’existence d’environnements concernés dans une école ne l’est pas."
+      ],
+      "sourcePolicy": "Les preuves héritées restent distinctes des vérifications ciblées ; opened décrit la lecture établie dans cette chaîne de preuves, pas une réouverture pendant l’intégration."
+    }
   }
 }
