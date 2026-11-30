@@ -49,27 +49,27 @@ function getBadgeColor(badge: string | null): string {
   if (!badge) return "bg-[#F5F4F0] dark:bg-[#2A2A2D]";
   switch (badge) {
     case "CRITIQUE":
-      return "bg-[#FF4757]";
+      return "bg-[#FF3E52]";
     case "IMPORTANT":
-      return "bg-[#0F0F10] dark:bg-[#F5F4F0]";
+      return "bg-[#17191C] dark:bg-[#F5F4F0]";
     case "À SURVEILLER":
-      return "bg-[#F5F4F0] dark:bg-[#333] border border-[#0F0F10] dark:border-[#888]";
+      return "bg-[#F5F4F0] dark:bg-[#333] border border-[#17191C] dark:border-[#888]";
     default:
       return "bg-[#F5F4F0] dark:bg-[#2A2A2D]";
   }
 }
 
 function getBadgeTextColor(badge: string | null): string {
-  if (!badge) return "text-[#8A8A8A]";
+  if (!badge) return "text-[#5B616A] dark:text-[#BBC2CB]";
   switch (badge) {
     case "CRITIQUE":
       return "text-white";
     case "IMPORTANT":
-      return "text-white dark:text-[#0F0F10]";
+      return "text-white dark:text-[#17191C]";
     case "À SURVEILLER":
-      return "text-[#0F0F10] dark:text-[#F5F4F0]";
+      return "text-[#17191C] dark:text-[#F5F4F0]";
     default:
-      return "text-[#8A8A8A]";
+      return "text-[#5B616A] dark:text-[#BBC2CB]";
   }
 }
 
@@ -83,7 +83,7 @@ function getEvolutionIndicator(
   const current = matrix[code][currentWeek]?.badge;
   const prev = matrix[code][prevWeek]?.badge;
 
-  if (!prev && current) return { direction: "new", color: "text-[#FF4757]" };
+  if (!prev && current) return { direction: "new", color: "text-[#FF3E52]" };
   if (!current) return null;
   if (!prev) return null;
 
@@ -91,69 +91,69 @@ function getEvolutionIndicator(
   const prevLevel = badgeLevel[prev] || 0;
 
   if (currentLevel > prevLevel)
-    return { direction: "up", color: "text-[#FF4757]" };
+    return { direction: "up", color: "text-[#FF3E52]" };
   if (currentLevel < prevLevel)
     return { direction: "down", color: "text-green-600 dark:text-green-400" };
-  return { direction: "stable", color: "text-[#8A8A8A]" };
+  return { direction: "stable", color: "text-[#5B616A] dark:text-[#BBC2CB]" };
 }
 
 export default function Timeline() {
   useFirstPartyAnalytics({ route: "timeline" });
 
   return (
-    <div className="viw-editorial-page min-h-screen bg-[#F5F4F0] dark:bg-[#0F0F10] transition-colors duration-200">
+    <div className="viw-editorial-page bento-page bento-support-page min-h-screen bg-[#F5F4F0] dark:bg-[#101419] transition-colors duration-200">
       <Header activePage="timeline" />
       <EditorialBackground />
-      <main className="pt-14">
+      <main id="main-content" className="pt-14">
         <div className="container py-16">
           {/* Titre */}
           <div className="mb-4">
-            <span className="text-xs tracking-[0.2em] uppercase text-[#FF4757]">
+            <span className="text-xs tracking-[0.2em] uppercase text-[#FF3E52]">
               — ÉVOLUTION PAR DOMAINE
             </span>
           </div>
-          <h1 className="text-[clamp(2.5rem,6vw,5rem)] leading-[0.9] uppercase text-[#0F0F10] dark:text-[#F5F4F0] mb-4">
+          <h1 className="text-[clamp(2.5rem,6vw,5rem)] leading-[0.9] uppercase text-[#17191C] dark:text-[#F5F4F0] mb-4">
             TIMELINE
           </h1>
-          <p className="text-sm text-[#8A8A8A] max-w-xl mb-12">
+          <p className="text-sm text-[#5B616A] dark:text-[#BBC2CB] max-w-xl mb-12">
             Visualisation de l'évolution du niveau de criticité de chaque domaine à travers les éditions hebdomadaires.
           </p>
 
           {/* Légende */}
           <div className="flex flex-wrap gap-6 mb-10 pb-8 border-b border-[#E5E2DC] dark:border-[#333]">
             <div className="flex items-center gap-2">
-              <div className="w-4 h-4 bg-[#FF4757]" />
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#0F0F10] dark:text-[#F5F4F0]">
+              <div className="w-4 h-4 bg-[#FF3E52]" />
+              <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
                 CRITIQUE
               </span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-4 h-4 bg-[#0F0F10] dark:bg-[#F5F4F0]" />
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#0F0F10] dark:text-[#F5F4F0]">
+              <div className="w-4 h-4 bg-[#17191C] dark:bg-[#F5F4F0]" />
+              <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
                 IMPORTANT
               </span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-4 h-4 bg-[#F5F4F0] dark:bg-[#333] border border-[#0F0F10] dark:border-[#888]" />
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#0F0F10] dark:text-[#F5F4F0]">
+              <div className="w-4 h-4 bg-[#F5F4F0] dark:bg-[#333] border border-[#17191C] dark:border-[#888]" />
+              <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
                 À SURVEILLER
               </span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-4 h-4 bg-[#F5F4F0] dark:bg-[#2A2A2D] border border-dashed border-[#8A8A8A]" />
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#0F0F10] dark:text-[#F5F4F0]">
+              <div className="w-4 h-4 bg-[#F5F4F0] dark:bg-[#2A2A2D] border border-dashed border-[#5B616A]" />
+              <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
                 NON COUVERT
               </span>
             </div>
             <div className="flex items-center gap-2">
-              <span className="text-[#FF4757] text-sm">▲</span>
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#0F0F10] dark:text-[#F5F4F0]">
+              <span className="text-[#FF3E52] text-sm">▲</span>
+              <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
                 CRITICITÉ EN HAUSSE
               </span>
             </div>
             <div className="flex items-center gap-2">
               <span className="text-green-600 dark:text-green-400 text-sm">▼</span>
-              <span className="text-[10px] tracking-[0.15em] uppercase text-[#0F0F10] dark:text-[#F5F4F0]">
+              <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
                 CRITICITÉ EN BAISSE
               </span>
             </div>
@@ -164,22 +164,22 @@ export default function Timeline() {
             <table className="w-full border-collapse">
               <thead>
                 <tr>
-                  <th className="text-left text-[10px] tracking-[0.15em] uppercase text-[#8A8A8A] pb-4 pr-6 w-40 min-w-[140px]">
+                  <th className="text-left text-[10px] tracking-[0.15em] uppercase text-[#5B616A] dark:text-[#BBC2CB] pb-4 pr-6 w-40 min-w-[140px]">
                     DOMAINE
                   </th>
                   {weeks.map((w) => (
                     <th
                       key={editionKey(w)}
-                      className="text-center text-[10px] tracking-[0.15em] uppercase text-[#8A8A8A] pb-4 px-2 min-w-[120px]"
+                      className="text-center text-[10px] tracking-[0.15em] uppercase text-[#5B616A] dark:text-[#BBC2CB] pb-4 px-2 min-w-[120px]"
                     >
                       <a
                         href={editionPath(w)}
-                        className="hover:text-[#FF4757] transition-colors duration-150"
+                        className="hover:text-[#FF3E52] transition-colors duration-150"
                       >
                         S{w.week} · {w.year}
                       </a>
                       <br />
-                      <span className="text-[9px] text-[#8A8A8A] normal-case">
+                      <span className="text-[9px] text-[#5B616A] dark:text-[#BBC2CB] normal-case">
                         {w.date}
                       </span>
                     </th>
@@ -193,7 +193,7 @@ export default function Timeline() {
                     className="border-t border-[#E5E2DC] dark:border-[#333]"
                   >
                     <td className="py-4 pr-6">
-                      <span className="text-xs tracking-[0.1em] uppercase text-[#0F0F10] dark:text-[#F5F4F0]">
+                      <span className="text-xs tracking-[0.1em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
                         {code}
                       </span>
                     </td>
@@ -224,7 +224,7 @@ export default function Timeline() {
                                   cell?.badge || null
                                 )} ${getBadgeTextColor(cell?.badge || null)} ${
                                   !cell?.badge
-                                    ? "border border-dashed border-[#8A8A8A]"
+                                    ? "border border-dashed border-[#5B616A]"
                                     : ""
                                 }`}
                               >
@@ -232,7 +232,7 @@ export default function Timeline() {
                               </div>
                             </div>
                             {cell?.titre && (
-                              <span className="text-[8px] text-[#8A8A8A] text-center leading-tight max-w-[110px] line-clamp-2">
+                              <span className="text-[8px] text-[#5B616A] dark:text-[#BBC2CB] text-center leading-tight max-w-[110px] line-clamp-2">
                                 {cell.titre}
                               </span>
                             )}
@@ -248,15 +248,15 @@ export default function Timeline() {
 
           {/* Résumé des mouvements */}
           <div className="mt-16 pt-8 border-t border-[#E5E2DC] dark:border-[#333]">
-            <h2 className="text-[clamp(1.2rem,2.5vw,1.8rem)] leading-[0.95] uppercase text-[#0F0F10] dark:text-[#F5F4F0] mb-6">
+            <h2 className="text-[clamp(1.2rem,2.5vw,1.8rem)] leading-[0.95] uppercase text-[#17191C] dark:text-[#F5F4F0] mb-6">
               MOUVEMENTS RÉCENTS
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {/* Hausse */}
               <div className="border border-[#E5E2DC] dark:border-[#333] p-6">
                 <div className="flex items-center gap-2 mb-4">
-                  <span className="text-[#FF4757] text-lg">▲</span>
-                  <span className="text-[10px] tracking-[0.15em] uppercase text-[#0F0F10] dark:text-[#F5F4F0]">
+                  <span className="text-[#FF3E52] text-lg">▲</span>
+                  <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
                     EN HAUSSE ({recentPairLabel})
                   </span>
                 </div>
@@ -271,10 +271,10 @@ export default function Timeline() {
                     })
                     .map((code) => (
                       <div key={code} className="flex items-center justify-between">
-                        <span className="text-xs text-[#0F0F10] dark:text-[#F5F4F0]">
+                        <span className="text-xs text-[#17191C] dark:text-[#F5F4F0]">
                           {code}
                         </span>
-                        <span className="text-[9px] text-[#8A8A8A]">
+                        <span className="text-[9px] text-[#5B616A] dark:text-[#BBC2CB]">
                           {matrix[code][previousKey]?.badge || "—"} → {matrix[code][recentKey]?.badge}
                         </span>
                       </div>
@@ -286,7 +286,7 @@ export default function Timeline() {
                     if (!previousBadge) return true;
                     return (badgeLevel[currentBadge] || 0) > (badgeLevel[previousBadge] || 0);
                   }).length === 0 && (
-                    <span className="text-xs text-[#8A8A8A]">Aucun mouvement</span>
+                    <span className="text-xs text-[#5B616A] dark:text-[#BBC2CB]">Aucun mouvement</span>
                   )}
                 </div>
               </div>
@@ -294,8 +294,8 @@ export default function Timeline() {
               {/* Stable */}
               <div className="border border-[#E5E2DC] dark:border-[#333] p-6">
                 <div className="flex items-center gap-2 mb-4">
-                  <span className="text-[#8A8A8A] text-lg">●</span>
-                  <span className="text-[10px] tracking-[0.15em] uppercase text-[#0F0F10] dark:text-[#F5F4F0]">
+                  <span className="text-[#5B616A] dark:text-[#BBC2CB] text-lg">●</span>
+                  <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
                     STABLE ({recentPairLabel})
                   </span>
                 </div>
@@ -309,10 +309,10 @@ export default function Timeline() {
                     })
                     .map((code) => (
                       <div key={code} className="flex items-center justify-between">
-                        <span className="text-xs text-[#0F0F10] dark:text-[#F5F4F0]">
+                        <span className="text-xs text-[#17191C] dark:text-[#F5F4F0]">
                           {code}
                         </span>
-                        <span className="text-[9px] text-[#8A8A8A]">
+                        <span className="text-[9px] text-[#5B616A] dark:text-[#BBC2CB]">
                           {matrix[code][recentKey]?.badge}
                         </span>
                       </div>
@@ -324,7 +324,7 @@ export default function Timeline() {
               <div className="border border-[#E5E2DC] dark:border-[#333] p-6">
                 <div className="flex items-center gap-2 mb-4">
                   <span className="text-green-600 dark:text-green-400 text-lg">▼</span>
-                  <span className="text-[10px] tracking-[0.15em] uppercase text-[#0F0F10] dark:text-[#F5F4F0]">
+                  <span className="text-[10px] tracking-[0.15em] uppercase text-[#17191C] dark:text-[#F5F4F0]">
                     EN BAISSE ({recentPairLabel})
                   </span>
                 </div>
@@ -338,10 +338,10 @@ export default function Timeline() {
                     })
                     .map((code) => (
                       <div key={code} className="flex items-center justify-between">
-                        <span className="text-xs text-[#0F0F10] dark:text-[#F5F4F0]">
+                        <span className="text-xs text-[#17191C] dark:text-[#F5F4F0]">
                           {code}
                         </span>
-                        <span className="text-[9px] text-[#8A8A8A]">
+                        <span className="text-[9px] text-[#5B616A] dark:text-[#BBC2CB]">
                           {matrix[code][previousKey]?.badge} → {matrix[code][recentKey]?.badge}
                         </span>
                       </div>
@@ -352,7 +352,7 @@ export default function Timeline() {
                     if (!currentBadge || !previousBadge) return false;
                     return (badgeLevel[currentBadge] || 0) < (badgeLevel[previousBadge] || 0);
                   }).length === 0 && (
-                    <span className="text-xs text-[#8A8A8A]">Aucun mouvement</span>
+                    <span className="text-xs text-[#5B616A] dark:text-[#BBC2CB]">Aucun mouvement</span>
                   )}
                 </div>
               </div>

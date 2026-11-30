@@ -18,12 +18,12 @@ export default function EditorialBackground() {
         focusable="false"
         xmlns="http://www.w3.org/2000/svg"
       >
-        <path className="viw-trame-line viw-trame-line--1" d="M374 25H590" pathLength="1" />
-        <path className="viw-trame-line viw-trame-line--2" d="M454 0V230" pathLength="1" />
-        <path className="viw-trame-line viw-trame-line--3" d="M350 98H600" pathLength="1" />
-        <path className="viw-trame-line viw-trame-line--4" d="M530 30V460" pathLength="1" />
-        <path className="viw-trame-line viw-trame-line--5" d="M0 263H600" pathLength="1" />
-        <path className="viw-trame-accent" d="M445 98H475" />
+        <path className="viw-trame-line viw-trame-line--1" d="M0 25H420Q454 25 454 59V230" pathLength="1" />
+        <path className="viw-trame-line viw-trame-line--2" d="M530 0V390Q530 424 496 424H250" pathLength="1" />
+        <path className="viw-trame-line viw-trame-line--3" d="M350 98H570Q600 98 600 128V460" pathLength="1" />
+        <path className="viw-trame-line viw-trame-line--4" d="M0 320H316Q350 320 350 354V460" pathLength="1" />
+        <path className="viw-trame-line viw-trame-line--5" d="M20 0V229Q20 263 54 263H600" pathLength="1" />
+        <path className="viw-trame-accent" d="M370 25H400" />
       </svg>
     </div>
   );

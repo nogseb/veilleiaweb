@@ -1,0 +1,38 @@
+# Veille IA & Web — Édition bento
+
+Direction B validée le 30 novembre 2026 : le site adopte une grille modulaire, des surfaces arrondies et une typographie de lecture Manrope, avec Oswald pour l’affichage. Cette direction remplace l’ancienne présentation anguleuse et entièrement condensée.
+
+## Fondations
+
+Accent `#FF3E52`, papier `#F5F4F0`, encre `#17191C`. Thème sombre : papier `#101419`, surfaces `#1B222B`. Les composants principaux ont un rayon de 20 px, les cartes internes de 12 px. Les petits textes utilisent l’encre ou des gris contrastés, et non le rouge d’accent sur blanc.
+
+Le rendu est centralisé dans `EditionView.tsx` et `styles/bento-design.css`. L’accueil et les URL d’édition utilisent le même composant. La couche `lib/editionPresentation.ts` peut fournir des résumés d’affichage par édition ; elle ne modifie jamais les données de fond. Sans présentation spécifique, les titres des premiers domaines constituent les entrées rapides et les descriptions existantes restent affichées.
+
+## Ordre de lecture
+
+1. Ouverture en duo : promesse éditoriale et signal majeur, avec son périmètre.
+2. Trois repères : domaines, références, actions proposées.
+3. Essentiel rapide et implications pour une école.
+4. Domaines filtrables et jalons d’action ; Bonus hors domaines.
+5. Synthèse complète, actions, signaux émergents, mémoire stratégique et sources.
+6. Navigation vers les archives et les autres veilles.
+
+Les calendriers officiels figurent dans les analyses ; les dates des actions sont explicitement proposées. Une catégorie non couverte n’a pas de filtre vide. Les signaux historiques ne deviennent pas des nouveautés du fait de la refonte.
+
+## Bonus et modales
+
+Le Bonus reste hors des domaines et de leur comptage. Son fond sombre hachuré reste distinct dans les deux thèmes. Sur mobile, il occupe la largeur complète ; le texte conserve une demi-largeur pour laisser respirer la trame.
+
+Les domaines et le Bonus utilisent une modale commune : lecture rapide et analyse complète. Les sources sont disponibles sur les deux faces. Échap ferme la modale, Tab reste dans le dialogue et le focus revient au déclencheur. Enter/Espace activent les cartes.
+
+## Mouvement
+
+Cinq traits SVG arrondis se dessinent une fois en moins de deux secondes, puis restent statiques. Aucun canvas, média lourd, suivi de souris, parallaxe, timer ou animation infinie. Les survols utilisent un retour de bordure/fond et une flèche discrète. `prefers-reduced-motion: reduce` supprime les animations non essentielles.
+
+## Invariants
+
+Ne pas modifier les chiffres, sources, textes d’analyse ou réserves lors d’un ajustement graphique. Conserver les URL `/ANNEE/SEMAINE`, l’index annuel, les redirections historiques, les métadonnées de partage et les règles de consentement et de mesure. Aucun nouvel accès utilisateur n’est requis pour lire la veille.
+
+## Validation de la refonte
+
+219 tests unitaires passent ; TypeScript et build réussissent. Recette navigateur sur 1440, 768, 390 et 320 px, modes clair/sombre : filtres, 7 modales S49, sources, menu, retour de focus, réduction des mouvements, 39 cartes d’archives, éditions anciennes et redirection `/semaine/49`. Aucun débordement global ou erreur JavaScript relevé dans les parcours testés. Ces contrôles ne constituent pas une certification complète d’accessibilité.

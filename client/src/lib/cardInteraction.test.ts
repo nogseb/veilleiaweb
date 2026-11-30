@@ -41,9 +41,11 @@ describe("Cartes interactives", () => {
   });
   it.each(["Home", "WeekDetail"])("branche les cartes d’analyse et Bonus de %s au clavier", (page) => {
     const source = readFileSync(new URL(`../pages/${page}.tsx`, import.meta.url), "utf8");
-    expect(source.match(/onKeyDown=\{activateCardOnKey\}/g)).toHaveLength(2);
-    expect(source.match(/aria-haspopup="dialog"/g)).toHaveLength(2);
-    expect(source).toContain("viw-card--bonus");
-    expect(source).toContain('className="viw-card-arrow"');
+    expect(source).toContain("<EditionView");
+    const shared = readFileSync(new URL("../components/EditionView.tsx", import.meta.url), "utf8");
+    expect(shared.match(/onKeyDown=\{activateCardOnKey\}/g)).toHaveLength(2);
+    expect(shared.match(/aria-haspopup="dialog"/g)).toHaveLength(2);
+    expect(shared).toContain("viw-card--bonus");
+    expect(shared).toContain('className="viw-card-arrow"');
   });
 });
