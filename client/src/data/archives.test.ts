@@ -6,6 +6,7 @@ import { veilleS45 } from "./veille-s45";
 import { veilleS48 } from "./veille-s48";
 import { veilleS47 } from "./veille-s47";
 import { veilleS46 } from "./veille-s46";
+import { veilleS49 } from "./veille-s49";
 
 function visibleStrings(value: unknown, key = ""): string[] {
   if (typeof value === "string") return key === "url" || key === "date" ? [] : [value];
@@ -15,18 +16,21 @@ function visibleStrings(value: unknown, key = ""): string[] {
 }
 
 describe("Archives et confidentialité publique", () => {
-  it("présente S48 complète, sans doublon de mesure transversale", () => {
-    expect(currentEdition.week).toBe(48);
-    expect(currentEdition.domainsCount).toBe(9);
-    expect(currentEdition.domaines).toHaveLength(9);
-    expect(currentEdition.sourcesCount).toBe(veilleS48.sourcesCount);
+  it("présente S49 avec ses trois domaines qualifiés sans carte de remplissage", () => {
+    expect(currentEdition.week).toBe(49);
+    expect(currentEdition.domainsCount).toBe(3);
+    expect(currentEdition.domaines).toHaveLength(3);
+    expect(currentEdition.sourcesCount).toBe(veilleS49.sourcesCount);
     expect(currentEdition.measurement).toBeUndefined();
-    expect(currentEdition.domaines.find(d => d.id === 6)?.category).toBe("MESURE");
-    expect(currentEdition.bonus?.source).toEqual(veilleS48.bonus.source);
+    expect(currentEdition.domaines.map(d => d.id)).toEqual([2, 7, 8]);
+    expect(currentEdition.bonus?.source).toEqual(veilleS49.bonus.source);
   });
 
   it("archive S45 avec son descriptif, sa mesure et son Bonus", () => {
-    expect(archives.slice(0, 6).map(({ week }) => week)).toEqual([48, 47, 46, 45, 44, 43]);
+    expect(archives.slice(0, 7).map(({ week }) => week)).toEqual([49, 48, 47, 46, 45, 44, 43]);
+    expect(getEditionByWeek(48)?.sourcesCount).toBe(veilleS48.sourcesCount);
+    expect(getEditionByWeek(48)?.domaines).toHaveLength(9);
+    expect(getEditionByWeek(48)?.bonus?.source).toEqual(veilleS48.bonus.source);
     expect(getEditionByWeek(47)?.sourcesCount).toBe(veilleS47.sourcesCount);
     expect(getEditionByWeek(46)?.sourcesCount).toBe(veilleS46.sourcesCount);
     expect(getEditionByWeek(47)?.bonus?.source).toEqual(veilleS47.bonus.source);

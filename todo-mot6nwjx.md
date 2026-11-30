@@ -144,3 +144,14 @@ Validation : 178 tests, TypeScript et build verts. 38 cartes 2026 vérifiées en
 - [x] Ajouter focus et activation Enter/Espace aux cartes de modales ; feedback tactile, pas de zoom ni d’ombre, hachures Bonus conservées.
 - [x] Valider TypeScript, 195 tests dont sept nouveaux tests d’interaction, build et contrôles hover, modales, clavier et toucher en clair/sombre.
 - [x] Préparer la version validée pour un nouveau checkpoint WebDev ; l’ancienne option A est en production, le survol renforcé doit être publié depuis ce nouveau checkpoint.
+
+## Veille S49 — 30 novembre 2026
+
+- [x] Dépôt GitHub actualisé en fast-forward ; quatre rapports S45–S48 lus avant collecte et doublons exclus.
+- [x] Dix collectes dédiées (neuf domaines + Bonus), trente requêtes documentées, puis une synthèse unique.
+- [x] Trois domaines qualifiés (2, 7, 8), neuf URL uniques, six masquages motivés, zéro cas, six actions, cinq émergents et six mémoires.
+- [x] Rapport, journal, registre, données et tests S49 intégrés ; S48 conservée en archive.
+- [x] TypeScript, 203 tests et build validés ; CSS et composants inchangés.
+- [x] Recette desktop/mobile clair/sombre : filtres, huit modales accueil/édition ouvertes, retournées et fermées dans chaque combinaison, S48 intacte et 39 cartes annuelles.
+- [x] Huit liens HTTP 200 ; TechCrunch relu via extraction malgré le refus HTTP automatisé 403, date et signal confirmés.
+- [ ] Publication WebDev : interface redirigée vers Login, aucune demande d’authentification. Déclencher le bouton Publier depuis le checkpoint validé, puis vérifier S49 en accueil public et S48 dans les archives.
