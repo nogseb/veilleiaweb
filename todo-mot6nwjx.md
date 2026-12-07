@@ -208,3 +208,16 @@ Cette variante est prête pour checkpoint WebDev et sauvegarde GitHub. Ne pas as
 Choix utilisateur : conserver le fond #FF3E52 et passer les textes en blanc #FFFFFF, sur accueil et archives, clair et sombre. Titre, libellé, synthèse complète, statistiques et focus adaptés ; séparateur blanc translucide. Contenus et dépliage inchangés. Le contraste calculé 3,46:1 est inférieur à la variante sombre précédente ; ce compromis de lisibilité sur les petits textes est à signaler sans bloquer le choix demandé.
 
 Demande complémentaire intégrée à la même version : remplacer « IA. WEB. DÉCISIONS. » par « IA & WEB » en grand puis « VEILLE STRATÉGIQUE » en plus petit, dans un h1 partagé accueil/archives. Validation finale : 236 tests dans 27 fichiers, TypeScript et build réussis ; 16 configurations navigateur accueil/S48, 1440/768/390/320, clair/sombre, avec hiérarchie du titre, deux lignes non coupées, couleurs blanches, focus et dépliage vérifiés sans débordement global ni erreur JavaScript. Version prête pour checkpoint et synchronisation GitHub ; aucune publication de cette nouvelle variante n’est présumée.
+
+## Veille S50 — 7 décembre 2026
+
+- [x] Collecte de dix unités puis synthèse terminées ; quatre éditions S46–S49 lues avant collecte, doublons exclus.
+- [x] Corriger les preuves ciblées : changelog primaire Google des 2/4 décembre, avis Drupal contribué du 2 décembre, texte EUR-Lex avec conditions et application du 2 décembre.
+- [x] Intégrer rapport, registre public anonymisé, journal, données et tests S50 : neuf domaines, seize URL, huit actions, cinq émergents, six mémoires et Bonus Digit hors domaines ; aucun cas KPI qualifié.
+- [x] Positionner S50 en accueil, préserver S49 à /2026/49 et porter l’historique à quarante éditions ; codes Timeline stables.
+- [x] TypeScript, 247 tests dans 28 fichiers et build validés. Empreintes index.css, bento-design.css, EditionView et Layout inchangées.
+- [x] Recette S50/S49 en 1440/768/390/320, clair/sombre : ouverture, retournement, sources sur les deux faces, Échap, retour du focus, synthèse rouge/textes blancs et absence de débordement ou d’erreur JavaScript dans les parcours testés. Archives, année 2026, S50, Timeline et Méthode vérifiées.
+- [x] Contrôle HTTP des seize URL : aucun 404/410 ; cinq réponses 403 aux requêtes automatisées, pages déjà ouvertes et lues par les collecteurs. Ne pas assimiler ces restrictions à des liens cassés ni promettre l’accessibilité de tous les sites tiers.
+- [ ] Commit hebdomadaire et push GitHub main — validation effectuée, étape suivante.
+- [ ] Checkpoint WebDev depuis le commit validé, puis publication.
+- [ ] Vérifier S50 en production et S49 en archive. Dernier contrôle public à 06 h 26 : S49, pas S50 ; ne pas confondre ancienne notification de succès et cette édition.

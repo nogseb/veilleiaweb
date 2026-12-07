@@ -1,0 +1,1340 @@
+{
+  "week": 50,
+  "year": 2026,
+  "publicationDate": "2026-12-07",
+  "windowStart": "2026-11-30",
+  "windowEnd": "2026-12-07",
+  "referenceTime": "2026-12-07T06:21:00+01:00",
+  "domainsCount": 9,
+  "domainsTotal": 9,
+  "retainedDomains": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sourcesCount": 16,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "title": "PSA: Online Forms Can Collect Your Data Even If You Never Hit Submit",
+      "publisher": "Melurna, Sam Jadali et Subham Chatterjee",
+      "date": "2026-12-03",
+      "level": "N1",
+      "opened": true,
+      "claims": [
+        "Sur huit banques ou coopératives de crédit américaines, des données saisies ont été envoyées sous forme hachée à X ou Reddit avant soumission ; le mécanisme et les limites de vérification sont détaillés."
+      ],
+      "evidence_excerpt": "La page indique que le navigateur a envoyé des hachages de prénom, nom, adresse e-mail et Social Security number sans soumission, et que sept autres établissements ont envoyé divers identifiants à un hôte Reddit.",
+      "limitations": [
+        "Échantillon américain et non représentatif ; la page ne prouve pas le rattachement effectif de chaque visite à un compte de plateforme ; intérêt commercial indirect à noter car l'auteur est une entreprise de cybersécurité."
+      ],
+      "domains": [
+        5
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 5,
+        "file": "05.json",
+        "sourceIndex": 0,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "actualité"
+      },
+      "sourceException": "Étude par ses auteurs, société de cybersécurité hors liste ; intérêt commercial indirect explicite et reproduction journalistique.",
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 2,
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "publisher": "TechCrunch, Zack Whittaker",
+      "date": "2026-12-03",
+      "level": "N2",
+      "opened": true,
+      "claims": [
+        "TechCrunch rapporte que plus d'une demi-douzaine de banques partageaient des données personnelles saisies avec des sociétés technologiques ; le média a reproduit le test avec un SSN factice et décrit la suspension par Northwest Bank."
+      ],
+      "evidence_excerpt": "Le média écrit que les données pouvaient partir même si le demandeur ne terminait pas ou ne soumettait pas le formulaire, et qu'une seule banque avait retiré le code parmi les huit établissements avertis au moment de l'article.",
+      "limitations": [
+        "Fait rapporté à partir de la recherche Melurna et d'un test factice ; plusieurs banques et plateformes n'ont pas répondu ; contexte américain. L'article comporte une mention générale d'affiliation commerciale du média, sans lien avec le sujet."
+      ],
+      "domains": [
+        5
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 5,
+        "file": "05.json",
+        "sourceIndex": 1,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "actualité"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 3,
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "title": "Apple partners with news organizations to expand access to news content in Siri AI responses",
+      "publisher": "Apple Newsroom",
+      "date": "2026-11-30",
+      "level": "N1",
+      "opened": true,
+      "claims": [
+        "Partenariats commerciaux avec des éditeurs pour alimenter les réponses Siri AI ; liens vers les sources référencées ; Siri AI en bêta et indisponible dans l’UE sur plusieurs systèmes."
+      ],
+      "evidence_excerpt": "When users ask Siri AI for information, responses include links to the sources referenced to generate the answer.",
+      "limitations": [
+        "Annonce Apple ; liste de partenaires et disponibilité produit ne constituent pas une preuve de trafic, de classement ou d’éligibilité pour une école."
+      ],
+      "domains": [
+        1
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 1,
+        "file": "01.json",
+        "sourceIndex": 1,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "actualité"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 4,
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "ChatGPT release notes",
+      "publisher": "OpenAI Support",
+      "date": "2026-11-30",
+      "level": "N1",
+      "opened": true,
+      "claims": [
+        "Recherche d’événements en direct déployée progressivement aux États-Unis le 30 novembre ; recherche de films et séances déployée progressivement aux États-Unis le 1er décembre."
+      ],
+      "evidence_excerpt": "ChatGPT can help you discover live events, including concerts, sports, comedy and theater shows. ... Live event search is rolling out gradually in the United States.",
+      "limitations": [
+        "Source produit officielle, mais disponibilité géographique limitée et sans KPI indépendant ; la page est longue et dynamique, les entrées pertinentes ont été lues dans le contenu extrait."
+      ],
+      "domains": [
+        1
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 1,
+        "file": "01.json",
+        "sourceIndex": 2,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "actualité"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 5,
+      "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
+      "publisher": "Google Search Central",
+      "date": "2026-12-01",
+      "level": "N1",
+      "opened": true,
+      "claims": [
+        "Ajout des clics, impressions et CTR aux rapports de performance IA ; groupes de requêtes et part d’impression ; déploiement progressif ; absence de requêtes individuelles pour raisons de confidentialité."
+      ],
+      "evidence_excerpt": "Starting today, we are adding clicks and average CTR to both reports. ... The new card groups semantically similar queries together ... impression share ... We can't expose individual queries while meeting our strict privacy standards.",
+      "limitations": [
+        "Annonce produit de Google, sans données indépendantes ni segmentation école/pays."
+      ],
+      "domains": [
+        2
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 2,
+        "file": "02.json",
+        "sourceIndex": 0,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "actualité"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 6,
+      "url": "https://developers.google.com/crawling/docs/changelog",
+      "title": "Google Crawling — corrections de la documentation robots.txt et Storebot",
+      "publisher": "Google Search Central",
+      "date": "2026-12-02",
+      "additionalEventDates": [
+        "2026-12-04"
+      ],
+      "level": "N1",
+      "opened": true,
+      "claims": [
+        "Le 2 décembre, Google corrige la gestion documentaire des erreurs robots.txt, dont HTTP 429, 5xx sans cache et DNS/réseau.",
+        "Google précise que le comportement de ses crawlers ne change pas.",
+        "Le 4 décembre, Storebot-Google est reclassé comme crawler special-case ; correction de documentation, pas nouveau robot."
+      ],
+      "evidence_excerpt": "Entrées December 2 et December 4 : corrections documentaires pour refléter le fonctionnement réel ; comportement des crawlers inchangé.",
+      "limitations": [
+        "La page robots.txt ciblée reste sans extraction lisible ; le changelog primaire expose les changements et leur motif.",
+        "Le reclassement Storebot concerne un crawler marchand sous accords Merchant Center ; ne pas généraliser à une école ni à tous les robots Google."
+      ],
+      "domains": [
+        3
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 3,
+        "qualification": "direct_targeted_verification : changelog officiel ouvert et lu par la rédaction le 7 décembre vers 06 h 17 Europe/Paris",
+        "role": "actualité documentaire"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 7,
+      "url": "https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/",
+      "title": "WordPress — candidate de publication",
+      "publisher": "WordPress.org / David Baumwald",
+      "date": "2026-12-01",
+      "level": "N1",
+      "opened": true,
+      "claims": [
+        "candidate est une version encore en développement ; elle est destinée aux tests sur serveur/site de test ; la sortie de WordPress — version omise est planifiée le 8 décembre 2026 ; des améliorations et corrections ont été intégrées depuis candidate."
+      ],
+      "evidence_excerpt": "This version of the WordPress software is still under development. Please do not install, run, or test this version of WordPress on production or mission-critical websites. ... The scheduled release date for WordPress — version omise is December 8, 2026.",
+      "limitations": [
+        "Annonce éditeur et calendrier prévisionnel ; ne prouve pas la disponibilité finale ni la compatibilité de tous les thèmes, extensions ou hébergeurs."
+      ],
+      "domains": [
+        4
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 4,
+        "file": "04.json",
+        "sourceIndex": 0,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "actualité"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 8,
+      "url": "https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/",
+      "title": "Google Ads gets European visitor IP addresses from Analytics in 2027",
+      "publisher": "PPC Land",
+      "date": "2026-12-03",
+      "level": "N2",
+      "opened": true,
+      "claims": [
+        "PPC Land rapporte l’e-mail Google Analytics du 2 décembre 2026 : à partir du 1er février 2027, les IP issues du tag Analytics et du SDK Firebase de visiteurs EEE, Royaume-Uni et Suisse pourront circuler vers un compte Google Ads lié pour mesure et personnalisation ; le message indique chiffrement et technologies de protection."
+      ],
+      "evidence_excerpt": "Starting February 01, 2027, Google Ads can use IP addresses collected from your linked Google Analytics property for measurement and personalization. IP addresses are always encrypted and stored with privacy enhancing technologies.",
+      "limitations": [
+        "Article spécialisé, lu intégralement dans les sections pertinentes ; il reproduit un e-mail de service mais ne fournit pas de lien public Google permettant de vérifier la date dans une page de changelog. Intérêt commercial éditorial possible de PPC Land, sans benchmark ni promesse de ROI dans la preuve retenue."
+      ],
+      "domains": [
+        6
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 6,
+        "file": "06.json",
+        "sourceIndex": 0,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "actualité"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 9,
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "title": "My AI shopping agent failed me on Black Friday",
+      "publisher": "The Verge",
+      "date": "2026-12-03",
+      "level": "N2",
+      "opened": true,
+      "claims": [
+        "Test de Meta Muse avec Walmart ; échecs de commande, demandes de vérification et interventions humaines ; correction ultérieure déclarée."
+      ],
+      "evidence_excerpt": "L’article décrit 16 minutes de navigation, plusieurs demandes de code, la saisie manuelle du CVV et une commande finalement échouée ; il rapporte ensuite qu’un test d’AirPods via Muse a réussi après la prise de contact avec Meta.",
+      "limitations": [
+        "Cas individuel, pas de taux de réussite ; déclarations des entreprises non vérifiées indépendamment ; date affichée dans la page : 3 décembre 2026."
+      ],
+      "domains": [
+        7
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 7,
+        "file": "07.json",
+        "sourceIndex": 0,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "actualité"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 10,
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+      "title": "The enforcement framework of the AI Act",
+      "publisher": "Commission européenne, Directorate-General for Communications Networks, Content and Technology",
+      "date": "2026-12-02",
+      "level": "N1",
+      "opened": true,
+      "claims": [
+        "Pouvoirs de l’AI Office et des autorités nationales ; demandes d’information, évaluations, inspections et sanctions ; entrée en application des interdictions révisées au 2 décembre 2026 ; échéance des systèmes à haut risque de l’annexe III au 2 décembre 2027."
+      ],
+      "evidence_excerpt": "La page indique « Last update 2 December 2026 » et précise que les interdictions relatives au contenu intime non consenti et au CSAM s’appliquent à partir du 2 décembre 2026.",
+      "limitations": [
+        "Présentation informative de la Commission ; ne remplace pas le texte de l’AI Act et ne documente pas de cas d’école."
+      ],
+      "domains": [
+        8
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 8,
+        "file": "08.json",
+        "sourceIndex": 0,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "actualité"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 11,
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "publisher": "TechCrunch, Russell Brandom",
+      "date": "2026-12-02",
+      "level": "N2",
+      "opened": true,
+      "claims": [
+        "Difficulté de vérifier de grands codebases générés par IA ; variabilité des résultats d’agents ; nécessité d’un contexte, de critères de qualité et d’une revue humaine proportionnée au risque."
+      ],
+      "evidence_excerpt": "L’article publié le 2 décembre 2026 explique que les humains doivent encore fournir le bon contexte aux coding agents et conserver les étapes de vérification et de revue pour les applications critiques.",
+      "limitations": [
+        "Interview d’un dirigeant de Sonar ; intérêt commercial et absence de benchmark indépendant ou de KPI scolaire."
+      ],
+      "domains": [
+        8
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 8,
+        "file": "08.json",
+        "sourceIndex": 3,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "actualité"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 12,
+      "url": "https://www.iab.com/news/iab-releases-ai-impact-on-attribution-study/",
+      "title": "AI Is Disrupting the Path to Purchase: 39% of Advertisers Report Losing Search Query Data, the Largest Signal Loss, New IAB Research Finds",
+      "publisher": "Interactive Advertising Bureau (IAB)",
+      "date": "2026-12-03",
+      "level": "N1",
+      "opened": true,
+      "claims": [
+        "L'IAB décrit les perturbations déclarées de l'attribution par la découverte en chat IA, la perte de données de requêtes et la méthodologie de l'enquête Advertiser Perceptions."
+      ],
+      "evidence_excerpt": "New York, NY – December 3, 2026; 78% of U.S. advertisers report at least some disruption; 39% report losing search query data; survey of 350 measurement decision makers, fielded July 30–August 19, 2026.",
+      "limitations": [
+        "Source institutionnelle de filière et résultats déclaratifs ; population américaine de gros budgets ; pas de causalité ni de KPI commercial indépendant."
+      ],
+      "domains": [
+        9
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 9,
+        "file": "09.json",
+        "sourceIndex": 0,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "actualité"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 13,
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "publisher": "TechCrunch",
+      "date": "2026-12-03",
+      "level": "N2",
+      "opened": true,
+      "claims": [
+        "TechCrunch rapporte le lancement de l'agent Google Ads d'Emergent, son périmètre initial, l'extension envisagée et les réserves sur le spam et la fraude."
+      ],
+      "evidence_excerpt": "2:22 PM PST · December 3, 2026; Emergent launched an AI agent that creates, runs, and optimizes Google Ads campaigns; initial offering limited to customers who built websites and apps on Emergent.",
+      "limitations": [
+        "Pas de réponse de Google ou Replit ; pas de KPI de campagne ; propos financiers de l'entreprise non vérifiés et non utilisés comme preuve de performance."
+      ],
+      "domains": [
+        9
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 9,
+        "file": "09.json",
+        "sourceIndex": 1,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "actualité"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 14,
+      "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections",
+      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+      "publisher": "The Robot Report",
+      "date": "2026-12-03",
+      "level": "N2",
+      "opened": true,
+      "claims": [
+        "Annonce du contrat SBIR Direct-to-Phase II de 18 mois, intégration de Digit dans DroneIQ, coopération avec drones et quadrupèdes, objectifs annoncés de réduction des délais."
+      ],
+      "evidence_excerpt": "Asylon Robotics will bring Agility’s Digit humanoid robot into a new defense application supporting aircraft inspections; during the 18-month contract, Asylon will integrate Digit into its DroneIQ command-and-control platform.",
+      "limitations": [
+        "Source de presse spécialisée ; elle cite principalement les entreprises et ne fournit pas de résultat indépendant ni de détail public sur le montant exact."
+      ],
+      "domains": [],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 10,
+        "file": "10.json",
+        "sourceIndex": 0,
+        "qualification": "Lecture substantielle des passages pertinents attestée par le collecteur ; pas de nouvelle lecture web par la rédaction",
+        "role": "bonus"
+      },
+      "sourceException": "Presse robotique spécialisée hors liste, seule source substantielle retenue du bonus ; pas de résultat indépendant.",
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 15,
+      "url": "https://www.drupal.org/sa-contrib-2026-383",
+      "title": "Drupal — avis de sécurité pour une extension de traduction IA",
+      "publisher": "Drupal Security Team",
+      "date": "2026-12-02",
+      "level": "N1",
+      "opened": true,
+      "claims": [
+        "Le 2 décembre, Drupal publie un avis et un correctif pour une extension contribuée de traduction IA.",
+        "Le contrôle des droits sur les contenus et leur envoi au service IA configuré sont concernés ; un rôle autorisé à traduire est nécessaire."
+      ],
+      "evidence_excerpt": "La page officielle décrit un contrôle insuffisant des droits des contenus transmis au service IA et indique une mise à jour corrective.",
+      "limitations": [
+        "Extension contribuée, pas Drupal core.",
+        "Aucun composant utilisé ni incident dans une école n’est établi ; inventaire et détail technique restent privés."
+      ],
+      "domains": [
+        4
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 4,
+        "qualification": "direct_targeted_verification : avis individuel ouvert et lu après contradiction des index le 7 décembre vers 06 h 18 Europe/Paris",
+        "role": "actualité"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    },
+    {
+      "id": 16,
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:L_202601744",
+      "title": "Règlement modificatif UE — article 5 et date d’application à l’article 113",
+      "publisher": "Journal officiel de l’Union européenne / EUR-Lex",
+      "date": "2026-07-24",
+      "windowEventDate": "2026-12-02",
+      "level": "N1",
+      "opened": true,
+      "claims": [
+        "Le modificatif ajoute les points b bis et b ter ainsi que les paragraphes 1 bis et 1 ter à l’article 5.",
+        "L’article 113 modifié prévoit leur application à partir du 2 décembre 2026.",
+        "Les conditions de mise sur le marché et l’interdiction d’utilisation par un déployeur sont distinctes ; l’usage licite général d’une IA n’est pas interdit par défaut."
+      ],
+      "evidence_excerpt": "Article 1, point 7 : nouvelles interdictions et conditions ; point 40 : application des dispositions nouvelles à partir du 2 décembre 2026.",
+      "limitations": [
+        "Texte publié en juillet : pas une adoption nouvelle en décembre.",
+        "SUIVI : entrée en application dans la fenêtre, distincte du délai de marquage article 50 traité en S49.",
+        "Analyse indicative : qualifier les usages, les rôles et les exceptions avec le conseil juridique."
+      ],
+      "domains": [
+        8
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 8,
+        "qualification": "direct_targeted_verification : texte authentique ouvert ; considérants 11–12, article 1 points 7 et 40 lus le 7 décembre vers 06 h 18 Europe/Paris",
+        "role": "SUIVI — application datée"
+      },
+      "evidenceType": "Extrait ou paraphrase de lecture ; pas citation littérale sauf mention explicite."
+    }
+  ],
+  "maskedDomains": [],
+  "audit": {
+    "queries": [
+      {
+        "unit": 1,
+        "name": "Moteurs de réponse IA",
+        "queries": [
+          "moteurs de réponse IA 30 novembre 7 décembre 2026 actualité France",
+          "site:techcrunch.com OR site:theverge.com AI answer engine December 2026 November 30 2026",
+          "AI answer engine official announcement December 2026 November 30 2026 Google OpenAI Microsoft"
+        ]
+      },
+      {
+        "unit": 2,
+        "name": "Zero-click et GEO",
+        "queries": [
+          "zero-click GEO référencement 30 novembre 2026 7 décembre 2026",
+          "site:techcrunch.com OR site:theverge.com OR site:bdm.com zero-click GEO December 2026",
+          "zero click AI search GEO December 2026 official documentation"
+        ]
+      },
+      {
+        "unit": 3,
+        "name": "Données structurées et accès des robots",
+        "queries": [
+          "données structurées accès robots Googlebot 30 novembre 7 décembre 2026",
+          "site:next.ink OR site:bdm.com OR site:techcrunch.com robots structured data crawl December 2026",
+          "official robots.txt structured data crawler November 30 December 7 2026 Google Bing"
+        ]
+      },
+      {
+        "unit": 4,
+        "name": "CMS et socle technique, PHP, serveurs, sécurité, fins de support",
+        "queries": [
+          "CMS PHP serveurs sécurité fin support 30 novembre 7 décembre 2026 France",
+          "site:techcrunch.com OR site:theverge.com OR site:404media.co OR site:next.ink CMS PHP security servers December 2026",
+          "PHP Drupal WordPress CERT-FR security release November 30 December 7 2026"
+        ]
+      },
+      {
+        "unit": 5,
+        "name": "Data first-party, consentement, navigateurs",
+        "queries": [
+          "données first-party consentement navigateurs 30 novembre 7 décembre 2026",
+          "site:techcrunch.com OR site:theverge.com first-party data consent browsers December 2026",
+          "first-party data consent browser privacy December 2026 official"
+        ]
+      },
+      {
+        "unit": 6,
+        "name": "Mesure et attribution",
+        "queries": [
+          "mesure attribution marketing données 30 novembre 7 décembre 2026 France",
+          "site:techcrunch.com attribution measurement analytics December 2026",
+          "measurement attribution analytics December 2026 official"
+        ]
+      },
+      {
+        "unit": 7,
+        "name": "UX conversationnelle et web agentique",
+        "queries": [
+          "UX conversationnelle web agentique 30 novembre 7 décembre 2026 France",
+          "site:techcrunch.com conversational UX agentic web December 2026 OR site:theverge.com AI agents web interface December 2026",
+          "official conversational UX agentic web November 30 December 7 2026 OR site:openai.com agents web interface December 2026 OR site:blog.google agentic web December 2026"
+        ]
+      },
+      {
+        "unit": 8,
+        "name": "IA en production et gouvernance, agents de code, rétro-ingénierie et AI Act",
+        "queries": [
+          "IA production gouvernance agents de code rétro-ingénierie AI Act 30 novembre 7 décembre 2026",
+          "site:techcrunch.com OR site:theverge.com AI coding agents governance reverse engineering December 2026",
+          "AI governance coding agents reverse engineering EU AI Act December 2026 official"
+        ]
+      },
+      {
+        "unit": 9,
+        "name": "Innovation marketing et plateformes publicitaires",
+        "queries": [
+          "innovation marketing plateformes publicitaires 30 novembre 7 décembre 2026 publicité IA annonce",
+          "site:techcrunch.com advertising platform marketing AI December 2026",
+          "official advertising platform announcement December 2026 AI marketing"
+        ]
+      },
+      {
+        "unit": 10,
+        "name": "Bonus robotique, geek ou futuriste",
+        "queries": [
+          "robotique futuriste geek 30 novembre 7 décembre 2026 actualité",
+          "site:techcrunch.com OR site:theverge.com robotics robot November 30 December 7 2026",
+          "robotics futuristic official announcement December 2026 November 30 December 7 2026"
+        ]
+      }
+    ],
+    "controls": [
+      {
+        "unit": 3,
+        "portail": "Google Search Central / crawling robots.txt",
+        "url": "https://developers.google.com/crawling/docs/robots/robots_txt",
+        "opened": false,
+        "resultat": "Échec de lecture via fetch : contenu non extrait ; limite notée, aucune preuve officielle directe retenue.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 3,
+        "portail": "Google Search Central / AI features and your website",
+        "url": "https://developers.google.com/search/docs/appearance/ai-features",
+        "opened": true,
+        "resultat": "Page lue : robots.txt/CDN doivent autoriser l'exploration ; données structurées cohérentes avec le visible ; aucun balisage spécial IA requis. Page hors fenêtre, contrôle de fond.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 3,
+        "portail": "Google crawlers and fetchers",
+        "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers",
+        "opened": true,
+        "resultat": "Page lue : les crawlers communs respectent robots.txt ; les crawlers spéciaux et fetchers déclenchés par l'utilisateur peuvent avoir des règles distinctes. Dernière mise à jour affichée 2026-06-12, hors fenêtre.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 4,
+        "portail": "PHP",
+        "url": "https://www.php.net/",
+        "opened": true,
+        "resultat": "Contrôlé ; aucune publication pertinente datée du 30 novembre au 7 décembre identifiée. Les annonces du 19 novembre et la fin de support de PHP — version omise au 31 décembre étaient déjà couvertes.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 4,
+        "portail": "Drupal Security",
+        "url": "https://www.drupal.org/security",
+        "opened": true,
+        "resultat": "Contrôlé ; dernier avis core pertinent identifié au 25 novembre, antérieur à la fenêtre et déjà couvert.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 4,
+        "portail": "WordPress",
+        "url": "https://wordpress.org/news/",
+        "opened": true,
+        "resultat": "Contrôlé ; candidate publiée le 1er décembre constitue le sujet retenu.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 4,
+        "portail": "CERT-FR",
+        "url": "https://www.cert.ssi.gouv.fr/",
+        "opened": true,
+        "resultat": "Contrôlé ; aucune nouvelle alerte CMS/PHP dans la fenêtre. L’alerte PHP consultée est datée du 27 octobre en dernière mise à jour.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 6,
+        "url": "https://www.google.com/about/company/user-consent-policy-help/",
+        "controle": "Page officielle Google lue : périmètre EEE/Royaume-Uni/Suisse, usage d’IP pour mesure/personnalisation et obligations de consentement/transparence confirmés.",
+        "resultat": "Conforme pour le cadre général ; la date du 1er février 2027 n’y figure pas.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 6,
+        "url": "https://support.google.com/analytics/answer/9164320?hl=en",
+        "controle": "Journal officiel Google Analytics lu : aucune mise à jour datée du 30 novembre au 7 décembre 2026 ; dernières entrées listées les 18 et 11 novembre 2026.",
+        "resultat": "Aucun nouveau changelog dans la fenêtre sur l’attribution ; les changements de novembre sont antérieurs et exclus.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 6,
+        "url": "https://support.google.com/analytics/answer/10596866?hl=en",
+        "controle": "Documentation officielle sur les modèles et réglages d’attribution lue pour cadrer le mécanisme.",
+        "resultat": "Documentation de référence, non datée dans la fenêtre ; utilisée comme contexte et non comme annonce nouvelle.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 9,
+        "portail": "PHP",
+        "url": "https://www.php.net/",
+        "opened": true,
+        "date_observee": "2026-12-07",
+        "resultat": "Aucune publication datée du 30 novembre au 7 décembre 2026 visible sur la page d'accueil ; les éléments visibles les plus récents sont antérieurs, notamment les versions du 19 novembre 2026.",
+        "pertinence_domaine_9": "Hors sujet marketing/publicité ; contrôle réalisé conformément au brief.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 9,
+        "portail": "Drupal Security",
+        "url": "https://www.drupal.org/security",
+        "opened": true,
+        "date_observee": "2026-12-07",
+        "resultat": "Le portail affiche des avis datés du 2 décembre 2026, dont AI Content Translator, mais ils relèvent de la sécurité CMS et non de l'innovation marketing/publicitaire.",
+        "pertinence_domaine_9": "Hors sujet ; aucun sujet de domaine 9 retenu.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 9,
+        "portail": "WordPress News",
+        "url": "https://wordpress.org/news/",
+        "opened": true,
+        "date_observee": "2026-12-07",
+        "resultat": "La page affiche WordPress — version omise candidate daté du 1er décembre 2026 ; élément CMS, non pertinent pour ce domaine.",
+        "pertinence_domaine_9": "Hors sujet ; non retenu comme innovation marketing/publicitaire.",
+        "countedAsSource": false
+      },
+      {
+        "unit": 9,
+        "portail": "CERT-FR",
+        "url": "https://www.cert.ssi.gouv.fr/",
+        "opened": true,
+        "date_observee": "2026-12-07",
+        "resultat": "Aucune nouvelle alerte, avis ou bulletin daté du 30 novembre au 7 décembre 2026 n'est visible ; les dernières publications visibles sont du 25 novembre pour les avis et du 23 novembre pour les bulletins.",
+        "pertinence_domaine_9": "Hors sujet ; contrôle réalisé conformément au brief.",
+        "countedAsSource": false
+      }
+    ],
+    "excluded": [
+      {
+        "unit": 1,
+        "title": "Google déploie ses réponses par IA en France : les Aperçus IA et le Mode IA arrivent",
+        "url": "https://www.frandroid.com/marques/google/3187965_google-deploie-ses-reponses-par-ia-en-france-les-apercus-ia-et-le-mode-ia-arrivent",
+        "reason": "Daté du 22 juillet 2026, hors fenêtre.",
+        "origin": "collector"
+      },
+      {
+        "unit": 1,
+        "title": "Google : toute l’actualité du moteur de recherche - BDM",
+        "url": "https://www.blogdumoderateur.com/dossier/google/",
+        "reason": "Page dossier et résultat de repérage, sans fait unique daté et ouvert retenu.",
+        "origin": "collector"
+      },
+      {
+        "unit": 1,
+        "title": "How to Optimize for AI Search Engines in 2026",
+        "url": "https://thrivepop.com/answer-engine-optimization-ai-search-2026/",
+        "reason": "Page promotionnelle et hors fenêtre ; non retenue comme preuve.",
+        "origin": "collector"
+      },
+      {
+        "unit": 1,
+        "title": "The State of AI Search | December 2026 Update",
+        "url": "https://www.youtube.com/watch?v=5qqnELNVaj8",
+        "reason": "Vidéo dynamique non lue comme preuve primaire et résultats non datés précisément dans la page de recherche.",
+        "origin": "collector"
+      },
+      {
+        "unit": 1,
+        "title": "AI search in 2026: ads, sign-ins, rebrands and the first real measurement",
+        "url": "https://guptadeepak.com/geo-compass/changes/2026/",
+        "reason": "Page de synthèse secondaire ; utilisée pour repérer les URL primaires, mais ses éléments antérieurs au 30 novembre et les reprises déjà exclues ne sont pas ajoutés.",
+        "origin": "collector"
+      },
+      {
+        "unit": 1,
+        "title": "Gemini 4 Hydrogen rolls out globally in Google Search",
+        "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+        "reason": "Le déploiement du 12 novembre est explicitement antérieur à la fenêtre et déjà couvert dans les exclusions S49.",
+        "origin": "collector"
+      },
+      {
+        "unit": 2,
+        "title": "Étude CTR SEO Google 2026 : des taux de clic en chute libre ?",
+        "url": "https://www.leptidigital.fr/webmarketing/seo/etude-ctr-seo-google-2026-se-ranking-108637/",
+        "reason": "Page réellement datée du 1er décembre dans les résultats, mais fetch bloqué par une vérification (« Please wait while your request is being verified ») : preuve non lisible, donc snippet exclu.",
+        "origin": "collector"
+      },
+      {
+        "unit": 2,
+        "title": "Zero-Click Search and GEO: Win Brand Visibility When Users Don't Click",
+        "url": "https://geoaura.world/blog/zero-click-search-geo-strategy",
+        "reason": "Page commerciale et données non vérifiées dans le texte ouvert ; snippet seul insuffisant.",
+        "origin": "collector"
+      },
+      {
+        "unit": 2,
+        "title": "What Is Zero Click Search and How Does It Impact Your Brand in 2026?",
+        "url": "https://www.optimizegeo.ai/blog/zero-click-search",
+        "reason": "Page commerciale ; aucune preuve indépendante ouverte et date non suffisamment établie pour la fenêtre.",
+        "origin": "collector"
+      },
+      {
+        "unit": 2,
+        "title": "What 13 Billion Google Searches Reveal About Zero-Click Behavior",
+        "url": "https://ipullrank.com/zero-click-behavior-analysis-q3-2026",
+        "reason": "Date absente dans le résultat et fait non qualifié dans la fenêtre ; écarté plutôt que de supposer une actualité.",
+        "origin": "collector"
+      },
+      {
+        "unit": 2,
+        "title": "Zero-click / AI search articles antérieurs",
+        "url": "https://www.similarweb.com/",
+        "reason": "Résultats antérieurs à la fenêtre ou sans date vérifiable ; les exclusions S46–S49 interdisent de répéter les faits déjà traités sur AI Mode, CTR et données de visibilité.",
+        "origin": "collector"
+      },
+      {
+        "unit": 3,
+        "title": "Supporting a shared AI training control for websites",
+        "url": "https://developers.google.com/search/blog/2026/10/ai-training-control",
+        "reason": "Annonce du 30 octobre, antérieure à la fenêtre et à ne pas répéter ; seulement contrôlée comme contexte.",
+        "origin": "collector"
+      },
+      {
+        "unit": 3,
+        "title": "Au cœur de Googlebot : démystifier l'exploration, l'extraction et les octets",
+        "url": "https://developers.google.com/search/blog/2026/03/crawler-blog-post?hl=fr",
+        "reason": "Publié le 31 mars 2026, hors fenêtre ; utile pour le contexte des 2 Mo et de la position des données structurées, mais pas une actualité S50.",
+        "origin": "collector"
+      },
+      {
+        "unit": 3,
+        "title": "Rappel sur les robots: le fichier robots.txt, un moyen flexible de contrôler...",
+        "url": "https://developers.google.com/search/blog/2025/03/robotstxt-flexible-way-to-control?hl=fr",
+        "reason": "Publié le 7 mars 2025, hors fenêtre et sans fait nouveau.",
+        "origin": "collector"
+      },
+      {
+        "unit": 3,
+        "title": "Faut-il bloquer les robots d'IA ? Les 42 bots...",
+        "url": "https://www.abondance.com/20261123-3098845-blocage-ia-liste-bots-robots-txt-google.html",
+        "reason": "Publié le 23 novembre 2026, hors fenêtre et sujet déjà antérieur ; aucun fait daté neuf de S50 vérifié dans la page de repérage.",
+        "origin": "collector"
+      },
+      {
+        "unit": 4,
+        "title": "Correctifs PHP de novembre 2026 et fin de support de PHP — version omise",
+        "url": "https://www.php.net/archive/2026.php",
+        "reason": "Antérieur à la fenêtre ou déjà couvert dans S49 ; ne pas répéter comme nouveauté.",
+        "origin": "collector"
+      },
+      {
+        "unit": 4,
+        "title": "Drupal référence technique omise, référence technique omise et référence technique omise",
+        "url": "https://www.drupal.org/security",
+        "reason": "Avis des 18 et 25 novembre, déjà couverts dans S48/S49 et antérieurs au 30 novembre.",
+        "origin": "collector"
+      },
+      {
+        "unit": 4,
+        "title": "Alerte CERT-FR sur les vulnérabilités PHP",
+        "url": "https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-014/",
+        "reason": "Dernière mise à jour le 27 octobre, donc hors fenêtre et déjà couverte.",
+        "origin": "collector"
+      },
+      {
+        "unit": 4,
+        "title": "Relais de presse sur les failles PHP d’octobre et le correctif du 19 novembre",
+        "url": "https://www.theverge.com/tech/1015906/php2shell-vulnerability-october-2026",
+        "reason": "Presse de reprise, dates antérieures, sans fait nouveau qualifié dans la fenêtre ; snippet non utilisé comme preuve.",
+        "origin": "collector"
+      },
+      {
+        "unit": 5,
+        "title": "Digital Omnibus et cookies : usages sans consentement et délai de 4 mois",
+        "url": "https://www.uniconsent.com/fr/blog/digital-omnibus-cookie-rules",
+        "reason": "Date du 26 octobre 2026, hors fenêtre ; source non officielle et fait déjà antérieur.",
+        "origin": "collector"
+      },
+      {
+        "unit": 5,
+        "title": "Third-Party Cookies in 2026: What Still Works, What Breaks, and 7 Live Checks",
+        "url": "https://datashyre.com/third-party-cookies-2026-browser-consent-checks/",
+        "reason": "Publié le 3 décembre mais guide commercial de l'éditeur de solution ; reprend des sources officielles antérieures sans fait opérationnel neuf suffisamment indépendant pour un sujet séparé.",
+        "origin": "collector"
+      },
+      {
+        "unit": 5,
+        "title": "Europe needs to back browser-level controls to fix cookie consent nightmares",
+        "url": "https://techcrunch.com/2021/06/14/europe-needs-to-back-browser-level-controls-to-fix-cookie-consent-nightmares-says-privacy-group/",
+        "reason": "Article de 2021, hors fenêtre et antérieur aux quatre éditions exclues.",
+        "origin": "collector"
+      },
+      {
+        "unit": 5,
+        "title": "Cookies: AMERICAN EXPRESS fined €version omise million by the CNIL",
+        "url": "https://www.cnil.fr/en/cookies-american-express-fined-eu15-million-cnil",
+        "reason": "Date du 3 décembre 2025, hors fenêtre 2026.",
+        "origin": "collector"
+      },
+      {
+        "unit": 6,
+        "title": "Google Analytics : diagnostic UPD et Data Manager",
+        "url": "https://support.google.com/analytics/answer/9164320?hl=en",
+        "reason": "Antérieurs à la fenêtre et déjà explicitement exclus en S48 (11 et 6 novembre 2026).",
+        "origin": "collector"
+      },
+      {
+        "unit": 6,
+        "title": "Google Analytics : fenêtres de conversion personnalisées et source grouping",
+        "url": "https://support.google.com/analytics/answer/9164320?hl=en",
+        "reason": "Annonces d’août et juin 2026, hors fenêtre ; aucune reprise comme actualité S50.",
+        "origin": "collector"
+      },
+      {
+        "unit": 6,
+        "title": "Full Path et Path Attribution reports dans Bid Manager API",
+        "url": "https://developers.google.com/ads/blog/posts/2024/03/deprecation-of-full-path-and-path",
+        "reason": "Page lue : annonce du 5 mars 2024 et échéances 2024, pas un fait daté de la fenêtre ; non retenu malgré une mention de dépréciation.",
+        "origin": "collector"
+      },
+      {
+        "unit": 6,
+        "title": "Marketing Attribution Statistics 2026",
+        "url": "https://www.straightnorth.com/blog/26-marketing-attribution-statistics-for-2026/",
+        "reason": "Publié le 3 décembre mais reprend des enquêtes de juin/juillet 2026 ; contenu commercial et données auto-déclarées, sans fait nouveau de la fenêtre ni preuve indépendante de performance.",
+        "origin": "collector"
+      },
+      {
+        "unit": 6,
+        "title": "Le Radar du 4 décembre 2026",
+        "url": "https://www.million-marketing.fr/radar/2026-12-04/",
+        "reason": "Relais éditorial français utile pour repérer le sujet, mais la preuve retenue vient de PPC Land et de Google ; le Radar est une synthèse automatisée et n’est pas utilisé comme preuve indépendante.",
+        "origin": "collector"
+      },
+      {
+        "unit": 6,
+        "title": "Résultats TechCrunch décembre 2026",
+        "url": "https://techcrunch.com/2026/12/",
+        "reason": "Page du 4 décembre lue : aucun article daté de la fenêtre sur mesure ou attribution qualifié pour ce domaine.",
+        "origin": "collector"
+      },
+      {
+        "unit": 7,
+        "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
+        "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
+        "reason": "Hors fenêtre : 18 novembre 2026 ; ne pas utiliser comme actualité de la semaine.",
+        "origin": "collector"
+      },
+      {
+        "unit": 7,
+        "title": "Airbnb is working on an AI travel agent",
+        "url": "https://www.theverge.com/tech/1028412/airbnb-ai-travel-agent-q3-2026-earnings",
+        "reason": "Hors fenêtre : 6 novembre 2026 ; fait antérieur déjà non retenu.",
+        "origin": "collector"
+      },
+      {
+        "unit": 7,
+        "title": "Websites are closing their doors to AI agents",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
+        "reason": "Hors fenêtre : 17 octobre 2026 ; contexte historique, non nouveau.",
+        "origin": "collector"
+      },
+      {
+        "unit": 7,
+        "title": "Conversational UX: The missing piece in your chatbot strategy",
+        "url": "https://techcrunch.com/2021/12/13/conversational-ux-the-missing-piece-in-your-chatbot-strategy/",
+        "reason": "Hors fenêtre et article ancien ; non pertinent comme fait daté de la collecte.",
+        "origin": "collector"
+      },
+      {
+        "unit": 8,
+        "title": "Artificial Intelligence Act – GRC+",
+        "url": "https://grc.plus/regulation/artificial-intelligence-act-ai-act/",
+        "reason": "Page commerciale de conformité, dernière révision du 18 novembre 2026, antérieure à la fenêtre pour la plupart des informations ; utilisée seulement comme repérage, pas comme preuve indépendante.",
+        "origin": "collector"
+      },
+      {
+        "unit": 8,
+        "title": "AWS Continuum adds end-to-end security for AI agents",
+        "url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
+        "reason": "Annonce fournisseur repérée mais non ouverte ; intérêt commercial et absence de preuve indépendante, donc écartée.",
+        "origin": "collector"
+      },
+      {
+        "unit": 8,
+        "title": "How AI Is Making Software Easier To Reverse Engineer",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/19/how-ai-is-making-software-easier-to-reverse-engineer/",
+        "reason": "Date antérieure à la fenêtre 30 novembre–7 décembre 2026 ; ne pas utiliser comme actualité.",
+        "origin": "collector"
+      },
+      {
+        "unit": 8,
+        "title": "The 2026 EU AI Act and AI-Generated Code",
+        "url": "https://www.augmentcode.com/guides/eu-ai-act-2026",
+        "reason": "Guide fournisseur daté du 20 avril 2026, hors fenêtre et promotionnel ; non retenu.",
+        "origin": "collector"
+      },
+      {
+        "unit": 9,
+        "title": "Adoption de l'IA en publicité : pourquoi seulement 30% des agences l'ont pleinement intégrée",
+        "url": "https://www.sortlist.fr/blog/adoption-de-l-ia-en-publicite-pourquoi-seulement-30-des-agences-l-ont/",
+        "reason": "Publié dans la fenêtre mais principalement contexte et reprise d'un benchmark IAB 2025 ; source commerciale avec placements d'agences ; aucun fait neuf autonome suffisamment établi.",
+        "origin": "collector"
+      },
+      {
+        "unit": 9,
+        "title": "Google Marketing Live 2026 / Accelerate with Google",
+        "url": "https://support.google.com/google-ads/answer/17100114?hl=en",
+        "reason": "Page officielle datée du 20 mai 2026, hors fenêtre ; utilisée comme contrôle négatif, aucun fait de la période.",
+        "origin": "collector"
+      },
+      {
+        "unit": 9,
+        "title": "Les changements de plateformes publicitaires, novembre 2026",
+        "url": "https://invincible-digital.com/fr/insights/changements-plateformes-publicitaires-novembre-2026/",
+        "reason": "Résultat daté du 24 novembre 2026, hors fenêtre et snippet non utilisé comme preuve.",
+        "origin": "collector"
+      },
+      {
+        "unit": 10,
+        "title": "Le calendrier des événements d’AGIBOT en décembre 2026",
+        "url": "https://store.agibot.com/fr/blogs/newsroom/december-2026-robotics-events",
+        "reason": "Page ouverte et datée du 3 décembre, mais principalement agenda et promotion de stands/démonstrations ; aucun fait opérationnel indépendant qualifié.",
+        "origin": "collector"
+      },
+      {
+        "unit": 10,
+        "title": "Samsung prévoit de présenter son premier robot humanoïde à Las Vegas en janvier 2027",
+        "url": "https://www.lerevenu.com/reussir-bourse/actualite-societe/samsung-prevoit-de-presenter-son-premier-robot-humanoide-a-las-vegas-en-janvier-2027/",
+        "reason": "Article ouvert et daté du 30 novembre, mais annonce prospective d’une présentation CES et relais secondaire ; pas de prototype documenté ni de fait opérationnel nouveau suffisamment étayé pour ce bonus.",
+        "origin": "collector"
+      },
+      {
+        "unit": 10,
+        "title": "Bonus Canadarm2 panneaux ISS",
+        "url": null,
+        "reason": "Déjà couvert en S46 ; exclusion explicite du brief.",
+        "origin": "collector"
+      },
+      {
+        "unit": 10,
+        "title": "Plateforme quantique modulaire Fermilab/IBM/NVIDIA",
+        "url": null,
+        "reason": "Déjà couvert en S47 ; exclusion explicite du brief.",
+        "origin": "collector"
+      },
+      {
+        "unit": 10,
+        "title": "SOFA Week Lille",
+        "url": null,
+        "reason": "Déjà couvert en S48 ; exclusion explicite du brief.",
+        "origin": "collector"
+      },
+      {
+        "unit": 10,
+        "title": "XPeng Iron",
+        "url": null,
+        "reason": "Déjà couvert en S49 ; exclusion explicite du brief.",
+        "origin": "collector"
+      },
+      {
+        "unit": 1,
+        "title": "Build your audience and measure performance with new Search updates",
+        "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+        "date": "2026-12-01",
+        "opened": true,
+        "reason": "Fait commun à la collecte GEO : annonce de mesure Google regroupée dans le domaine 2 ; seconde URL non nécessaire.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 1,
+        "title": "About ads in AI-powered experiences in Google Search",
+        "url": "https://support.google.com/google-ads/answer/18826097",
+        "date": null,
+        "opened": true,
+        "reason": "Page sans date exacte : contrôle de contexte non cité.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 2,
+        "title": "Clics issus du Mode IA et des Aperçus IA : le site 9 sur 10, le lien de la fiche 1 sur 10",
+        "url": "https://localo.com/fr/blog/entreprises-locales-clics-reponses-ia-google-etude",
+        "date": "2026-12-03",
+        "opened": true,
+        "reason": "Étude publiée par le prestataire sur son réseau propriétaire, avec appel commercial : exclusion du cas promotionnel et des ratios comme benchmark.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 3,
+        "title": "How Google interprets the robots.txt specification",
+        "url": "https://developers.google.com/crawling/docs/robots/robots_txt",
+        "date": null,
+        "opened": false,
+        "reason": "Pas de lecture substantielle ; échec d’extraction de la page officielle. Contrôle seulement.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 3,
+        "title": "AI features and your website",
+        "url": "https://developers.google.com/search/docs/appearance/ai-features",
+        "date": "2025-12-10 (mise à jour affichée)",
+        "opened": true,
+        "reason": "Document de fond antérieur à la fenêtre, non cité comme actualité.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 3,
+        "title": "Supporting a shared AI training control for websites",
+        "url": "https://developers.google.com/search/blog/2026/10/ai-training-control",
+        "date": "2026-10-30",
+        "opened": true,
+        "reason": "Annonce du 30 octobre, antérieure à la fenêtre.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 5,
+        "title": "Final storage and access technologies guidance published",
+        "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/04/final-storage-and-access-technologies-guidance-published/",
+        "date": "2026-04-29",
+        "opened": true,
+        "reason": "Document britannique d’avril, hors fenêtre ; aucun usage comme droit français.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 6,
+        "title": "Help with the EU user consent policy",
+        "url": "https://www.google.com/about/company/user-consent-policy-help/",
+        "date": "2026-08 (section de politique ; date de page non affichée)",
+        "opened": true,
+        "reason": "Date de page non affichée : FAQ conservée en contrôle, pas dans les sources citées.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 6,
+        "title": "Help with the EU user consent policy — périmètre régional",
+        "url": "https://www.google.com/about/company/user-consent-policy-help/",
+        "date": "2026-08 (section de politique ; date de page non affichée)",
+        "opened": true,
+        "reason": "Même URL que la FAQ de cadre ; doublon documentaire non daté.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 7,
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "url": "https://openai.com/business/customer-stories/netomi-2026/",
+        "date": "2026-11-30",
+        "opened": true,
+        "reason": "Étude de cas publiée par le fournisseur et explicitement promotionnelle : exclue selon le brief, malgré sa date et sa lecture.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 8,
+        "title": "AI Act – Regulatory framework",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+        "date": null,
+        "opened": true,
+        "reason": "Synthèse sans date visible ; le fait nouveau repose exclusivement sur la page datée.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 8,
+        "title": "Commission Implementing Regulation (EU) 2026/2487",
+        "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2487/oj/eng",
+        "date": "2026-11-10",
+        "opened": true,
+        "reason": "Date qualifiée du 10 novembre hors fenêtre ; publication ou entrée en vigueur dans la fenêtre non établie par une date complète. Aucun rattrapage ajouté.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 9,
+        "title": "Emergent Launches Google Ads AI Agent for Small Businesses",
+        "url": "https://emergent.sh/news/emergent-launches-google-ads-ai-agent-small",
+        "date": "2026-12-04",
+        "opened": true,
+        "reason": "Page promotionnelle de reprise : même lancement que la presse retenue, aucun fait distinct nécessaire.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 9,
+        "title": "Adoption de l'IA en publicité : pourquoi seulement 30% des agences l'ont pleinement intégrée",
+        "url": "https://www.sortlist.fr/blog/adoption-de-l-ia-en-publicite-pourquoi-seulement-30-des-agences-l-ont/",
+        "date": "2026-11-30",
+        "opened": true,
+        "reason": "Reprise commerciale de benchmark antérieur, sans fait neuf autonome.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 10,
+        "title": "US Air Force to deploy humanoid robot for aircraft inspections",
+        "url": "https://www.aerotime.aero/articles/us-air-force-humanoid-robot-aircraft-inspections",
+        "date": "2026-12-04",
+        "opened": true,
+        "reason": "Reprise du même contrat ; pas de seconde source nécessaire pour les faits effectivement publiés dans le bonus.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 10,
+        "title": "Post officiel annonçant l’intégration de Digit aux inspections de Robins",
+        "url": "https://x.com/agilityrobotics/status/2128598699513446885",
+        "date": "2026-12-03",
+        "opened": true,
+        "reason": "Post officiel court : confirmation du même contrat, sans détails opérationnels substantiels nécessaires ; non cité.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 2,
+        "title": "Build your audience and measure performance with new Search updates",
+        "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+        "date": "2026-12-01",
+        "opened": true,
+        "reason": "Contrôle, index, source hors fenêtre ou preuve non nécessaire non citée ; ne compte pas dans les sources éditoriales.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 4,
+        "title": "News Archive - 2026",
+        "url": "https://www.php.net/archive/2026.php",
+        "date": null,
+        "opened": true,
+        "reason": "Contrôle, index, source hors fenêtre ou preuve non nécessaire non citée ; ne compte pas dans les sources éditoriales.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 4,
+        "title": "Security advisories",
+        "url": "https://www.drupal.org/security",
+        "date": null,
+        "opened": true,
+        "reason": "Contrôle, index, source hors fenêtre ou preuve non nécessaire non citée ; ne compte pas dans les sources éditoriales.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 4,
+        "title": "News",
+        "url": "https://wordpress.org/news/",
+        "date": null,
+        "opened": true,
+        "reason": "Contrôle, index, source hors fenêtre ou preuve non nécessaire non citée ; ne compte pas dans les sources éditoriales.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 4,
+        "title": "Accueil - CERT-FR",
+        "url": "https://www.cert.ssi.gouv.fr/",
+        "date": null,
+        "opened": true,
+        "reason": "Contrôle, index, source hors fenêtre ou preuve non nécessaire non citée ; ne compte pas dans les sources éditoriales.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 4,
+        "title": "[Màj] Multiples vulnérabilités dans PHP",
+        "url": "https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-014/",
+        "date": "2026-10-27",
+        "opened": true,
+        "reason": "Contrôle, index, source hors fenêtre ou preuve non nécessaire non citée ; ne compte pas dans les sources éditoriales.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 4,
+        "title": "Drupal core - Highly critical - Access bypass - référence technique omise",
+        "url": "https://www.drupal.org/sa-core-2026-019",
+        "date": "2026-11-25",
+        "opened": true,
+        "reason": "Contrôle, index, source hors fenêtre ou preuve non nécessaire non citée ; ne compte pas dans les sources éditoriales.",
+        "origin": "editorial"
+      },
+      {
+        "unit": 3,
+        "title": "Veille d’agence SEO",
+        "url": "https://www.optimize360.fr/blog/ia-intelligence-artificielle/actualite-seo-geo-ia-ce-quil-faut-retenir/",
+        "reason": "Source commerciale remplacée par le changelog primaire Google ; date du fait secondaire erronée, 3 au lieu de 2 décembre.",
+        "origin": "targeted_correction"
+      }
+    ],
+    "duplicates": [
+      {
+        "units": [
+          1,
+          2
+        ],
+        "fact": "Annonce Google du 1er décembre sur les rapports IA",
+        "keptSourceIds": [
+          5
+        ],
+        "discardedUrl": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+        "decision": "Fait publié une fois dans le domaine 2 ; domaine 1 limité aux deux autres sujets."
+      },
+      {
+        "units": [
+          6
+        ],
+        "fact": "FAQ Google de consentement, deux occurrences de la même URL",
+        "decision": "Occurrences fusionnées conceptuellement dans les contrôles ; aucune source éditoriale non datée."
+      },
+      {
+        "units": [
+          9
+        ],
+        "fact": "Lancement de l’agent publicitaire",
+        "keptSourceIds": [
+          13
+        ],
+        "decision": "Presse retenue ; reprise promotionnelle éditeur exclue."
+      },
+      {
+        "units": [
+          10
+        ],
+        "fact": "Contrat d’intégration de Digit",
+        "keptSourceIds": [
+          14
+        ],
+        "decision": "Un article substantiel retenu ; autre reprise et confirmation courte non nécessaires."
+      },
+      {
+        "units": [
+          4
+        ],
+        "fact": "Calendrier CMS déjà traité en S49",
+        "keptSourceIds": [
+          7
+        ],
+        "decision": "SUIVI exclusivement pour publication effective et corrections du 1er décembre."
+      }
+    ],
+    "limitations": [
+      "Clôture de collecte le 7 décembre à 06 h 21 Europe/Paris ; les publications ultérieures du jour peuvent manquer.",
+      "Analytics–Ads : échéance du 1er février 2027 rapportée par PPC Land, non confirmée dans la FAQ publique non datée lue.",
+      "Robots : correction de documentation et reclassement Storebot, pas modification opérationnelle des crawlers.",
+      "Drupal : avis contribué qualifié, aucun incident ni usage local présumé ; index partiel initial corrigé par lecture individuelle.",
+      "Droit : texte authentique lu, application nouvelle du 2 décembre et conditions distinguées ; analyse indicative, pas diagnostic de conformité.",
+      "Annonces produits, test individuel et enquête déclarative attribués ; aucun benchmark d’école ou ROI ajouté.",
+      "Aucun cas KPI indépendant qualifié : section masquée.",
+      "Anonymisation de tous les textes publics, registre compris ; URL originales préservées."
+    ],
+    "maskedSections": [
+      {
+        "name": "Cas KPI",
+        "reason": "Aucun cas d’école avec période, mécanisme et KPI indépendant qualifié dans les 30 jours."
+      },
+      {
+        "name": "Sous-sujets non qualifiés",
+        "reason": "Rétro-ingénierie, nouveautés navigateur et nouvelles données structurées : aucun sujet autonome ajouté sans preuve récente."
+      }
+    ],
+    "editorialDecisions": [
+      {
+        "domain": 3,
+        "decision": "Deux corrections documentaires sur une URL primaire ; badge À SURVEILLER."
+      },
+      {
+        "domain": 4,
+        "decision": "Correctif contribué conditionnel et SUIVI de candidate WordPress ; badge IMPORTANT, pas SUIVI comme criticité."
+      },
+      {
+        "domain": 5,
+        "decision": "CRITIQUE pour contrôle sous 30 jours, pas diagnostic local."
+      },
+      {
+        "domain": 8,
+        "decision": "CRITIQUE pour qualification immédiate des nouvelles interdictions ; texte juillet cité pour application du 2 décembre, analyse indicative."
+      }
+    ],
+    "sourcesCountIncludesBonus": true,
+    "currentDomainSourceCount": 15,
+    "reportEdition": "complète, sans remplissage de sous-sujets absents",
+    "targetedChecks": [
+      {
+        "url": "https://developers.google.com/crawling/docs/changelog",
+        "result": "Primaire Google lu ; remplace source commerciale, date corrigée au 2 décembre et deuxième entrée du 4."
+      },
+      {
+        "url": "https://www.drupal.org/sa-contrib-2026-383",
+        "result": "Avis Drupal individuel du 2 décembre lu ; contradiction de l’index partiel résolue."
+      },
+      {
+        "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:L_202601744",
+        "result": "Texte EUR-Lex lu ; articles 5 et 113, application dans la fenêtre, conditions conservées."
+      }
+    ],
+    "publicMetadataPolicy": "Libellés et extraits anonymisés hors URL ; informations techniques originales non publiées."
+  },
+  "windowFactURLsCount": 16,
+  "independence": "Le nombre compte les URL uniques citées, pas les preuves indépendantes : recherche Melurna et reproduction TechCrunch se rapportent au même mécanisme ; toutes les annonces restent attribuées."
+}

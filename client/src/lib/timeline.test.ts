@@ -7,7 +7,7 @@ describe("Timeline bento — historique et périodes", () => {
   it("ouvre les huit éditions les plus récentes dans l’ordre chronologique", () => {
     const range = timelineWindow(39, 8, 0);
     expect(range).toEqual({ start: 31, end: 39, page: 0, count: 5 });
-    expect(timelineWeeks.at(-1)?.week).toBe(49);
+    expect(timelineWeeks.at(-1)?.week).toBe(50);
   });
   it("parcourt tout l’historique sans trou ni duplication entre les pages", () => {
     const windows = Array.from({ length: 5 }, (_, page) => timelineWindow(39, 8, page));
