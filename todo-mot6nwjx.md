@@ -218,6 +218,9 @@ Demande complémentaire intégrée à la même version : remplacer « IA. WEB. D
 - [x] TypeScript, 247 tests dans 28 fichiers et build validés. Empreintes index.css, bento-design.css, EditionView et Layout inchangées.
 - [x] Recette S50/S49 en 1440/768/390/320, clair/sombre : ouverture, retournement, sources sur les deux faces, Échap, retour du focus, synthèse rouge/textes blancs et absence de débordement ou d’erreur JavaScript dans les parcours testés. Archives, année 2026, S50, Timeline et Méthode vérifiées.
 - [x] Contrôle HTTP des seize URL : aucun 404/410 ; cinq réponses 403 aux requêtes automatisées, pages déjà ouvertes et lues par les collecteurs. Ne pas assimiler ces restrictions à des liens cassés ni promettre l’accessibilité de tous les sites tiers.
-- [ ] Commit hebdomadaire et push GitHub main — validation effectuée, étape suivante.
-- [ ] Checkpoint WebDev depuis le commit validé, puis publication.
-- [ ] Vérifier S50 en production et S49 en archive. Dernier contrôle public à 06 h 26 : S49, pas S50 ; ne pas confondre ancienne notification de succès et cette édition.
+- [x] Commit « veille: semaine W50 — 2026-12-07 » 7144ca66 poussé sur GitHub main ; égalité HEAD/github/main confirmée.
+- [x] Checkpoint WebDev publiable sauvegardé depuis le commit validé 7144ca66.
+- [x] Vérifier l’accès de publication sans nouvelle authentification : redirection Login confirmée le 7 décembre à 06 h 28 ; aucune demande de connexion effectuée.
+- [x] Contrôler l’état réel public après checkpoint : accueil encore S49 et archive /2026/49 accessible en HTTP 200, bundle index-DxiueUdw.js ; S50 non publiée.
+
+**Publication bloquée, non réalisée.** Aucun bouton Publier accessible depuis cette session sans authentification supplémentaire et aucun déploiement S50 confirmé. La dernière étape doit être effectuée avec le bouton Publier du checkpoint dans l’interface WebDev déjà ouverte par le propriétaire, puis suivie d’une vérification S50 en accueil et S49 en archive. Ce statut ne constitue pas une publication réussie ; les anciennes notifications concernent la version S49.
