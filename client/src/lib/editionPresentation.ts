@@ -9,6 +9,14 @@ export function displayTitle(value: string) {
 }
 
 export function presentationFor(edition: ArchiveEdition) {
+  if (edition.year === 2026 && edition.week === 50) return {
+    essential: ["Tester les formulaires dès la saisie", "Séparer visibilité et candidatures", "Garder la maîtrise des agents"],
+    implication: "Consentement et preuves avant d’automatiser.",
+    reserve: "Aucun incident local présumé. Les contrôles et jalons d’action sont proposés, selon les usages concernés.",
+    signalNote: "Huit établissements américains observés, pas une fréquence générale. Tester les flux avant l’envoi, sans présumer d’un incident dans une école.",
+    domainSummaries: undefined,
+    bonusNote: "Contrat d’intégration de 18 mois annoncé. Une équipe robotique, pas un déploiement final prouvé.",
+  };
   if (edition.year === 2026 && edition.week === 49) return {
     essential: ["Mesurer les clics locaux", "Préparer le socle", "Recetter les agents"],
     implication: "Mesure, inventaire et preuves avant toute décision.",
