@@ -240,8 +240,9 @@ Le contrôle navigateur du domaine existant effectué ce matin confirme S50, dat
 - [x] Recetter S51/S50 en 1440/768/390/320 clair/sombre, toutes modales/Bonus, sources sur deux faces, Échap/focus et navigation Archives/année/Timeline/Méthode.
 - [x] Contrôler quinze liens : aucun 404/410 ; trois 403 et un 406 aux requêtes automatisées, pages déjà ouvertes/lues.
 - [x] Vérifier le panneau de publication sans connexion : redirection Login à 06 h 10 ; aucun outil deploy direct disponible ; aucune authentification demandée.
-- [ ] Commit hebdomadaire et push GitHub main, avec égalité des références.
-- [ ] Sauvegarder le checkpoint WebDev depuis le commit validé.
+- [x] Commit exact « veille: semaine W51 — 2026-12-14 » fbaba3df poussé sur GitHub main ; égalité HEAD/github/main confirmée.
+- [x] Sauvegarder le checkpoint WebDev depuis le commit validé fbaba3df, le 14 décembre à 06 h 24.
+- [x] Contrôler le domaine après checkpoint : accueil encore S50 à 06 h 24 ; route `/2026/50` affiche S50 à 06 h 25. Nouvelle tentative du panneau suivie jusqu’à la redirection Login à 06 h 25 ; aucune authentification demandée.
 - [ ] Publier S51 et confirmer réellement S51 en accueil / S50 en archive sur le domaine existant.
 
-S51 prête mais non annoncée comme publiée. La notification S50 ne vaut pas publication S51.
+**S51 sauvegardée, publication bloquée et non réalisée.** Le bouton Publier du checkpoint dans l’interface WebDev du propriétaire reste nécessaire ; aucun accès à ce bouton dans cette session. Le domaine sert toujours S50. La notification S50 ne vaut pas publication S51. Les fichiers applicatifs validés ne changent pas dans le suivi final.

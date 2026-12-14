@@ -569,3 +569,11 @@ Recette navigateur locale validée : S51 et S50 en 1440/768/390/320, clair/sombr
 Contrôle HTTP des quinze URL : aucune réponse 404/410 ; onze réponses 200, trois 403 et une 406 aux requêtes automatisées. Les quatre pages restreintes avaient été ouvertes et lues par les collecteurs. Ces restrictions ne sont pas assimilées à des liens cassés, et l’accessibilité de tous les sites tiers n’est pas garantie.
 
 Publication : panneau du projet redirigé vers Login à 06 h 10 ; aucune demande d’authentification. Aucun outil de déploiement direct dans cette session. Le checkpoint et le push ne constituent pas une publication ; contrôler le domaine public après toute nouvelle publication.
+
+## Sauvegarde et contrôle de production — 14 décembre 2026, 06 h 25
+
+Commit exact « veille: semaine W51 — 2026-12-14 » créé et poussé sur GitHub main : `fbaba3df0ba79404f0b11d1f1812903a43c1e692`. Égalité HEAD/github/main confirmée, dépôt propre. Checkpoint WebDev sauvegardé à 06 h 24 depuis cet état validé, version `fbaba3df`.
+
+Après checkpoint, contrôle navigateur sur `https://veilleiaweb.digital/` à 06 h 24 : titre et contenu S50 du 7 décembre 2026, neuf domaines, seize sources et Bonus Digit. Route `https://veilleiaweb.digital/2026/50` contrôlée à 06 h 25 : S50 correctement affichée. L’archivage S50 et l’accueil S51 sont préparés dans le checkpoint, mais la production n’a pas encore basculé sur S51.
+
+Nouvelle tentative du panneau WebDev suivie jusqu’à la redirection Login à 06 h 25. Aucun bouton Publier accessible et aucune demande d’authentification effectuée. Publication S51 non réalisée : le bouton Publier dans l’interface du propriétaire reste nécessaire, puis un nouveau contrôle de l’accueil S51 et de l’archive S50. Le suivi final ne modifie ni le contenu applicatif validé ni le design.
