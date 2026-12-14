@@ -224,3 +224,24 @@ Demande complémentaire intégrée à la même version : remplacer « IA. WEB. D
 - [x] Contrôler l’état réel public après checkpoint : accueil encore S49 et archive /2026/49 accessible en HTTP 200, bundle index-DxiueUdw.js ; S50 non publiée.
 
 **Publication bloquée, non réalisée.** Aucun bouton Publier accessible depuis cette session sans authentification supplémentaire et aucun déploiement S50 confirmé. La dernière étape doit être effectuée avec le bouton Publier du checkpoint dans l’interface WebDev déjà ouverte par le propriétaire, puis suivie d’une vérification S50 en accueil et S49 en archive. Ce statut ne constitue pas une publication réussie ; les anciennes notifications concernent la version S49.
+
+## Confirmation de production S50 — 14 décembre 2026
+
+Le contrôle navigateur du domaine existant effectué ce matin confirme S50, datée du 7 décembre, avec neuf domaines, seize sources et Bonus Digit dans le design bento. La notification de déploiement reçue avant la préparation S51 correspond à cet état S50. Ce constat remplace le blocage S50 du 7 décembre ; il ne prouve pas la publication S51.
+
+## Veille S51 — 14 décembre 2026
+
+- [x] Lire S47–S50 avant collecte et exclure les doublons, cas et Bonus compris.
+- [x] Collecter dix unités puis rédiger une synthèse unique : huit domaines sur neuf, dix sujets, quinze sources dont treize liées à un fait de fenêtre, huit actions, six émergents, sept mémoires, Bonus lunaire et aucun cas KPI qualifié.
+- [x] Masquer Mesure et attribution après recherches documentées ; tracer les SUIVI et le RATTRAPAGE marketing avec échéances 2027.
+- [x] Compléter la méthode du signal majeur et l’intérêt commercial de son auteur ; éviter le double comptage entre rapports généraux et IA, sans recalculer les statistiques.
+- [x] Intégrer rapport, registre, journal, données et tests S51 ; accueil préparé S51, S50 archivée sans modification, historique de 41 éditions.
+- [x] Valider TypeScript, 256 tests dans 29 fichiers, build et empreintes du design inchangées.
+- [x] Recetter S51/S50 en 1440/768/390/320 clair/sombre, toutes modales/Bonus, sources sur deux faces, Échap/focus et navigation Archives/année/Timeline/Méthode.
+- [x] Contrôler quinze liens : aucun 404/410 ; trois 403 et un 406 aux requêtes automatisées, pages déjà ouvertes/lues.
+- [x] Vérifier le panneau de publication sans connexion : redirection Login à 06 h 10 ; aucun outil deploy direct disponible ; aucune authentification demandée.
+- [ ] Commit hebdomadaire et push GitHub main, avec égalité des références.
+- [ ] Sauvegarder le checkpoint WebDev depuis le commit validé.
+- [ ] Publier S51 et confirmer réellement S51 en accueil / S50 en archive sur le domaine existant.
+
+S51 prête mais non annoncée comme publiée. La notification S50 ne vaut pas publication S51.

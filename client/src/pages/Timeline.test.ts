@@ -7,13 +7,13 @@ vi.mock("@/contexts/ThemeContext", () => ({ useTheme: () => ({ theme: "light", t
 
 describe("Timeline — vue bento", () => {
   const html = () => renderToStaticMarkup(createElement(Timeline));
-  it("affiche S43–S50 par défaut et laisse tout l’historique accessible", () => {
+  it("affiche S44–S51 par défaut et laisse tout l’historique accessible", () => {
     const page = html();
-    expect(page).toContain('href="/2026/43"');
-    expect(page).toContain('href="/2026/50"');
+    expect(page).toContain('href="/2026/44"');
+    expect(page).toContain('href="/2026/51"');
     expect(page).not.toContain('href="/2026/10"');
     expect(page).toContain("Toutes les éditions");
-    expect(page).toContain("40");
+    expect(page).toContain("41");
   });
   it("expose une région défilable au clavier et des en-têtes de ligne/colonne", () => {
     const page = html();

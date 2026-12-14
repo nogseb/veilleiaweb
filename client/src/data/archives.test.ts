@@ -8,6 +8,7 @@ import { veilleS47 } from "./veille-s47";
 import { veilleS46 } from "./veille-s46";
 import { veilleS49 } from "./veille-s49";
 import { veilleS50 } from "./veille-s50";
+import { veilleS51 } from "./veille-s51";
 
 function visibleStrings(value: unknown, key = ""): string[] {
   if (typeof value === "string") return key === "url" || key === "date" ? [] : [value];
@@ -17,14 +18,21 @@ function visibleStrings(value: unknown, key = ""): string[] {
 }
 
 describe("Archives et confidentialité publique", () => {
-  it("présente S50 avec neuf domaines et son Bonus distinct", () => {
-    expect(currentEdition.week).toBe(50);
+  it("présente S51 avec ses domaines qualifiés et son Bonus distinct", () => {
+    expect(currentEdition.week).toBe(51);
     expect(currentEdition.year).toBe(2026);
-    expect(currentEdition.domainsCount).toBe(9);
-    expect(currentEdition.sourcesCount).toBe(veilleS50.sourcesCount);
-    expect(currentEdition.domaines).toHaveLength(9);
+    expect(currentEdition.domainsCount).toBe(veilleS51.domainsCount);
+    expect(currentEdition.sourcesCount).toBe(veilleS51.sourcesCount);
+    expect(currentEdition.domaines).toHaveLength(veilleS51.domainsCount);
     expect(currentEdition.measurement).toBeUndefined();
-    expect(currentEdition.bonus?.source).toEqual(veilleS50.bonus.source);
+    expect(currentEdition.bonus?.source).toEqual(veilleS51.bonus.source);
+  });
+  it("archive S50 sans modifier ses neuf domaines ni son Bonus", () => {
+    const s50 = getEditionByWeek(50)!;
+    expect(s50.domainsCount).toBe(9);
+    expect(s50.domaines).toHaveLength(9);
+    expect(s50.sourcesCount).toBe(veilleS50.sourcesCount);
+    expect(s50.bonus?.source).toEqual(veilleS50.bonus.source);
   });
   it("archive S49 sans modifier ses six domaines ni son Bonus", () => {
     const s49 = getEditionByWeek(49)!;
@@ -37,7 +45,7 @@ describe("Archives et confidentialité publique", () => {
   });
 
   it("archive S45 avec son descriptif, sa mesure et son Bonus", () => {
-    expect(archives.slice(0, 8).map(({ week }) => week)).toEqual([50, 49, 48, 47, 46, 45, 44, 43]);
+    expect(archives.slice(0, 8).map(({ week }) => week)).toEqual([51, 50, 49, 48, 47, 46, 45, 44]);
     expect(getEditionByWeek(48)?.sourcesCount).toBe(veilleS48.sourcesCount);
     expect(getEditionByWeek(48)?.domaines).toHaveLength(9);
     expect(getEditionByWeek(48)?.bonus?.source).toEqual(veilleS48.bonus.source);

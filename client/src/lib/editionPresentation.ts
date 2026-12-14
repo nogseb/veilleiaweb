@@ -9,6 +9,14 @@ export function displayTitle(value: string) {
 }
 
 export function presentationFor(edition: ArchiveEdition) {
+  if (edition.year === 2026 && edition.week === 51) return {
+    essential: ["Mesurer les clics IA sans double comptage", "Vérifier les droits des formulaires", "Encadrer les agents et leurs données"],
+    implication: "Des contrôles ciblés avant de nouvelles délégations.",
+    reserve: "Huit domaines documentés ; mesure et attribution masqué faute de nouveauté qualifiée. Aucun usage local présumé ; jalons proposés.",
+    signalNote: "CTR de liens IA sur 52 sites, pas une prévision de recrutement. Le rapport général inclut déjà l’IA ; ne pas additionner les deux rapports.",
+    domainSummaries: undefined,
+    bonusNote: "Programme de robotique lunaire annoncé le 8 décembre. Conception et tests à venir, aucun déploiement acquis.",
+  };
   if (edition.year === 2026 && edition.week === 50) return {
     essential: ["Tester les formulaires dès la saisie", "Séparer visibilité et candidatures", "Garder la maîtrise des agents"],
     implication: "Consentement et preuves avant d’automatiser.",
