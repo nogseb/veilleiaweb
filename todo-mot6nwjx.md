@@ -260,7 +260,9 @@ L’état bloqué du 14 décembre ci-dessus est historique. Le contrôle réel d
 - [x] Finaliser rapport, registre et journal : sept domaines, huit sujets, onze URL, sept actions, cinq émergents, sept mémoires ; GEO et data masqués, aucun cas KPI, Bonus de laboratoire de 107 mots. Collecte reçue à 06 h 13.
 - [x] Intégrer S52 en accueil, préserver S51 et toutes les archives, sans composant ni CSS nouveau ; présentation S52 seule ajoutée.
 - [x] Valider TypeScript, 265 tests et build à 06 h 16 ; seize configurations S52/S51 à 06 h 17, toutes modales/flip/Bonus/Échap/focus, navigation et captures inspectées. Dix sources HTTP 200, avis Drupal HTTP 406 restreint mais lu pendant collecte ; aucun 404/410. Empreintes design inchangées.
-- [ ] Commit exact « veille: semaine W52 — 2026-12-21 », push main et égalité des références.
-- [ ] Sauvegarder le checkpoint WebDev depuis le commit validé.
-- [ ] Publier si accessible, sans demande de connexion ; ne pas annoncer une publication sans preuve.
-- [ ] Contrôler réellement accueil S52 et archive S51 sur le domaine existant, puis consigner l’état de livraison.
+- [x] Commit exact « veille: semaine W52 — 2026-12-21 » `4365eea`, push main et égalité des références à 06 h 18.
+- [x] Sauvegarder le checkpoint WebDev depuis le commit validé : `b34fa571` à 06 h 19 ; arbres strictement identiques au commit GitHub. Synchronisation automatique avec l’historique origin, sauvegarde externe de cet historique et réalignement sûr de main sur github/main, sans changement de fichier ni push forcé GitHub.
+- [ ] Publier S52 : BLOQUÉ — panneau redirigé vers Login à 06 h 20, aucun outil deploy disponible ; aucune demande de connexion. Le bouton Publier du checkpoint dans l’interface du propriétaire reste nécessaire.
+- [x] Contrôler réellement le domaine après checkpoint : accueil encore S51 à 06 h 20 ; `/2026/51` accessible avec huit domaines et quinze sources à 06 h 21. S52 NON PUBLIÉE ; ne pas assimiler sauvegarde GitHub/checkpoint à un déploiement.
+
+**Livraison S52 : contenu prêt, sauvegardé, testé ; publication en attente.** Le suivi final ne modifie aucun fichier applicatif validé. S51 reste l’édition publique ; S52 en accueil et S51 archivée sont présentes dans la version préparée uniquement.

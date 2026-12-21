@@ -499,3 +499,13 @@ La recette terminée à 06 h 17 couvre S52 à l’accueil et S51 sur `/2026/51`,
 Les onze URL ont été contrôlées par requêtes HTTP le 21 décembre : dix répondent 200 et l’avis Drupal répond 406 dans ce contrôle automatisé. Cette restriction n’est pas un lien cassé : la page avait été ouverte et lue lors de la collecte, et sa reprise CERT-FR répond 200. Aucun 404/410. Les empreintes de `index.css`, du design bento, d’EditionView et de Layout sont identiques ; aucun contenu S51 ou antérieur modifié.
 
 GitHub a été actualisé avant commit à 06 h 17 : main et github/main sont identiques sur `78a0ddc`. Sauvegarde et publication restent des étapes distinctes à confirmer ci-dessous.
+
+## SAUVEGARDE ET CONTRÔLE PUBLIC — 21 DÉCEMBRE 2026
+
+Le commit exact `4365eeac29af1ca51a18b2111139274de204caaf`, « veille: semaine W52 — 2026-12-21 », a été poussé sur GitHub main à 06 h 18 ; égalité locale/distante vérifiée après fetch. Le checkpoint WebDev `b34fa571` a été créé à 06 h 19. L’outil a automatiquement resynchronisé l’historique origin : les arbres du checkpoint et du commit éditorial GitHub sont strictement identiques, sans fichier différent. L’historique du checkpoint a été sauvegardé hors dépôt ; main a été réalignée en douceur sur github/main sans écrasement de fichier ni push forcé GitHub. Les empreintes design et la présence des fichiers S52 ont été reconfirmées.
+
+Le panneau de publication a été ouvert après ce checkpoint et son chargement suivi jusqu’à la redirection Login à 06 h 20. Aucune authentification n’a été demandée. La recherche des outils disponibles ne fournit aucun deploy/publish direct. Aucun autre hébergement ni domaine n’a été créé.
+
+Le contrôle réel de production après checkpoint montre toujours S51 à l’accueil à 06 h 20, huit domaines, quinze sources et Bonus Canadarm3. La route `/2026/51` est accessible à 06 h 21, avec navigation vers S50 et l’index annuel. Ces preuves ne confirment pas S52 en ligne ; la notification reçue avant cette préparation concernait S51. **S52 NON PUBLIÉE :** le bouton Publier WebDev dans l’interface du propriétaire reste nécessaire, puis contrôle réel accueil S52 et archive S51. La version préparée et validée contient bien S52 en accueil et S51 archivée.
+
+Le checkpoint final de suivi reprend ces constats sans modifier le contenu applicatif validé. Les sauvegardes GitHub, les checkpoints et les publications sont volontairement distingués.
