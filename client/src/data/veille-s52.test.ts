@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { veilleS52 as edition } from "./veille-s52";
 import registry from "../../../content/2026-W52/sources.json";
+import { currentEdition, getEdition } from "./archives";
+import { presentationFor } from "../lib/editionPresentation";
 
 function visible(value: unknown, key = ""): string[] {
   if (typeof value === "string") return key === "url" ? [] : [value];
@@ -16,7 +18,9 @@ describe("Veille S52 — contrats éditoriaux", () => {
     expect(edition.publicationDate).toBe("21 décembre 2026");
     expect(edition.domainsTotal).toBe(9);
     expect(edition.domainsCount).toBe(edition.domaines.length);
+    expect(edition.domainsCount).toBe(8);
     expect(edition.sourcesCount).toBe(registry.sources.length);
+    expect(edition.sourcesCount).toBe(24);
     expect(edition.actionsCount).toBe(edition.actions.length);
     expect(edition.emergingCount).toBe(edition.signauxEmergents.length);
     expect(registry.windowStart).toBe("2026-12-14");
@@ -80,9 +84,22 @@ describe("Veille S52 — contrats éditoriaux", () => {
     expect(edition.bonus.sources.length).toBeGreaterThan(0);
   });
   it("ne publie pas de configuration locale ni de version technique", () => {
-    const text = visible(edition).join("\n");
+    const text = visible([currentEdition, presentationFor(currentEdition)]).join("\n");
+    expect(currentEdition.week).toBe(52);
+    expect(currentEdition.domainsCount).toBe(8);
+    expect(currentEdition.sourcesCount).toBe(24);
     expect(text).not.toMatch(/\bTBS(?:\s+Education)?\b|Toulouse Business School|CVE-\d{4}-\d+|\b\d+(?:\.\d+){2,3}\b/i);
+    expect(text).not.toMatch(/\b(?:versions?|failles?|prestataires?)\b|\b\d{1,2}\.\d{1,2}\b/i);
+    expect(text).not.toMatch(/une défaut|la défaut|branche branche|montée de édition/);
     expect(text).not.toMatch(/[\u{1F300}-\u{1FAFF}]/u);
     expect(text).not.toMatch(/\[\d+\]/);
+  });
+  it("préserve les vingt-quatre URL et l’archive S51 publique", () => {
+    expect(currentEdition.sources?.map(source => source.url)).toEqual(registry.sources.map(source => source.url));
+    expect(currentEdition.sources?.map(source => source.date)).toEqual(edition.sources.map(source => source.date));
+    const previous = getEdition(2026, 51);
+    expect(previous?.date).toBe("14 décembre 2026");
+    expect(previous?.domainsCount).toBe(8);
+    expect(previous?.sourcesCount).toBe(15);
   });
 });

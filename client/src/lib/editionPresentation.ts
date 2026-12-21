@@ -10,7 +10,7 @@ export function displayTitle(value: string) {
 
 export function presentationFor(edition: ArchiveEdition) {
   if (edition.year === 2026 && edition.week === 52) return {
-    essential: ["Corriger la faille API si concerné", "Sortir de PHP 8.2 avant le 31 décembre", "Recaler les repères SEO avant janvier"],
+    essential: ["Corriger les droits d’accès si concerné", "Préparer les fins de support avant le 31 décembre", "Recaler les repères SEO avant janvier"],
     implication: "Correctifs d’abord, puis tableaux de bord annotés et pages à millésime vérifiées avant la core update de janvier.",
     reserve: "Édition consolidée : huit domaines documentés ; data/consentement masqué faute de nouveauté qualifiée. Aucun usage local présumé ; jalons proposés.",
     signalNote: "Délai imposé aux agences fédérales américaines, pas à une école. Exposition conditionnée à JSON:API ; aucun incident local présumé.",

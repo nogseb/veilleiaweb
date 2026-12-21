@@ -1,10 +1,12 @@
 # VEILLE IA & WEB — S52
 
-ISO 2026-W52 — 21 décembre 2026. Fenêtre : 14–21 décembre 2026 inclus. Collecte initiale reçue le 21 décembre 2026 à 06 h 13 ; **édition consolidée par Claude le 21 décembre 2026 à 19 h 30 Europe/Paris**, qui fait foi.
+ISO 2026-W52 — 21 décembre 2026. Fenêtre : 14–21 décembre 2026 inclus. Collecte initiale reçue le 21 décembre 2026 à 06 h 13 ; **édition consolidée par Claude, enregistrée dans le commit GitHub `4416698` le 21 décembre 2026 à 19 h 16 min 58 s Europe/Paris**, puis vérifiée dans Manus le même soir. L’heure de clôture 19 h 30 présente dans les métadonnées reçues n’est pas retenue comme un événement déjà réalisé.
 
 8 domaines couverts sur 9 · 24 sources citées, soit 24 URL distinctes, dont 21 comptées dans la fenêtre · 12 sujets · 1 cas d’école · 1 Bonus hors domaines. Les sources ne sont pas un compteur de preuves indépendantes.
 
 > **Consolidation.** L’édition déposée le matin a été revérifiée source par source et complétée par une collecte propre sur la même fenêtre. Principaux changements : domaine Zero-click et GEO rétabli ; core updates Google, fin de PHP 8.2, calendrier Drupal, rapport Generative AI dans Analytics, annonces dans les réponses IA et cas Effie ajoutés ; disponibilité ChatGPT du 14 décembre corrigée ; projet publicitaire Muse non revérifié et rétrogradé en signal à vérifier ; badges Mesure (CRITIQUE → IMPORTANT), Moteurs de réponse (À SURVEILLER → IMPORTANT) et UX (IMPORTANT → À SURVEILLER) révisés.
+
+> **Contrôle Manus du soir.** La disponibilité ChatGPT a été relue dans la source officielle ; le catalogue officiel CISA confirme les dates du 17 et du 20 décembre. Le délai « trois jours » est explicitement publié par Corgea, et non recalculé ici ; il ne constitue ni une obligation française ni un nombre de sites exposés. Le rapport conserve les détails techniques pour instruction ; la représentation publique S52 neutralise les numéros de versions, les mentions de prestataires et le terme « faille ». Les vingt-quatre références et les données S51 restent inchangées. Au contrôle public de 19 h 23, l’accueil sert encore S51 et l’archive `/2026/51` reste accessible ; le checkpoint n’est pas une publication.
 
 ## SIGNAL MAJEUR DE LA SEMAINE
 

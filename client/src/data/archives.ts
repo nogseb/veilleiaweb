@@ -860,14 +860,31 @@ function publicSourceName(value: string): string {
   return publicArchiveText(value);
 }
 
+/** S52 : détail technique conservé dans le rapport, formulation publique générique. */
+function publicS52Text(value: string): string {
+  return publicArchiveText(value)
+    .replace(/\bPHP\s+version masquée\b/gi, "PHP en fin de support")
+    .replace(/\b(Drupal|Gemini)\s+version masquée\b/gi, "$1")
+    .replace(/\bmontée de version\b/gi, "mise à niveau du socle")
+    .replace(/\bversions?\s+masquées?\b/gi, "branche concernée")
+    .replace(/\bversions?\b/gi, "édition")
+    .replace(/\b\d{1,2}\.\d{1,2}(?:\.\d+){0,2}\b/g, "branche concernée")
+    .replace(/\bbranche branche concernée\b/gi, "branche concernée")
+    .replace(/\bfailles\b/gi, "vulnérabilités")
+    .replace(/\bfaille\b/gi, "vulnérabilité")
+    .replace(/\bprestataires?(?:\s+d[’']intégration)?\b/gi, "équipe technique");
+}
+
 /**
  * Crée la représentation publique d’une édition sans modifier les données
  * historiques brutes. Les URL, dates, compteurs et chiffres restent intacts.
  */
 export function publicEdition(edition: ArchiveEdition): ArchiveEdition {
+  const isS52 = edition.year === 2026 && edition.week === 52;
   const sanitize = (value: unknown, key?: string, sourceEntry = false): unknown => {
     if (typeof value === "string") {
       if (key === "url" || key === "date") return value;
+      if (isS52) return publicS52Text(value);
       if (sourceEntry && key === "nom") return publicSourceName(value);
       return publicArchiveText(value);
     }
@@ -880,7 +897,41 @@ export function publicEdition(edition: ArchiveEdition): ArchiveEdition {
     return value;
   };
 
-  return sanitize(edition) as ArchiveEdition;
+  const result = sanitize(edition) as ArchiveEdition;
+  if (!isS52) return result;
+
+  // Une formulation éditoriale, plutôt qu’une succession de numéros masqués.
+  const domaines = result.domaines.map(domain => domain.id !== 4 ? domain : {
+    ...domain,
+    titre: "Socle : vérifier les accès, appliquer les correctifs et préparer les fins de support",
+    description: "Drupal signale le 16 décembre un défaut d’accès aux données ; la CISA le reprend le 17. PHP publie des correctifs le 17 ; une fin de support approche au 31 décembre.",
+    details: [
+      "Faits — Drupal : avis du 16 décembre, score 17/25, divulgation de données restreintes sans authentification par JSON:API ; exploitation signalée. Seuls les sites où ce module est installé sont concernés.",
+      "Faits — suites : inscription au catalogue CISA le 17 décembre, échéance fédérale américaine au 20 ; un correctif exceptionnel vise un socle en fin de support depuis le 11. Reprise CERT-FR le 17.",
+      "Faits — PHP : préavis du 16 et correctifs du 17 décembre. Les cas critiques nécessitent une configuration non standard ; une fin de support est fixée au 31 décembre 2026.",
+      "Rattrapage : sorties Drupal du 11 décembre et échéances de support des 21 avril et 18 août 2027. Les correspondances techniques sont à instruire en privé, sans déduire une cible de migration de cette seule carte.",
+      "Impact pour une école : vérifier en privé les modules, droits et dépendances ; préparer la continuité du socle et le calendrier de maintenance sans présumer d’un incident local.",
+      "Recommandation (Immédiat / À arbitrer) : corriger si concerné, examiner les journaux et fixer le calendrier de maintenance après inventaire. Les jalons sont proposés, pas contractuellement engagés.",
+      ...domain.details.filter(text => text.startsWith("Sources et intérêts")),
+    ],
+    longDescription: "Drupal publie le 16 décembre un avis critique, score 17/25, sur le contrôle d’accès aux données par JSON:API : des informations restreintes peuvent être lues sans compte. L’éditeur signale une exploitation en cours. Seuls les sites où ce module est installé sont concernés. La CISA reprend le défaut le 17, avec une échéance au 20 pour les agences fédérales américaines ; ce délai ne s’impose pas à une école. CERT-FR reprend l’avis le 17. Un correctif exceptionnel concerne un socle en fin de support depuis le 11 décembre.\n\nPHP annonce des correctifs le 16 et les publie le 17 ; les cas critiques exigent une configuration non standard ou peu courante. Une fin de support approche au 31 décembre 2026. En rattrapage, les sorties Drupal du 11 décembre modifient les dépendances et le calendrier de maintenance ; les échéances de support des 21 avril et 18 août 2027 sont à rattacher en privé au socle inventorié.\n\nPour une école, faire vérifier les modules installés, les droits, les journaux et les dépendances avant de décider. Corriger sans attendre si concerné ; ne désinstaller un module qu’après contrôle de ses usages. Planifier les fins de support et la maintenance du futur socle sur une base privée documentée. Le badge CRITIQUE traduit une urgence éditoriale, sans attribuer de configuration ni d’incident à une école.",
+  });
+  const actions = result.actions.map(action => action.id === 2 ? {
+    ...action,
+    titre: "Appliquer les correctifs PHP du 17 décembre si concerné et préparer les fins de support après inventaire privé. Statut : Immédiat / Rappel.",
+    echeance: "23 décembre 2026 pour les correctifs ; plan de maintenance arrêté avant le 31 décembre",
+  } : action.id === 3 ? {
+    ...action,
+    titre: "Fixer le socle cible et le calendrier de maintenance au regard des dépendances et fins de support. Rattacher en privé les échéances des 21 avril et 18 août 2027 au périmètre inventorié. Statut : À arbitrer.",
+  } : action);
+  return {
+    ...result, domaines, actions,
+    dashboardDetails: {
+      ...result.dashboardDetails,
+      critiques: domaines.filter(domain => domain.badge === "CRITIQUE").map(domain => `${domain.domainName} — ${domain.titre}`),
+      actions: actions.map(action => action.titre),
+    },
+  };
 }
 
 // Export de toutes les éditions (ordre chronologique inversé)

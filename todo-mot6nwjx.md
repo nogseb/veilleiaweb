@@ -262,16 +262,24 @@ L’état bloqué du 14 décembre ci-dessus est historique. Le contrôle réel d
 - [x] Valider TypeScript, 265 tests et build à 06 h 16 ; seize configurations S52/S51 à 06 h 17, toutes modales/flip/Bonus/Échap/focus, navigation et captures inspectées. Dix sources HTTP 200, avis Drupal HTTP 406 restreint mais lu pendant collecte ; aucun 404/410. Empreintes design inchangées.
 - [x] Commit exact « veille: semaine W52 — 2026-12-21 » `4365eea`, push main et égalité des références à 06 h 18.
 - [x] Sauvegarder le checkpoint WebDev depuis le commit validé : `b34fa571` à 06 h 19 ; arbres strictement identiques au commit GitHub. Synchronisation automatique avec l’historique origin, sauvegarde externe de cet historique et réalignement sûr de main sur github/main, sans changement de fichier ni push forcé GitHub.
-- [ ] Publier S52 : BLOQUÉ — panneau redirigé vers Login à 06 h 20, aucun outil deploy disponible ; aucune demande de connexion. Le bouton Publier du checkpoint dans l’interface du propriétaire reste nécessaire.
+- [x] Tenter la publication S52 à 06 h 20 : BLOQUÉE — panneau redirigé vers Login, aucun outil deploy disponible ; aucune demande de connexion. La publication reste à réaliser dans le suivi de consolidation ci-dessous.
 - [x] Contrôler réellement le domaine après checkpoint : accueil encore S51 à 06 h 20 ; `/2026/51` accessible avec huit domaines et quinze sources à 06 h 21. S52 NON PUBLIÉE ; ne pas assimiler sauvegarde GitHub/checkpoint à un déploiement.
 
 **Livraison S52 : contenu prêt, sauvegardé, testé ; publication en attente.** Le suivi final ne modifie aucun fichier applicatif validé. S51 reste l’édition publique ; S52 en accueil et S51 archivée sont présentes dans la version préparée uniquement.
 
-## S52 — consolidation Claude (21 décembre 2026, 19 h 30 Europe/Paris)
+## S52 — consolidation Claude (commit enregistré le 21 décembre 2026 à 19 h 16 min 58 s Europe/Paris)
 
 - [x] Revérifier les onze sources de la première S52 ; corriger la disponibilité ChatGPT du 14 décembre (Plus, Pro, Business ; Enterprise en bêta) ; rétrograder la page MM.be non revérifiable en signal à vérifier.
 - [x] Collecte propre sur la fenêtre : treize sources nouvelles (IDs 12 à 24), domaine Zero-click et GEO rétabli, cas d’école Effie France 2026.
 - [x] Mettre à jour `veille-s52.ts`, `sources.json`, `rapport.md`, `journal.md` et le bloc S52 de `editionPresentation.ts` ; aucun composant ni CSS modifié.
 - [x] Valider : tests S52 8/8, suite complète 262 réussis et 3 échecs préexistants liés au secret `/stats` absent en local, TypeScript et build réussis.
 - [x] Pousser sur GitHub `main` (commit « veille: semaine W52 — édition consolidée Claude (2026-12-21) »).
-- [ ] Synchroniser le dépôt dans WebDev, créer un checkpoint depuis ce commit, puis **Publier** depuis l’interface du propriétaire ; contrôler l’accueil S52 (huit domaines, 24 sources) et l’archive S51.
+- [x] Synchroniser exactement sur `4416698` et créer le checkpoint de base `e1cd16d4` à 19 h 22 ; arbres strictement identiques, aucune modification applicative par la synchronisation automatique de l’historique WebDev.
+- [x] Contrôler le commit de base : TypeScript, 265 tests, build et seize configurations S52/S51 réussis, design inchangé ; pas de reproduction des trois échecs d’environnement annoncés par Claude.
+- [x] Confirmer avec les sources officielles OpenAI et CISA les deux points sensibles ; Corgea publie explicitement le délai de trois jours. Aucun recalcul ni extrapolation en obligation française.
+- [x] Vérifier les vingt-quatre URL : vingt-deux HTTP 200, restrictions Drupal 406 et The Drop Times 403, aucun 404/410. Ce contrôle HTTP n’est pas une lecture d’article.
+- [x] Corriger uniquement la représentation publique S52 et ses priorités : pas de numéros techniques, de prestataires ou de terme « faille » ; rapport détaillé conservé, références et huit domaines / vingt-quatre sources inchangés, S51 et design préservés.
+- [x] Tenter le panneau Publier après le checkpoint de base ; redirection finale Login à 19 h 23, aucune authentification demandée, aucun outil de déploiement disponible dans les outils actuels.
+- [x] Valider la version finale à 19 h 31 min 43 s : TypeScript, 266 tests, build, seize configurations S52/S51, toutes modales et Bonus, six routes de navigation ; captures desktop clair et mobile sombre inspectées, empreintes design et contenu S51 inchangés.
+- [x] Contrôler réellement le domaine à 19 h 23 : accueil encore S51, huit domaines et quinze sources ; `/2026/51` accessible avec S51. Aucun déploiement S52 annoncé.
+- [ ] Publier la version finale depuis le bouton WebDev, puis confirmer l’accueil S52 avec huit domaines et vingt-quatre sources et le maintien de l’archive S51. BLOQUÉ tant que le bouton Publier n’est pas accessible ; ne pas cocher cette publication comme réalisée.
