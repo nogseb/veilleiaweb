@@ -10,10 +10,10 @@ export function displayTitle(value: string) {
 
 export function presentationFor(edition: ArchiveEdition) {
   if (edition.year === 2026 && edition.week === 52) return {
-    essential: ["Corriger le socle si concerné", "Vérifier la provenance des clics IA", "Tester avant de déléguer"],
-    implication: "Inventaire, mesure et tests réversibles avant tout nouveau pilote.",
-    reserve: "Sept domaines documentés ; GEO et data/consentement masqués faute de nouveauté qualifiée. Aucun usage local présumé ; jalons proposés.",
-    signalNote: "Date de publication de l’avis, pas nombre de sites exposés. Vérification conditionnelle du périmètre ; aucun incident local présumé.",
+    essential: ["Corriger la faille API si concerné", "Sortir de PHP 8.2 avant le 31 décembre", "Recaler les repères SEO avant janvier"],
+    implication: "Correctifs d’abord, puis tableaux de bord annotés et pages à millésime vérifiées avant la core update de janvier.",
+    reserve: "Édition consolidée : huit domaines documentés ; data/consentement masqué faute de nouveauté qualifiée. Aucun usage local présumé ; jalons proposés.",
+    signalNote: "Délai imposé aux agences fédérales américaines, pas à une école. Exposition conditionnée à JSON:API ; aucun incident local présumé.",
     domainSummaries: undefined,
     bonusNote: "Récit de laboratoire publié le 15 décembre. Essais de fibres, pas produit opérationnel ; article académique non lu.",
   };

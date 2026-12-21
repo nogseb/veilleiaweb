@@ -1,3 +1,63 @@
+# Journal détaillé — S52 consolidée Claude / première collecte
+
+**Édition courante :** 21 décembre 2026. **Fenêtre :** 14–21 décembre inclus. **Collecte initiale :** 06 h 13 Europe/Paris. **Consolidation :** 19 h 30 Europe/Paris, par Claude.
+
+## Décision consolidée faisant foi
+
+Cette consolidation remplace les décisions de la première collecte, conservée plus bas à titre historique. Elle repose sur la revérification des onze sources initiales et sur une collecte propre de Claude dans la même fenêtre. Le registre courant `sources.json` garde les identifiants 1 à 11 de la première collecte et ajoute les identifiants 12 à 24 ; les références entre crochets de la partie historique restent valides pour 1 à 11.
+
+**Bilan consolidé :** 8 domaines sur 9, 12 sujets, 24 URL citées dont 21 comptées dans la fenêtre, 1 cas d’école, 1 Bonus, 8 actions, 6 signaux émergents, 7 mémoires. Domaine masqué : 5 (data first-party, consentement, navigateurs).
+
+### Revérification des sources de la première collecte
+
+| ID | Source | Résultat de la revérification |
+|---:|---|---|
+| 1 | Notes de version ChatGPT | **Corrigée.** L’entrée du 14 décembre annonce un déploiement sur Plus, Pro et Business (mobile, web, ordinateur), Enterprise en bêta avec rôles choisis par les administrateurs, Edu non mentionné. La première version citait des pays, une langue et l’exclusion des offres professionnelles absents de cette entrée. Recoupé par plusieurs relais de presse datés des 14 et 15 décembre. Entrée du 18 décembre conforme. |
+| 2 | Bing, préférences IA temporaires | Conforme ; ajout des trois choix proposés et du verrouillage après 24 heures. |
+| 3, 4, 6 | PHP ChangeLog, CERT-FR | Non rouvertes ; faits recoupés par l’archive php.net (ID 19) et par une reprise datée de l’avis CERT-FR sur Drupal. |
+| 5 | Avis Drupal | Recoupé par Corgea (ID 16) et la Cloud Security Alliance (ID 17). |
+| 7 | Test d’Andre Alpar | Conforme (6/24, 18/24, 2/24, 4/24, 13/24) ; limites confirmées. |
+| 8 | Gemini Titanium | Conforme ; détails ajoutés (Gemini 4, Fairwind Beacon, résultats déclarés par Google). |
+| 9 | TechCrunch, Muse en Inde | Non rouverte ; lancement recoupé par PPC Land (ID 22). |
+| 10 | MM.be, projet « Interests » | **Non revérifiée** : page refusée par l’outil de lecture, non retrouvée par trois recherches. Retirée des faits de la carte 9 ; suivie en signal à vérifier. Tension : selon PPC Land, les communiqués Meta pour l’UE et le Royaume-Uni indiquaient que les conversations Muse ne sont pas partagées avec les systèmes publicitaires. |
+| 11 | ScienceDaily, fibres DGIST | Conforme ; revue Small Structures, numéro d’octobre 2026. |
+
+### Collecte propre de Claude — requêtes principales
+
+1. `Google December 2026 core update` ; `Google January 2027 core update preannounced`
+2. `AI Overviews listicles citations Rajan Patel December 2026`
+3. `SA-CORE-2026-020 drupal.org Critical Information disclosure JSON:API` ; `CISA adds Drupal JSON:API vulnerability Known Exploited Vulnerabilities catalog December 17 2026` ; `CERTFR-2026-AVI-1741 Drupal`
+4. `Drupal 12 release December 2026` ; `PHP security release December 17 2026` ; `PHP 8.2 end of life`
+5. `Google Analytics generative AI report Search Console collection December 2026`
+6. `ChatGPT Chat and Work tabs merged December 14 2026 Plus Pro Business Enterprise beta`
+7. `Meta Muse India December 2026` ; `Meta Muse "Interests" ads` ; `mm.be Meta va exploiter les données de Muse à des fins publicitaires`
+8. `Google ads AI Mode AI Overviews Brazil Mexico December 2026`
+9. `Effie France 2026 Grand Prix palmarès`
+10. Data et consentement : `CNIL décembre 2026`, `Digital Omnibus cookies`, `consentement navigateurs décembre 2026` — aucune nouveauté datée de la fenêtre ; domaine 5 maintenu masqué.
+
+### Pages nouvelles ouvertes et lues
+
+IDs 12 à 24 du registre : Search Engine Roundtable (core update terminée ; core update de janvier ; Rajan Patel et AI Overviews ; rapport Generative AI dans Analytics ; annonces au Brésil et au Mexique), Search Engine Journal (64 recherches logicielles), Corgea (avis JSON:API et catalogue CISA), Cloud Security Alliance (note du 18 décembre), The Drop Times (Drupal 12), archive php.net 2026, PPC Land (rapport Analytics ; Muse en Inde), CB News (Effie France 2026).
+
+### Arbitrages
+
+- **Domaine 2 rétabli** : l’analyse du 16 décembre sur 64 recherches logicielles américaines est datée de la fenêtre et lisible ; badge IMPORTANT, statut Indicatif, transposition à tester.
+- **Domaine 1 relevé à IMPORTANT** : fin de la core update de décembre, core update de janvier préannoncée sur la fraîcheur, accès professionnel ChatGPT corrigé.
+- **Domaine 4 complété** : inscription au catalogue CISA (signal majeur, « 3 jours »), fin de PHP 8.2 au 31 décembre (Rappel), rattrapage Drupal 12 du 11 décembre, non couvert en S51.
+- **Domaine 6 ramené à IMPORTANT** et porté à deux sujets : rapport Generative AI dans Analytics (suivi de S50) et test d’Andre Alpar.
+- **Domaine 7 ramené à À SURVEILLER** : vidéo et écran réservés à Plus et Pro.
+- **Domaine 9 recomposé** : annonces dans AI Mode au Brésil et au Mexique, Muse en Inde ; projet « Interests » rétrogradé ; cas d’école Effie France 2026 (7 décembre, moins de 30 jours) hors compteur de sujets.
+- **Transparence** : l’avis Drupal crédite notamment un scanner automatisé d’Anthropic. Claude, auteur de la consolidation, est développé par Anthropic ; le fait est cité sans évaluation.
+- **Signal majeur** : le chiffre « 3 jours » désigne l’échéance fédérale américaine, pas une obligation pour une école.
+
+### Validation locale
+
+Tests éditoriaux S52 : 8/8. Suite complète : 262 tests réussis ; 3 échecs préexistants et identiques avant modification (accès `/stats` sans secret configuré dans l’environnement local). TypeScript sans erreur. Build de production réussi. La sauvegarde GitHub `main` ne vaut pas publication : le site public reste à publier depuis l’interface du propriétaire.
+
+---
+
+# Partie historique — première collecte du 21 décembre, 06 h 13
+
 # JOURNAL S52 — COLLECTE ET ARBITRAGES
 
 Date de référence : 21 décembre 2026. Fenêtre inclusive : 14–21 décembre 2026. Collecte reçue : 21 décembre 2026 à 06 h 13 Europe/Paris (retour du workflow à 06:13:24).

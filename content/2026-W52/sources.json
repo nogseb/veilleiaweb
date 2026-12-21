@@ -5,10 +5,11 @@
   "windowStart": "2026-12-14",
   "windowEnd": "2026-12-21",
   "referenceTime": "2026-12-21T06:13:24+01:00",
-  "domainsCount": 7,
+  "domainsCount": 8,
   "domainsTotal": 9,
   "retainedDomains": [
     1,
+    2,
     3,
     4,
     6,
@@ -16,7 +17,7 @@
     8,
     9
   ],
-  "sourcesCount": 11,
+  "sourcesCount": 24,
   "sources": [
     {
       "id": 1,
@@ -27,14 +28,15 @@
       "level": "N1",
       "opened": true,
       "claims": [
-        "Entrée du 14 décembre : Chat et Work unifiés, déploiement progressif avec pays et offres précisés.",
-        "Entrée du 18 décembre : caméra et écran dans ChatGPT Voice pour Plus et Pro sur iOS et Android."
+        "14 décembre : les onglets Chat et Work sont réunis dans une seule conversation ; déploiement progressif sur Plus, Pro et Business (mobile, web, ordinateur), Enterprise en bêta avec rôles choisis par les administrateurs ; Edu non mentionné.",
+        "14 décembre : avec un raisonnement moyen ou supérieur, tout modèle peut créer ou modifier des fichiers dans le cloud et utiliser le navigateur intégré ; ChatGPT et Codex partagent une allocation d’usage.",
+        "18 décembre : vidéo et partage d’écran dans ChatGPT Voice ; caméra et écran réservés à Plus et Pro dans les applications iOS et Android ; audio seul pour Free et Go."
       ],
       "evidence_excerpt": "Paraphrases des deux collectes : le 14, l’expérience unifiée permet au raisonnement supérieur d’utiliser fichiers et navigateur intégré ; le 18, vidéo et écran enrichissent la conversation vocale sur les surfaces indiquées.",
       "limitations": [
-        "date désigne la première entrée retenue, pas la publication initiale de cette page évolutive.",
-        "Source éditeur ; aucune disponibilité française établie pour l’expérience du 14.",
-        "Pas de mesure indépendante d’usage ou d’accessibilité."
+        "La date désigne la première entrée retenue, pas la publication initiale de cette page évolutive.",
+        "Annonce de l’éditeur, sans taux de comptes servis ni disponibilité française chiffrée.",
+        "Correction de consolidation : la première version attribuait à l’entrée du 14 décembre des pays, une langue et l’exclusion de Business, Enterprise et Edu ; la page relue ne contient pas ces restrictions pour cette entrée."
       ],
       "domains": [
         1,
@@ -55,10 +57,11 @@
             "notes_file": "/home/ubuntu/veille-s52-research/07-notes.md",
             "json_file": "/home/ubuntu/veille-s52-research/07.json"
           }
-        ]
+        ],
+        "consolidation": "Revérifiée et corrigée par Claude le 21 décembre 2026."
       },
       "factDate": "2026-12-14 et 2026-12-18",
-      "readEvidence": "L’unité 1 a lu les sections officielles du 14, 15, 17 et 18 décembre ; l’unité 7 a lu la section du 18 décembre sur caméra, écran, offres et surfaces.",
+      "readEvidence": "Page relue par Claude le 21 décembre (entrées des 14, 15, 17 et 18 décembre) ; disponibilité de l’entrée du 14 décembre corrigée et recoupée par plusieurs relais de presse.",
       "scope": "Deux faits datés distincts : expérience de réponse ChatGPT (domaine 1) et interface multimodale (domaine 7). Une URL, un ID.",
       "commercialInterest": "OpenAI est l’éditeur du produit et a un intérêt commercial direct ; la source établit l’annonce et les conditions déclarées, non une mesure indépendante.",
       "exception": null
@@ -79,7 +82,8 @@
         "Les anciens contrôles doivent rester en place au moins jusqu’au 1er mars 2027.",
         "Microsoft doit commencer à honorer les nouvelles préférences lors du crawl à partir du 1er février 2027.",
         "La préférence temporaire reste active jusqu’à la découverte du réglage permanent ou jusqu’au 30 septembre 2027, selon la première échéance.",
-        "Le dispositif n’affecte pas l’éligibilité aux résultats traditionnels de Bing."
+        "Le dispositif n’affecte pas l’éligibilité aux résultats traditionnels de Bing.",
+        "Annonce Microsoft relayée (Krishna Madhavan, LinkedIn) ; choix Allow, DisallowExtended ou Disallow, verrouillé après 24 heures ; une seule modification possible dans ce délai."
       ],
       "evidence_excerpt": "Paraphrase du collecteur : déploiement rapporté le 15 décembre pour des sites éligibles ; grounding temporaire séparé de l’entraînement, nouvelles préférences au crawl à partir du 1er février 2027.",
       "limitations": [
@@ -97,7 +101,8 @@
         "notes_file": "/home/ubuntu/veille-s52-research/03-notes.md",
         "json_file": "/home/ubuntu/veille-s52-research/03.json",
         "role": "preuve du sujet retenu",
-        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale."
+        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale.",
+        "consolidation": "Revérifiée par Claude le 21 décembre 2026 ; dates conformes."
       },
       "factDate": "2026-12-15",
       "readEvidence": "Page lue intégralement via extraction ; publication datée du 15 décembre 2026 à 15:48.",
@@ -131,7 +136,8 @@
         "notes_file": "/home/ubuntu/veille-s52-research/04-notes.md",
         "json_file": "/home/ubuntu/veille-s52-research/04.json",
         "role": "preuve du sujet retenu",
-        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale."
+        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale.",
+        "consolidation": "Non rouverte par Claude ; faits recoupés par l’archive php.net et par des reprises datées de l’avis CERT-FR."
       },
       "factDate": "2026-12-17",
       "readEvidence": "Changelog officiel lu ; entrées des branches corrigées datées du 17 décembre 2026. Identifiants techniques neutralisés côté public.",
@@ -166,7 +172,8 @@
         "notes_file": "/home/ubuntu/veille-s52-research/04-notes.md",
         "json_file": "/home/ubuntu/veille-s52-research/04.json",
         "role": "preuve du sujet retenu",
-        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale."
+        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale.",
+        "consolidation": "Non rouverte par Claude ; faits recoupés par l’archive php.net et par des reprises datées de l’avis CERT-FR."
       },
       "factDate": "2026-12-17",
       "readEvidence": "Avis complet lu ; publication du 17 décembre, mise à jour du 18, risques, solutions et confiance non qualifiée des preuves de concept relevés. Identifiants techniques retirés.",
@@ -202,7 +209,8 @@
         "notes_file": "/home/ubuntu/veille-s52-research/04-notes.md",
         "json_file": "/home/ubuntu/veille-s52-research/04.json",
         "role": "preuve du sujet retenu",
-        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale."
+        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale.",
+        "consolidation": "Avis recoupé par Claude via Corgea et la note Cloud Security Alliance (score 17/25, exploitation signalée, périmètre JSON:API)."
       },
       "factDate": "2026-12-16",
       "readEvidence": "Avis complet lu ; date du 16 décembre, score 17/25, exploitation signalée, périmètre API, correctifs et mesure temporaire relevés. Titres et identifiants techniques neutralisés.",
@@ -236,7 +244,8 @@
         "notes_file": "/home/ubuntu/veille-s52-research/04-notes.md",
         "json_file": "/home/ubuntu/veille-s52-research/04.json",
         "role": "preuve du sujet retenu",
-        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale."
+        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale.",
+        "consolidation": "Non rouverte par Claude ; faits recoupés par l’archive php.net et par des reprises datées de l’avis CERT-FR."
       },
       "factDate": "2026-12-17",
       "readEvidence": "Avis complet lu ; publication du 17 décembre, risque de confidentialité, solutions et renvoi à l’avis éditeur relevés, détails techniques neutralisés.",
@@ -277,7 +286,8 @@
         "notes_file": "/home/ubuntu/veille-s52-research/06-notes.md",
         "json_file": "/home/ubuntu/veille-s52-research/06.json",
         "role": "preuve du sujet retenu",
-        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale."
+        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale.",
+        "consolidation": "Revérifiée par Claude le 21 décembre 2026 ; chiffres conformes (6/24, 18/24, 2/24, 4/24, 13/24)."
       },
       "factDate": "Octobre–novembre 2026 : observations ; 14 décembre 2026 : publication du test",
       "readEvidence": "Page ouverte et lue ; méthodologie, résultats, sections sur Sec-Fetch-Site et limites vérifiés.",
@@ -295,7 +305,9 @@
       "opened": true,
       "claims": [
         "Annonce Google du 16 décembre de Gemini Titanium pour des workflows défensifs.",
-        "Accès limité aux partenaires approuvés, avec vérification renforcée."
+        "Accès limité aux partenaires approuvés, avec vérification renforcée.",
+        "Modèle construit sur Gemini 4 ; accès via un nouveau niveau Fairwind Beacon ; accès par API prévu pour d’autres partenaires, avec un tarif annoncé.",
+        "Résultats internes déclarés par Google sur le code de Chromium : cinq fois plus de vulnérabilités vérifiées que des modèles concurrents, dont 140 inconnues."
       ],
       "evidence_excerpt": "Paraphrase neutralisée : annonce d’un modèle défensif spécialisé, accès restreint et ouverture progressive ; pas disponibilité grand public.",
       "limitations": [
@@ -313,7 +325,8 @@
         "notes_file": "/home/ubuntu/veille-s52-research/08-notes.md",
         "json_file": "/home/ubuntu/veille-s52-research/08.json",
         "role": "preuve du sujet retenu",
-        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale."
+        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale.",
+        "consolidation": "Revérifiée par Claude le 21 décembre 2026 ; performances citées comme déclarations de l’éditeur."
       },
       "factDate": "2026-12-16",
       "readEvidence": "Annonce du 16 décembre extraite et lue intégralement : accès approuvé, capacités défensives, intégration progressive et garde-fous. Benchmarks et noms techniques sensibles non repris dans le contenu public.",
@@ -347,7 +360,8 @@
         "notes_file": "/home/ubuntu/veille-s52-research/09-notes.md",
         "json_file": "/home/ubuntu/veille-s52-research/09.json",
         "role": "preuve du sujet retenu",
-        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale."
+        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale.",
+        "consolidation": "Non rouverte par Claude ; lancement indien recoupé par PPC Land (source 22)."
       },
       "factDate": "2026-12-15",
       "readEvidence": "Article ouvert et lu intégralement ; texte daté 15/12/2026 à 19:42 PST, avec mise à jour des estimations Sensor Tower le 17/12/2026.",
@@ -371,11 +385,11 @@
       "limitations": [
         "Source officielle Meta non lue de manière fiable.",
         "Source secondaire unique sur ce mécanisme dans le dossier.",
-        "Périmètre européen et accès direct annonceur non établis."
+        "Périmètre européen et accès direct annonceur non établis.",
+        "Non revérifiée lors de la consolidation : page non accessible à l’outil de lecture de Claude et non retrouvée par trois recherches.",
+        "Tension non résolue : selon PPC Land, les communiqués Meta pour l’UE et le Royaume-Uni indiquaient que les conversations Muse ne sont pas partagées avec les systèmes publicitaires de Meta."
       ],
-      "domains": [
-        9
-      ],
+      "domains": [],
       "countedInWindow": true,
       "provenance": {
         "collectorUnit": 9,
@@ -383,7 +397,8 @@
         "notes_file": "/home/ubuntu/veille-s52-research/09-notes.md",
         "json_file": "/home/ubuntu/veille-s52-research/09.json",
         "role": "preuve du sujet retenu",
-        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale."
+        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale.",
+        "consolidation": "Rétrogradée en signal à vérifier ; retirée des faits de la carte Innovation marketing."
       },
       "factDate": "2026-12-20",
       "readEvidence": "Article francophone ouvert et lu ; corps complet retourné avec date explicite du dimanche 20 décembre 2026.",
@@ -417,13 +432,470 @@
         "notes_file": "/home/ubuntu/veille-s52-research/10-notes.md",
         "json_file": "/home/ubuntu/veille-s52-research/10.json",
         "role": "preuve du sujet retenu",
-        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale."
+        "readingBasis": "Lecture de page déclarée par le collecteur ; rédaction fondée sur les fichiers reçus, sans nouvelle recherche générale.",
+        "consolidation": "Revérifiée par Claude le 21 décembre 2026 ; revue Small Structures, numéro d’octobre 2026, citée par la page."
       },
       "factDate": "2026-12-15 : publication du récit ; date de la démonstration non établie",
       "readEvidence": "Page ouverte et lisible ; date, source DGIST, description de la démonstration, chiffres d'essai et DOI Small Structures visibles.",
       "scope": "Fibres mécanoluminescentes et capteur optique sans batterie pour robot souple.",
       "commercialInterest": "ScienceDaily valorise des contenus de recherche ; DGIST a un intérêt institutionnel à faire connaître ses travaux.",
       "exception": "Reprise de communiqué d'un organisme de recherche, utilisée car elle est lisible et fournit la référence académique DOI 10.1002/sstr.70607 ; non utilisée comme preuve de déploiement."
+    },
+    {
+      "id": 12,
+      "url": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html",
+      "title": "Google December 2026 Core Update Done Rolling Out",
+      "publisher": "Search Engine Roundtable",
+      "date": "2026-12-18",
+      "level": "N2",
+      "claims": [
+        "Déploiement terminé le 18 décembre 2026 à 5 h 09, heure de l’Est américain, selon le tableau d’état de Google ; 16 jours.",
+        "Lancement daté du 2 décembre mais annoncé seulement le 16 ; mise à jour anti-spam les 8 et 9 décembre dans le même intervalle."
+      ],
+      "evidence_excerpt": "Citation Google reprise : « The rollout was complete as of December 18, 2026. »",
+      "limitations": [
+        "Volatilité décrite par des outils tiers, sans ampleur chiffrée lisible.",
+        "Aucune donnée de trafic d’une école."
+      ],
+      "domains": [
+        1
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 1,
+        "collectorSourceId": "C-01",
+        "notes_file": null,
+        "json_file": null,
+        "role": "preuve du sujet retenu",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-18",
+      "readEvidence": "Article lu : date de fin, durée, chevauchement anti-spam, citation Google.",
+      "scope": "Calendrier d’une mise à jour de classement ; pas de règle de classement détaillée.",
+      "commercialInterest": "Média spécialisé ; l’auteur exerce aussi une activité de conseil SEO.",
+      "exception": null
+    },
+    {
+      "id": 13,
+      "url": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html",
+      "title": "Google Preannounces January 2027 Core Update",
+      "publisher": "Search Engine Roundtable",
+      "date": "2026-12-16",
+      "level": "N2",
+      "claims": [
+        "Google préannonce une core update prévue en janvier 2027, sans jour précis.",
+        "Objectif déclaré : améliorer l’évaluation des contenus, y compris leur fraîcheur."
+      ],
+      "evidence_excerpt": "Texte Google repris : « focuses on improving how our systems evaluate content, including freshness ».",
+      "limitations": [
+        "Préannonce sans date ni critère opérationnel détaillé.",
+        "La fraîcheur annoncée ne justifie pas une mise à jour cosmétique des dates."
+      ],
+      "domains": [
+        1
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 1,
+        "collectorSourceId": "C-02",
+        "notes_file": null,
+        "json_file": null,
+        "role": "preuve du sujet retenu",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-16",
+      "readEvidence": "Article lu : texte de la préannonce et rappel du calendrier de décembre.",
+      "scope": "Annonce d’un calendrier ; aucun effet mesuré.",
+      "commercialInterest": "Média spécialisé ; l’auteur exerce aussi une activité de conseil SEO.",
+      "exception": null
+    },
+    {
+      "id": 14,
+      "url": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html",
+      "title": "Google’s Rajan Patel Confirms Improving Quality Of AI Overviews",
+      "publisher": "Search Engine Roundtable",
+      "date": "2026-12-16",
+      "level": "N2",
+      "claims": [
+        "Rajan Patel, VP Engineering Search, répond à Lily Ray : « Yes, lots of changes over the course of the year to improve here. »",
+        "Listes autopromotionnelles de 37 % des URL citées en juin à 2 % en décembre sur des requêtes B2B."
+      ],
+      "evidence_excerpt": "L’auteur écrit que Rajan Patel « seemed to confirm » les améliorations.",
+      "limitations": [
+        "Confirmation générale, sans détail des changements.",
+        "Lien de causalité interprété par le média."
+      ],
+      "domains": [
+        2
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 2,
+        "collectorSourceId": "C-03",
+        "notes_file": null,
+        "json_file": null,
+        "role": "preuve du sujet retenu",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-16",
+      "readEvidence": "Article lu : citation, chiffres et réserves de formulation de l’auteur.",
+      "scope": "Requêtes logicielles B2B américaines ; non transposable sans test.",
+      "commercialInterest": "Média spécialisé ; l’auteur exerce aussi une activité de conseil SEO.",
+      "exception": null
+    },
+    {
+      "id": 15,
+      "url": "https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/",
+      "title": "Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches",
+      "publisher": "Search Engine Journal",
+      "date": "2026-12-16",
+      "level": "N2",
+      "claims": [
+        "Mêmes 64 recherches « best software » aux États-Unis, juin et décembre 2026, données DataForSEO ; 717 puis 794 pages liées.",
+        "Listes autopromotionnelles 37 % puis 2 % ; pages produit ou d’accueil 12 % puis 45 % ; YouTube 7 % puis 17 % ; sites d’avis 4 % puis 9 %."
+      ],
+      "evidence_excerpt": "Les liens posés sur un nom de produit sont comptés comme liens vers une page produit.",
+      "limitations": [
+        "Échantillon de 64 requêtes, B2B logiciel, États-Unis.",
+        "Méthode de comptage qui influe sur la part de 45 %.",
+        "Tendance à vérifier pour d’autres catégories et pays."
+      ],
+      "domains": [
+        2
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 2,
+        "collectorSourceId": "C-04",
+        "notes_file": null,
+        "json_file": null,
+        "role": "preuve du sujet retenu",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-16",
+      "readEvidence": "Article lu : méthode, répartition par type de page, limites.",
+      "scope": "Observation d’une consultante sur un panel restreint.",
+      "commercialInterest": "Média spécialisé financé par la publicité ; l’analyste exerce une activité de conseil SEO.",
+      "exception": null
+    },
+    {
+      "id": 16,
+      "url": "https://corgea.com/research/drupal-jsonapi-cve-2026-154269-access-bypass-exploited-december-2026",
+      "title": "Drupal JSON:API access bypass exploited, December 2026",
+      "publisher": "Corgea",
+      "date": "2026-12-17",
+      "level": "N3",
+      "claims": [
+        "Avis du 16 décembre : divulgation d’informations par le module JSON:API, sans authentification ; score 17/25 ; exploitation signalée par Drupal.",
+        "Inscription au catalogue CISA des vulnérabilités exploitées le 17 décembre ; échéance fédérale au 20 décembre, soit trois jours.",
+        "Mesure de repli : désinstaller JSON:API après avoir vérifié qu’aucun front découplé n’en dépend."
+      ],
+      "evidence_excerpt": "Mise à jour du 17 décembre au soir : ajout au catalogue de la CISA, version publiée à 17 h 42 UTC.",
+      "limitations": [
+        "Éditeur de sécurité commercial.",
+        "L’échéance du 20 décembre s’applique aux agences fédérales civiles américaines, pas à une école."
+      ],
+      "domains": [
+        4
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 4,
+        "collectorSourceId": "C-05",
+        "notes_file": null,
+        "json_file": null,
+        "role": "preuve du signal majeur",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-17",
+      "readEvidence": "Page lue : périmètre, versions corrigées par branche, ajout au catalogue et mitigation.",
+      "scope": "Analyse secondaire d’un avis officiel ; recoupée par plusieurs relais datés du 17 décembre.",
+      "commercialInterest": "Éditeur de solutions de sécurité ; intérêt commercial indirect.",
+      "exception": null
+    },
+    {
+      "id": 17,
+      "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/12/CSA_research_note_drupal_jsonapi_access_bypass_eol_20261218-csa-styled.pdf",
+      "title": "Drupal JSON:API Access Bypass and the Drupal 10 EOL Exception",
+      "publisher": "Cloud Security Alliance",
+      "date": "2026-12-18",
+      "level": "N2",
+      "claims": [
+        "Drupal 10 en fin de vie le 11 décembre ; correctif publié par exception pour cette faille.",
+        "Fin du support de sécurité : 21 avril 2027 pour la branche 11.4 ; 18 août 2027 pour 11.5 et 12.0.",
+        "Recommandations : inventaire des instances, mise à jour ou désinstallation de JSON:API, examen des journaux."
+      ],
+      "evidence_excerpt": "Les auteurs recommandent de ne pas attendre une inscription au catalogue de la CISA pour agir.",
+      "limitations": [
+        "Note rédigée avant l’inscription au catalogue de la CISA, qu’elle ne mentionne pas.",
+        "Note de recherche assistée par IA, selon l’éditeur."
+      ],
+      "domains": [
+        4
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 4,
+        "collectorSourceId": "C-06",
+        "notes_file": null,
+        "json_file": null,
+        "role": "contexte et calendrier de support",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-18",
+      "readEvidence": "Note PDF lue : fin de vie de Drupal 10, calendrier de support, recommandations.",
+      "scope": "Synthèse associative de sécurité.",
+      "commercialInterest": "Association professionnelle ; pas d’intérêt commercial direct déclaré.",
+      "exception": null
+    },
+    {
+      "id": 18,
+      "url": "https://www.thedroptimes.com/node/129254",
+      "title": "Drupal 12 et la branche 11.5 publiés le 11 décembre",
+      "publisher": "The Drop Times",
+      "date": "2026-12-11",
+      "level": "N2",
+      "claims": [
+        "Drupal 12 et la branche 11.5 sortent le 11 décembre 2026 ; Drupal 10 atteint sa fin de vie la même semaine.",
+        "Drupal 12 exige PHP 8.5 ; la mise à niveau part désormais de la branche 11.5."
+      ],
+      "evidence_excerpt": "Les sites Drupal 10 doivent d’abord passer à une version supportée de Drupal 11, de préférence 11.5.",
+      "limitations": [
+        "Fait antérieur à la fenêtre, non couvert en S51 : rattrapage."
+      ],
+      "domains": [
+        4
+      ],
+      "countedInWindow": false,
+      "provenance": {
+        "collectorUnit": 4,
+        "collectorSourceId": "C-07",
+        "notes_file": null,
+        "json_file": null,
+        "role": "rattrapage et contexte",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-11",
+      "readEvidence": "Article lu : dates de sortie, prérequis, chemin de mise à niveau.",
+      "scope": "Média communautaire spécialisé Drupal.",
+      "commercialInterest": "Média communautaire ; pas d’intérêt commercial déclaré dans la page.",
+      "exception": null
+    },
+    {
+      "id": 19,
+      "url": "https://www.php.net/archive/2026",
+      "title": "PHP — archive des annonces 2026 (16 et 17 décembre)",
+      "publisher": "PHP",
+      "date": "2026-12-17",
+      "level": "N1",
+      "claims": [
+        "16 décembre : préavis de correctifs de sécurité, gravité maximale « CRITICAL » ; les failles critiques exigent une configuration non standard ou peu courante.",
+        "17 décembre : correctifs de sécurité publiés pour les branches 8.2 à 8.6.",
+        "Rappel (annonce du 21 octobre) : PHP 8.2 n’est plus maintenu après le 31 décembre 2026."
+      ],
+      "evidence_excerpt": "« These are security releases. » ; « The highest severity is CRITICAL. »",
+      "limitations": [
+        "Pas de liste d’exploitations actives dans l’annonce."
+      ],
+      "domains": [
+        4
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 4,
+        "collectorSourceId": "C-08",
+        "notes_file": null,
+        "json_file": null,
+        "role": "preuve du sujet retenu",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-17",
+      "readEvidence": "Archive lue : annonces des 16 et 17 décembre et rappel de fin de vie.",
+      "scope": "Source primaire du projet PHP.",
+      "commercialInterest": "Projet open source ; pas d’intérêt commercial déclaré.",
+      "exception": null
+    },
+    {
+      "id": 20,
+      "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html",
+      "title": "Google Analytics Search Console Generative AI Report Now Live",
+      "publisher": "Search Engine Roundtable",
+      "date": "2026-12-16",
+      "level": "N2",
+      "claims": [
+        "Le rapport « Generative AI » de la collection Search Console apparaît dans Google Analytics chez des utilisateurs à partir des 14 et 15 décembre ; l’article le dit probablement disponible pour la plupart des comptes.",
+        "Il couvre AI Mode, AI Overviews et d’autres expériences d’IA générative de Google Search : impressions, clics et CTR par page, pays et appareil."
+      ],
+      "evidence_excerpt": "Le rapport apparaît sous la section Search Console de la barre latérale des rapports, après liaison à Search Console.",
+      "limitations": [
+        "Constat de disponibilité par l’auteur et quelques utilisateurs, pas une annonce de couverture totale ; le déploiement peut ne pas être terminé."
+      ],
+      "domains": [
+        6
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 6,
+        "collectorSourceId": "C-09",
+        "notes_file": null,
+        "json_file": null,
+        "role": "preuve du sujet retenu",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-16",
+      "readEvidence": "Article lu : contenu, emplacement, observations de déploiement des 14 et 15 décembre ; recoupé par PPC Land (source 21).",
+      "scope": "Disponibilité d’un rapport ; aucune donnée d’école.",
+      "commercialInterest": "Média spécialisé ; l’auteur exerce aussi une activité de conseil SEO.",
+      "exception": null
+    },
+    {
+      "id": 21,
+      "url": "https://ppc.land/google-analytics-shows-ai-search-clicks-but-not-what-visitors-did-next/",
+      "title": "Google Analytics shows AI search clicks but not what visitors did next",
+      "publisher": "PPC Land",
+      "date": "2026-12-12",
+      "level": "N2",
+      "claims": [
+        "Entrée de version Google du 10 décembre ; impressions, clics et CTR par page, pays et appareil ; données depuis le 18 mai 2026.",
+        "Prérequis : liaison du flux web à Search Console, rôle Éditeur et propriété vérifiée ; collection Search Console à publier depuis la bibliothèque.",
+        "Métriques séparées des utilisateurs, sessions et événements clés ; délai d’environ 48 heures."
+      ],
+      "evidence_excerpt": "Le rapport ne permet pas de savoir ce que les visiteurs ont fait après leur arrivée.",
+      "limitations": [
+        "Antérieur à la fenêtre : contexte du sujet de mesure, non compté comme fait de la semaine."
+      ],
+      "domains": [
+        6
+      ],
+      "countedInWindow": false,
+      "provenance": {
+        "collectorUnit": 6,
+        "collectorSourceId": "C-10",
+        "notes_file": null,
+        "json_file": null,
+        "role": "contexte",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-10",
+      "readEvidence": "Article lu : contenu du rapport, prérequis, limites et délai.",
+      "scope": "Description d’un rapport produit.",
+      "commercialInterest": "Média spécialisé ; pas de contenu sponsorisé identifié.",
+      "exception": null
+    },
+    {
+      "id": 22,
+      "url": "https://ppc.land/metas-muse-reaches-india-with-17-brands-from-zomato-to-makemytrip/",
+      "title": "Meta’s Muse reaches India with 17 brands from Zomato to MakeMyTrip",
+      "publisher": "PPC Land",
+      "date": "2026-12-16",
+      "level": "N2",
+      "claims": [
+        "Communiqué Meta du 15 décembre : Muse en Inde sur iOS, Android annoncé sans date, 17 services connectés ; approbation demandée avant achat ou réservation.",
+        "Estimations Sensor Tower : 35,2 millions de téléchargements, près de 64 % issus de sources payantes, utilisateurs quotidiens stables à 6,9 millions la semaine du 8 décembre.",
+        "Les communiqués UE et Royaume-Uni indiquaient que les conversations Muse ne sont pas partagées avec les systèmes publicitaires de Meta."
+      ],
+      "evidence_excerpt": "Le communiqué indien ne dit rien de l’usage publicitaire des conversations.",
+      "limitations": [
+        "Chiffres Sensor Tower : estimations non auditées."
+      ],
+      "domains": [
+        9
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 9,
+        "collectorSourceId": "C-11",
+        "notes_file": null,
+        "json_file": null,
+        "role": "preuve du sujet retenu",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-15",
+      "readEvidence": "Article lu : disponibilité, partenaires, estimations, position publicitaire.",
+      "scope": "Lancement hors Europe ; aucune disponibilité française nouvelle.",
+      "commercialInterest": "Média spécialisé ; Meta porte un intérêt commercial direct au produit.",
+      "exception": null
+    },
+    {
+      "id": 23,
+      "url": "https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html",
+      "title": "Annonces dans AI Mode et AI Overviews étendues au Brésil et au Mexique",
+      "publisher": "Search Engine Roundtable",
+      "date": "2026-12-16",
+      "level": "N2",
+      "claims": [
+        "Dan Taylor, vice-président Global Ads, annonce le 16 décembre les annonces dans AI Mode et AI Overviews au Brésil et au Mexique.",
+        "Extension d’octobre à dix pays dont le Canada, l’Inde et l’Australie ; Royaume-Uni prévu au quatrième trimestre, non confirmé ici ; France non mentionnée."
+      ],
+      "evidence_excerpt": "« Today: We’re bringing ads in AI Mode and AI Overviews to users in Brazil and Mexico! »",
+      "limitations": [
+        "Langues et formats détaillés non précisés."
+      ],
+      "domains": [
+        9
+      ],
+      "countedInWindow": true,
+      "provenance": {
+        "collectorUnit": 9,
+        "collectorSourceId": "C-12",
+        "notes_file": null,
+        "json_file": null,
+        "role": "preuve du sujet retenu",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-16",
+      "readEvidence": "Article lu : pays, formats, citation, pays antérieurs.",
+      "scope": "Extension géographique d’un format publicitaire.",
+      "commercialInterest": "Média spécialisé ; Google porte un intérêt commercial direct.",
+      "exception": null
+    },
+    {
+      "id": 24,
+      "url": "https://www.cbnews.fr/node/104960",
+      "title": "Effie France 2026 : Intermarché remporte le Grand Prix avec « Le mal-aimé »",
+      "publisher": "CB News",
+      "date": "2026-12-07",
+      "level": "N2",
+      "claims": [
+        "Palmarès dévoilé le lundi 7 décembre 2026 : Grand Prix pour « Le mal-aimé » d’Intermarché, agences Romance et Zenith ; 43 prix.",
+        "Taux de pénétration d’Intermarché en hausse de 1,1 point sur les fêtes 2025 par rapport à 2024, soit environ 300 700 foyers supplémentaires (Kantar Worldpanel).",
+        "Considération en hausse de 7 points deux mois après le lancement (YouGov)."
+      ],
+      "evidence_excerpt": "Stratégie primée : « Aider les Français à manger un peu mieux tous les jours ».",
+      "limitations": [
+        "Chiffres déclarés par le dossier primé, non audités par la veille.",
+        "Campagne de distribution alimentaire, non transposable telle quelle au recrutement étudiant."
+      ],
+      "domains": [
+        9
+      ],
+      "countedInWindow": false,
+      "provenance": {
+        "collectorUnit": 9,
+        "collectorSourceId": "C-13",
+        "notes_file": null,
+        "json_file": null,
+        "role": "cas d’école (30 jours)",
+        "readingBasis": "Page ouverte et lue par Claude le 21 décembre 2026 lors de la consolidation (copie servie par l’outil de lecture).",
+        "collector": "Claude — consolidation S52"
+      },
+      "factDate": "2026-12-07",
+      "readEvidence": "Article lu : date, lauréat, agences, indicateurs publiés, nombre de prix.",
+      "scope": "Cas d’école de moins de 30 jours ; prix d’efficacité publicitaire.",
+      "commercialInterest": "Presse professionnelle de la communication ; partenaire éditorial possible des prix.",
+      "exception": null
     }
   ],
   "audit": {
@@ -1202,17 +1674,6 @@
   },
   "maskedDomains": [
     {
-      "id": 2,
-      "domainName": "Zero-click et GEO",
-      "code": "ZERO-CLICK / GEO",
-      "category": "SEO",
-      "status": "MASQUÉ",
-      "reason": "Après trois requêtes initiales documentées et les tours ciblés déclarés, aucune étude nouvelle lisible et datée de la fenêtre ; PDF ISBA antérieur, piste PPC Land illisible, chiffres de snippets exclus.",
-      "notes_file": "/home/ubuntu/veille-s52-research/02-notes.md",
-      "initialQueriesCount": 3,
-      "targetedSearchesReported": "Notes : un tour annoncé, deux lots numérotés ; segmentation non résolue."
-    },
-    {
       "id": 5,
       "domainName": "Data first-party, consentement, navigateurs",
       "code": "CDP / DATA",
@@ -1221,7 +1682,8 @@
       "reason": "Après trois requêtes initiales documentées et deux tours ciblés déclarés, les pages lues sont anciennes ou sans nouveauté datée ; contenu commercial et enquête GPC S51 exclus.",
       "notes_file": "/home/ubuntu/veille-s52-research/05-notes.md",
       "initialQueriesCount": 3,
-      "targetedSearchesReported": "Deux tours, avec variantes navigateur et régulateur."
+      "targetedSearchesReported": "Deux tours, avec variantes navigateur et régulateur.",
+      "consolidation": "Confirmé par Claude après plusieurs requêtes de consolidation (CNIL, Digital Omnibus cookies, consentement, navigateurs) : pages hors fenêtre ou sans nouveauté datée."
     }
   ],
   "window": {
@@ -1231,5 +1693,46 @@
     "timeZone": "Europe/Paris",
     "closure": "2026-12-21T06:13:24+01:00",
     "closureStatus": "Collecte reçue le 21 décembre 2026 à 06 h 13 Europe/Paris"
+  },
+  "consolidation": {
+    "by": "Claude",
+    "time": "2026-12-21T19:30:00+01:00",
+    "basis": "Édition déposée le 21 décembre à 06 h 13, revérifiée source par source, complétée par une collecte propre sur la même fenêtre.",
+    "domainsAdded": [
+      2
+    ],
+    "domainsReworked": [
+      1,
+      4,
+      6,
+      9
+    ],
+    "badgeChanges": {
+      "1": "À SURVEILLER → IMPORTANT",
+      "6": "CRITIQUE → IMPORTANT",
+      "7": "IMPORTANT → À SURVEILLER"
+    },
+    "corrections": [
+      "Disponibilité de l’entrée ChatGPT du 14 décembre : Plus, Pro et Business, Enterprise en bêta ; aucune exclusion des offres professionnelles.",
+      "Projet publicitaire Muse (MM.be) : non revérifié, retiré des faits et suivi comme signal à vérifier."
+    ],
+    "caseStudies": [
+      24
+    ],
+    "newSources": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
   }
 }

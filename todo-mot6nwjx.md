@@ -266,3 +266,12 @@ L’état bloqué du 14 décembre ci-dessus est historique. Le contrôle réel d
 - [x] Contrôler réellement le domaine après checkpoint : accueil encore S51 à 06 h 20 ; `/2026/51` accessible avec huit domaines et quinze sources à 06 h 21. S52 NON PUBLIÉE ; ne pas assimiler sauvegarde GitHub/checkpoint à un déploiement.
 
 **Livraison S52 : contenu prêt, sauvegardé, testé ; publication en attente.** Le suivi final ne modifie aucun fichier applicatif validé. S51 reste l’édition publique ; S52 en accueil et S51 archivée sont présentes dans la version préparée uniquement.
+
+## S52 — consolidation Claude (21 décembre 2026, 19 h 30 Europe/Paris)
+
+- [x] Revérifier les onze sources de la première S52 ; corriger la disponibilité ChatGPT du 14 décembre (Plus, Pro, Business ; Enterprise en bêta) ; rétrograder la page MM.be non revérifiable en signal à vérifier.
+- [x] Collecte propre sur la fenêtre : treize sources nouvelles (IDs 12 à 24), domaine Zero-click et GEO rétabli, cas d’école Effie France 2026.
+- [x] Mettre à jour `veille-s52.ts`, `sources.json`, `rapport.md`, `journal.md` et le bloc S52 de `editionPresentation.ts` ; aucun composant ni CSS modifié.
+- [x] Valider : tests S52 8/8, suite complète 262 réussis et 3 échecs préexistants liés au secret `/stats` absent en local, TypeScript et build réussis.
+- [x] Pousser sur GitHub `main` (commit « veille: semaine W52 — édition consolidée Claude (2026-12-21) »).
+- [ ] Synchroniser le dépôt dans WebDev, créer un checkpoint depuis ce commit, puis **Publier** depuis l’interface du propriétaire ; contrôler l’accueil S52 (huit domaines, 24 sources) et l’archive S51.
