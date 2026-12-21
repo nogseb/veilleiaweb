@@ -9,6 +9,14 @@ export function displayTitle(value: string) {
 }
 
 export function presentationFor(edition: ArchiveEdition) {
+  if (edition.year === 2026 && edition.week === 52) return {
+    essential: ["Corriger le socle si concerné", "Vérifier la provenance des clics IA", "Tester avant de déléguer"],
+    implication: "Inventaire, mesure et tests réversibles avant tout nouveau pilote.",
+    reserve: "Sept domaines documentés ; GEO et data/consentement masqués faute de nouveauté qualifiée. Aucun usage local présumé ; jalons proposés.",
+    signalNote: "Date de publication de l’avis, pas nombre de sites exposés. Vérification conditionnelle du périmètre ; aucun incident local présumé.",
+    domainSummaries: undefined,
+    bonusNote: "Récit de laboratoire publié le 15 décembre. Essais de fibres, pas produit opérationnel ; article académique non lu.",
+  };
   if (edition.year === 2026 && edition.week === 51) return {
     essential: ["Mesurer les clics IA sans double comptage", "Vérifier les droits des formulaires", "Encadrer les agents et leurs données"],
     implication: "Des contrôles ciblés avant de nouvelles délégations.",

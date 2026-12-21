@@ -1,4 +1,4 @@
-import { veilleS51 as veilleData } from "../data/veille-s51";
+import { veilleS52 as veilleData } from "../data/veille-s52";
 import { allArchives } from "@/data/archives";
 import { Header, Footer } from "@/components/Layout";
 import EditorialBackground from "@/components/EditorialBackground";

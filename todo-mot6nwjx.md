@@ -243,6 +243,24 @@ Le contrôle navigateur du domaine existant effectué ce matin confirme S50, dat
 - [x] Commit exact « veille: semaine W51 — 2026-12-14 » fbaba3df poussé sur GitHub main ; égalité HEAD/github/main confirmée.
 - [x] Sauvegarder le checkpoint WebDev depuis le commit validé fbaba3df, le 14 décembre à 06 h 24.
 - [x] Contrôler le domaine après checkpoint : accueil encore S50 à 06 h 24 ; route `/2026/50` affiche S50 à 06 h 25. Nouvelle tentative du panneau suivie jusqu’à la redirection Login à 06 h 25 ; aucune authentification demandée.
-- [ ] Publier S51 et confirmer réellement S51 en accueil / S50 en archive sur le domaine existant.
+- [x] Publication S51 confirmée le 21 décembre à 06 h 02 : accueil S51 et archive S50 accessible à 06 h 05 ; publication intervenue après le contrôle du 14 décembre.
 
 **S51 sauvegardée, publication bloquée et non réalisée.** Le bouton Publier du checkpoint dans l’interface WebDev du propriétaire reste nécessaire ; aucun accès à ce bouton dans cette session. Le domaine sert toujours S50. La notification S50 ne vaut pas publication S51. Les fichiers applicatifs validés ne changent pas dans le suivi final.
+
+## Confirmation de production S51 — 21 décembre 2026
+
+L’état bloqué du 14 décembre ci-dessus est historique. Le contrôle réel de ce matin montre S51 en accueil, huit domaines, quinze sources et Bonus Canadarm3 ; `/2026/50` reste accessible avec S50. La notification reçue avant la préparation S52 correspond à cet état S51, pas à S52.
+
+## Veille S52 — 21 décembre 2026
+
+- [x] Vérifier ISO 2026-W52 et fenêtre inclusive 14–21 décembre ; lire intégralement S48–S51 avant collecte et transmettre les exclusions.
+- [x] Confirmer le design bento public et enregistrer les empreintes CSS/composants à préserver.
+- [x] Examiner la réécriture GitHub : 91/91 commits divergents, mais arbres identiques `6170a7f6421b9268527a26ba1f096eaf8015e549` ; sauvegarde Git bundle externe puis réalignement non destructif de main sur `78a0ddc`, sans push forcé.
+- [x] Lancer un workflow unique : dix collecteurs indépendants et un rédacteur, budget effectif treize appels ; aucun travail de recherche parallèle redondant du parent.
+- [x] Finaliser rapport, registre et journal : sept domaines, huit sujets, onze URL, sept actions, cinq émergents, sept mémoires ; GEO et data masqués, aucun cas KPI, Bonus de laboratoire de 107 mots. Collecte reçue à 06 h 13.
+- [x] Intégrer S52 en accueil, préserver S51 et toutes les archives, sans composant ni CSS nouveau ; présentation S52 seule ajoutée.
+- [x] Valider TypeScript, 265 tests et build à 06 h 16 ; seize configurations S52/S51 à 06 h 17, toutes modales/flip/Bonus/Échap/focus, navigation et captures inspectées. Dix sources HTTP 200, avis Drupal HTTP 406 restreint mais lu pendant collecte ; aucun 404/410. Empreintes design inchangées.
+- [ ] Commit exact « veille: semaine W52 — 2026-12-21 », push main et égalité des références.
+- [ ] Sauvegarder le checkpoint WebDev depuis le commit validé.
+- [ ] Publier si accessible, sans demande de connexion ; ne pas annoncer une publication sans preuve.
+- [ ] Contrôler réellement accueil S52 et archive S51 sur le domaine existant, puis consigner l’état de livraison.
